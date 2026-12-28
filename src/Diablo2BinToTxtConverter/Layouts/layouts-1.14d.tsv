@@ -1,0 +1,3492 @@
+table	record	column	type	offset	size	link
+compcode	0x4	code	KeyCode	0x0	0	compcode:code
+itemtypes	0xe4	code	KeyCode	0x0	0	itemtypes:code
+itemtypes	0xe4	equiv1	LinkWord	0x4	0	itemtypes:code
+itemtypes	0xe4	equiv2	LinkWord	0x6	0	itemtypes:code
+itemtypes	0xe4	repair	Byte	0x8	0	
+itemtypes	0xe4	body	Byte	0x9	0	
+itemtypes	0xe4	bodyloc1	LinkByte	0xa	0	bodylocs:code
+itemtypes	0xe4	bodyloc2	LinkByte	0xb	0	bodylocs:code
+itemtypes	0xe4	shoots	LinkWord	0xc	0	itemtypes:code
+itemtypes	0xe4	quiver	LinkWord	0xe	0	itemtypes:code
+itemtypes	0xe4	throwable	Byte	0x10	0	
+itemtypes	0xe4	reload	Byte	0x11	0	
+itemtypes	0xe4	reequip	Byte	0x12	0	
+itemtypes	0xe4	autostack	Byte	0x13	0	
+itemtypes	0xe4	magic	Byte	0x14	0	
+itemtypes	0xe4	rare	Byte	0x15	0	
+itemtypes	0xe4	normal	Byte	0x16	0	
+itemtypes	0xe4	charm	Byte	0x17	0	
+itemtypes	0xe4	gem	Byte	0x18	0	
+itemtypes	0xe4	beltable	Byte	0x19	0	
+itemtypes	0xe4	maxsock1	Byte	0x1a	0	
+itemtypes	0xe4	maxsock25	Byte	0x1b	0	
+itemtypes	0xe4	maxsock40	Byte	0x1c	0	
+itemtypes	0xe4	treasureclass	Byte	0x1d	0	
+itemtypes	0xe4	rarity	Byte	0x1e	0	
+itemtypes	0xe4	staffmods	LinkByte	0x1f	0	playerclass:code
+itemtypes	0xe4	costformula	Byte	0x20	0	
+itemtypes	0xe4	class	LinkByte	0x21	0	playerclass:code
+itemtypes	0xe4	storepage	LinkByte	0x22	0	storepage:code
+itemtypes	0xe4	varinvgfx	Byte	0x23	0	
+itemtypes	0xe4	invgfx1	Text	0x24	31	
+itemtypes	0xe4	invgfx2	Text	0x44	31	
+itemtypes	0xe4	invgfx3	Text	0x64	31	
+itemtypes	0xe4	invgfx4	Text	0x84	31	
+itemtypes	0xe4	invgfx5	Text	0xa4	31	
+itemtypes	0xe4	invgfx6	Text	0xc4	31	
+montype	0xc	type	KeyNameWord	0x0	0	montype:type
+montype	0xc	equiv1	LinkWord	0x2	0	montype:type
+montype	0xc	equiv2	LinkWord	0x4	0	montype:type
+montype	0xc	equiv3	LinkWord	0x6	0	montype:type
+montype	0xc	strsing	StringId	0x8	0	
+montype	0xc	strplur	StringId	0xa	0	
+pettype	0xe0	pet type	KeyNameDword	0x0	0	pettype:pet type
+pettype	0xe0	group	Word	0x8	0	
+pettype	0xe0	basemax	Word	0xa	0	
+pettype	0xe0	warp	Bit	0x4	0	
+pettype	0xe0	range	Bit	0x4	1	
+pettype	0xe0	partysend	Bit	0x4	2	
+pettype	0xe0	unsummon	Bit	0x4	3	
+pettype	0xe0	automap	Bit	0x4	4	
+pettype	0xe0	drawhp	Bit	0x4	5	
+pettype	0xe0	icontype	Byte	0xe	0	
+pettype	0xe0	baseicon	Text	0xf	32	
+pettype	0xe0	mclass1	Word	0xb2	0	
+pettype	0xe0	micon1	Text	0x2f	32	
+pettype	0xe0	mclass2	Word	0xb4	0	
+pettype	0xe0	micon2	Text	0x4f	32	
+pettype	0xe0	mclass3	Word	0xb6	0	
+pettype	0xe0	micon3	Text	0x6f	32	
+pettype	0xe0	mclass4	Word	0xb8	0	
+pettype	0xe0	micon4	Text	0x8f	32	
+pettype	0xe0	name	StringId	0xc	0	
+overlay	0x84	overlay	KeyNameWord	0x0	0	overlay:overlay
+overlay	0x84	Filename	Text	0x2	64	
+overlay	0x84	version	Word	0x42	0	
+overlay	0x84	Frames	Dword	0x44	0	
+overlay	0x84	PreDraw	Byte	0x48	0	
+overlay	0x84	1ofN	Dword	0x4c	0	
+overlay	0x84	Dir	Byte	0x50	0	
+overlay	0x84	Open	Byte	0x51	0	
+overlay	0x84	Beta	Byte	0x52	0	
+overlay	0x84	Xoffset	Dword	0x54	0	
+overlay	0x84	Yoffset	Dword	0x58	0	
+overlay	0x84	Height1	Dword	0x5c	0	
+overlay	0x84	Height2	Dword	0x60	0	
+overlay	0x84	Height3	Dword	0x64	0	
+overlay	0x84	Height4	Dword	0x68	0	
+overlay	0x84	AnimRate	Dword	0x6c	0	
+overlay	0x84	LoopWaitTime	Dword	0x78	0	
+overlay	0x84	Trans	Byte	0x7c	0	
+overlay	0x84	InitRadius	Dword	0x70	0	
+overlay	0x84	Radius	Dword	0x74	0	
+overlay	0x84	Red	Byte	0x7d	0	
+overlay	0x84	Green	Byte	0x7e	0	
+overlay	0x84	Blue	Byte	0x7f	0	
+overlay	0x84	NumDirections	Byte	0x80	0	
+overlay	0x84	LocalBlood	Byte	0x81	0	
+itemstatcost	0x144	stat	KeyNameWord	0x0	0	itemstatcost:stat
+itemstatcost	0x144	send bits	Byte	0x8	0	
+itemstatcost	0x144	send param bits	Byte	0x9	0	
+itemstatcost	0x144	divide	Dword	0xc	0	
+itemstatcost	0x144	multiply	Dword	0x10	0	
+itemstatcost	0x144	add	Dword	0x14	0	
+itemstatcost	0x144	valshift	Byte	0x18	0	
+itemstatcost	0x144	minaccr	Dword	0x2c	0	
+itemstatcost	0x144	save bits	Byte	0x19	0	
+itemstatcost	0x144	save add	Dword	0x1c	0	
+itemstatcost	0x144	save param bits	Dword	0x24	0	
+itemstatcost	0x144	1.09-save bits	Byte	0x1a	0	
+itemstatcost	0x144	1.09-save add	Dword	0x20	0	
+itemstatcost	0x144	encode	Byte	0x30	0	
+itemstatcost	0x144	send other	Bit	0x4	0	
+itemstatcost	0x144	signed	Bit	0x4	1	
+itemstatcost	0x144	updateanimrate	Bit	0x4	9	
+itemstatcost	0x144	fmin	Bit	0x4	10	
+itemstatcost	0x144	damagerelated	Bit	0x4	2	
+itemstatcost	0x144	itemspecific	Bit	0x4	3	
+itemstatcost	0x144	direct	Bit	0x4	4	
+itemstatcost	0x144	fcallback	Bit	0x4	11	
+itemstatcost	0x144	saved	Bit	0x4	12	
+itemstatcost	0x144	csvsigned	Bit	0x4	13	
+itemstatcost	0x144	csvbits	Byte	0xa	0	
+itemstatcost	0x144	csvparam	Byte	0xb	0	
+itemstatcost	0x144	maxstat	LinkWord	0x32	0	itemstatcost:stat
+itemstatcost	0x144	itemevent1	LinkWord	0x48	0	events:event
+itemstatcost	0x144	itemeventfunc1	Word	0x4c	0	
+itemstatcost	0x144	itemevent2	LinkWord	0x4a	0	events:event
+itemstatcost	0x144	itemeventfunc2	Word	0x4e	0	
+itemstatcost	0x144	descpriority	Word	0x34	0	
+itemstatcost	0x144	descfunc	Byte	0x36	0	
+itemstatcost	0x144	descval	Byte	0x37	0	
+itemstatcost	0x144	descstrpos	StringId	0x38	0	
+itemstatcost	0x144	descstrneg	StringId	0x3a	0	
+itemstatcost	0x144	descstr2	StringId	0x3c	0	
+itemstatcost	0x144	dgrp	Word	0x3e	0	
+itemstatcost	0x144	dgrpfunc	Byte	0x40	0	
+itemstatcost	0x144	dgrpval	Byte	0x41	0	
+itemstatcost	0x144	dgrpstrpos	StringId	0x42	0	
+itemstatcost	0x144	dgrpstrneg	StringId	0x44	0	
+itemstatcost	0x144	dgrpstr2	StringId	0x46	0	
+itemstatcost	0x144	keepzero	Byte	0x50	0	
+itemstatcost	0x144	op	Byte	0x54	0	
+itemstatcost	0x144	op base	LinkWord	0x56	0	itemstatcost:stat
+itemstatcost	0x144	op param	Byte	0x55	0	
+itemstatcost	0x144	op stat1	LinkWord	0x58	0	itemstatcost:stat
+itemstatcost	0x144	op stat2	LinkWord	0x5a	0	itemstatcost:stat
+itemstatcost	0x144	op stat3	LinkWord	0x5c	0	itemstatcost:stat
+itemstatcost	0x144	stuff	Dword	0x140	0	
+properties	0x2e	code	KeyNameWord	0x0	0	properties:code
+properties	0x2e	set1	Byte	0x2	0	
+properties	0x2e	val1	Word	0xa	0	
+properties	0x2e	func1	Byte	0x18	0	
+properties	0x2e	stat1	LinkWord	0x20	0	itemstatcost:stat
+properties	0x2e	set2	Byte	0x3	0	
+properties	0x2e	val2	Word	0xc	0	
+properties	0x2e	func2	Byte	0x19	0	
+properties	0x2e	stat2	LinkWord	0x22	0	itemstatcost:stat
+properties	0x2e	set3	Byte	0x4	0	
+properties	0x2e	val3	Word	0xe	0	
+properties	0x2e	func3	Byte	0x1a	0	
+properties	0x2e	stat3	LinkWord	0x24	0	itemstatcost:stat
+properties	0x2e	set4	Byte	0x5	0	
+properties	0x2e	val4	Word	0x10	0	
+properties	0x2e	func4	Byte	0x1b	0	
+properties	0x2e	stat4	LinkWord	0x26	0	itemstatcost:stat
+properties	0x2e	set5	Byte	0x6	0	
+properties	0x2e	val5	Word	0x12	0	
+properties	0x2e	func5	Byte	0x1c	0	
+properties	0x2e	stat5	LinkWord	0x28	0	itemstatcost:stat
+properties	0x2e	set6	Byte	0x7	0	
+properties	0x2e	val6	Word	0x14	0	
+properties	0x2e	func6	Byte	0x1d	0	
+properties	0x2e	stat6	LinkWord	0x2a	0	itemstatcost:stat
+properties	0x2e	set7	Byte	0x8	0	
+properties	0x2e	val7	Word	0x16	0	
+properties	0x2e	func7	Byte	0x1e	0	
+properties	0x2e	stat7	LinkWord	0x2c	0	itemstatcost:stat
+missiles	0x1a4	Missile	KeyNameWord	0x0	0	missiles:Missile
+missiles	0x1a4	LastCollide	Bit	0x4	0	
+missiles	0x1a4	Explosion	Bit	0x4	1	
+missiles	0x1a4	Pierce	Bit	0x4	2	
+missiles	0x1a4	CanSlow	Bit	0x4	3	
+missiles	0x1a4	CanDestroy	Bit	0x4	4	
+missiles	0x1a4	NoMultiShot	Bit	0x4	12	
+missiles	0x1a4	NoUniqueMod	Bit	0x4	13	
+missiles	0x1a4	ClientSend	Bit	0x4	5	
+missiles	0x1a4	GetHit	Bit	0x4	6	
+missiles	0x1a4	SoftHit	Bit	0x4	7	
+missiles	0x1a4	ApplyMastery	Bit	0x4	8	
+missiles	0x1a4	ReturnFire	Bit	0x4	9	
+missiles	0x1a4	Town	Bit	0x4	10	
+missiles	0x1a4	SrcTown	Bit	0x4	11	
+missiles	0x1a4	pCltDoFunc	Word	0x8	0	
+missiles	0x1a4	pCltHitFunc	Word	0xa	0	
+missiles	0x1a4	pSrvDoFunc	Word	0xc	0	
+missiles	0x1a4	pSrvHitFunc	Word	0xe	0	
+missiles	0x1a4	pSrvDmgFunc	Word	0x10	0	
+missiles	0x1a4	Param1	Dword	0x38	0	
+missiles	0x1a4	Param2	Dword	0x3c	0	
+missiles	0x1a4	Param3	Dword	0x40	0	
+missiles	0x1a4	Param4	Dword	0x44	0	
+missiles	0x1a4	Param5	Dword	0x48	0	
+missiles	0x1a4	SrvCalc1	Formula	0x80	0	misscode
+missiles	0x1a4	CltParam1	Dword	0x58	0	
+missiles	0x1a4	CltParam2	Dword	0x5c	0	
+missiles	0x1a4	CltParam3	Dword	0x60	0	
+missiles	0x1a4	CltParam4	Dword	0x64	0	
+missiles	0x1a4	CltParam5	Dword	0x68	0	
+missiles	0x1a4	CltCalc1	Formula	0x84	0	misscode
+missiles	0x1a4	sHitPar1	Dword	0x4c	0	
+missiles	0x1a4	sHitPar2	Dword	0x50	0	
+missiles	0x1a4	sHitPar3	Dword	0x54	0	
+missiles	0x1a4	SHitCalc1	Formula	0x88	0	misscode
+missiles	0x1a4	cHitPar1	Dword	0x6c	0	
+missiles	0x1a4	cHitPar2	Dword	0x70	0	
+missiles	0x1a4	cHitPar3	Dword	0x74	0	
+missiles	0x1a4	CHitCalc1	Formula	0x8c	0	misscode
+missiles	0x1a4	dParam1	Dword	0x78	0	
+missiles	0x1a4	dParam2	Dword	0x7c	0	
+missiles	0x1a4	DmgCalc1	Formula	0x90	0	misscode
+missiles	0x1a4	TravelSound	LinkWord	0x12	0	sounds:Sound
+missiles	0x1a4	HitSound	LinkWord	0x14	0	sounds:Sound
+missiles	0x1a4	ProgSound	LinkWord	0x34	0	sounds:Sound
+missiles	0x1a4	ProgOverlay	LinkWord	0x36	0	overlay:overlay
+missiles	0x1a4	ExplosionMissile	LinkWord	0x16	0	missiles:Missile
+missiles	0x1a4	SubMissile1	LinkWord	0x18	0	missiles:Missile
+missiles	0x1a4	SubMissile2	LinkWord	0x1a	0	missiles:Missile
+missiles	0x1a4	SubMissile3	LinkWord	0x1c	0	missiles:Missile
+missiles	0x1a4	HitSubMissile1	LinkWord	0x24	0	missiles:Missile
+missiles	0x1a4	HitSubMissile2	LinkWord	0x26	0	missiles:Missile
+missiles	0x1a4	HitSubMissile3	LinkWord	0x28	0	missiles:Missile
+missiles	0x1a4	HitSubMissile4	LinkWord	0x2a	0	missiles:Missile
+missiles	0x1a4	CltSubMissile1	LinkWord	0x1e	0	missiles:Missile
+missiles	0x1a4	CltSubMissile2	LinkWord	0x20	0	missiles:Missile
+missiles	0x1a4	CltSubMissile3	LinkWord	0x22	0	missiles:Missile
+missiles	0x1a4	CltHitSubMissile1	LinkWord	0x2c	0	missiles:Missile
+missiles	0x1a4	CltHitSubMissile2	LinkWord	0x2e	0	missiles:Missile
+missiles	0x1a4	CltHitSubMissile3	LinkWord	0x30	0	missiles:Missile
+missiles	0x1a4	CltHitSubMissile4	LinkWord	0x32	0	missiles:Missile
+missiles	0x1a4	ResultFlags	Word	0xac	0	
+missiles	0x1a4	HitFlags	Dword	0xa8	0	
+missiles	0x1a4	HitClass	Byte	0x94	0	
+missiles	0x1a4	Range	Word	0x96	0	
+missiles	0x1a4	LevRange	Word	0x98	0	
+missiles	0x1a4	KnockBack	Byte	0xae	0	
+missiles	0x1a4	animrate	Word	0xa0	0	
+missiles	0x1a4	xoffset	Word	0xa2	0	
+missiles	0x1a4	yoffset	Word	0xa4	0	
+missiles	0x1a4	zoffset	Word	0xa6	0	
+missiles	0x1a4	MissileSkill	Bit	0x4	15	
+missiles	0x1a4	Skill	LinkWord	0x194	0	skills:skill
+missiles	0x1a4	MinDamage	Dword	0xb0	0	
+missiles	0x1a4	MinLevDam1	Dword	0xb8	0	
+missiles	0x1a4	MinLevDam2	Dword	0xbc	0	
+missiles	0x1a4	MinLevDam3	Dword	0xc0	0	
+missiles	0x1a4	MinLevDam4	Dword	0xc4	0	
+missiles	0x1a4	MinLevDam5	Dword	0xc8	0	
+missiles	0x1a4	MaxDamage	Dword	0xb4	0	
+missiles	0x1a4	MaxLevDam1	Dword	0xcc	0	
+missiles	0x1a4	MaxLevDam2	Dword	0xd0	0	
+missiles	0x1a4	MaxLevDam3	Dword	0xd4	0	
+missiles	0x1a4	MaxLevDam4	Dword	0xd8	0	
+missiles	0x1a4	MaxLevDam5	Dword	0xdc	0	
+missiles	0x1a4	DmgSymPerCalc	Formula	0xe0	0	misscode
+missiles	0x1a4	EType	LinkByte	0xe4	0	elemtypes:code
+missiles	0x1a4	EMin	Dword	0xe8	0	
+missiles	0x1a4	MinELev1	Dword	0xf0	0	
+missiles	0x1a4	MinELev2	Dword	0xf4	0	
+missiles	0x1a4	MinELev3	Dword	0xf8	0	
+missiles	0x1a4	MinELev4	Dword	0xfc	0	
+missiles	0x1a4	MinELev5	Dword	0x100	0	
+missiles	0x1a4	EMax	Dword	0xec	0	
+missiles	0x1a4	MaxELev1	Dword	0x104	0	
+missiles	0x1a4	MaxELev2	Dword	0x108	0	
+missiles	0x1a4	MaxELev3	Dword	0x10c	0	
+missiles	0x1a4	MaxELev4	Dword	0x110	0	
+missiles	0x1a4	MaxELev5	Dword	0x114	0	
+missiles	0x1a4	EDmgSymPerCalc	Formula	0x118	0	misscode
+missiles	0x1a4	ELen	Dword	0x11c	0	
+missiles	0x1a4	ELevLen1	Dword	0x120	0	
+missiles	0x1a4	ELevLen2	Dword	0x124	0	
+missiles	0x1a4	ELevLen3	Dword	0x128	0	
+missiles	0x1a4	CltSrcTown	Byte	0x12c	0	
+missiles	0x1a4	SrcDamage	Byte	0x12d	0	
+missiles	0x1a4	SrcMissDmg	Byte	0x12e	0	
+missiles	0x1a4	Half2HSrc	Bit	0x4	14	
+missiles	0x1a4	Vel	Byte	0x9a	0	
+missiles	0x1a4	VelLev	Byte	0x9b	0	
+missiles	0x1a4	MaxVel	Byte	0x9c	0	
+missiles	0x1a4	Accel	Word	0x9e	0	
+missiles	0x1a4	Holy	Byte	0x12f	0	
+missiles	0x1a4	Light	Byte	0x130	0	
+missiles	0x1a4	Flicker	Byte	0x131	0	
+missiles	0x1a4	Red	Byte	0x132	0	
+missiles	0x1a4	Green	Byte	0x133	0	
+missiles	0x1a4	Blue	Byte	0x134	0	
+missiles	0x1a4	InitSteps	Byte	0x135	0	
+missiles	0x1a4	Activate	Byte	0x136	0	
+missiles	0x1a4	LoopAnim	Byte	0x137	0	
+missiles	0x1a4	CelFile	Text	0x138	64	
+missiles	0x1a4	AnimLen	Byte	0x178	0	
+missiles	0x1a4	RandStart	Dword	0x17c	0	
+missiles	0x1a4	SubLoop	Byte	0x180	0	
+missiles	0x1a4	SubStart	Byte	0x181	0	
+missiles	0x1a4	SubStop	Byte	0x182	0	
+missiles	0x1a4	CollideType	Byte	0x183	0	
+missiles	0x1a4	CollideKill	Byte	0x186	0	
+missiles	0x1a4	CollideFriend	Byte	0x187	0	
+missiles	0x1a4	Collision	Byte	0x184	0	
+missiles	0x1a4	ClientCol	Byte	0x185	0	
+missiles	0x1a4	NextHit	Byte	0x188	0	
+missiles	0x1a4	NextDelay	Byte	0x189	0	
+missiles	0x1a4	Size	Byte	0x18a	0	
+missiles	0x1a4	ToHit	Byte	0x18b	0	
+missiles	0x1a4	AlwaysExplode	Byte	0x18c	0	
+missiles	0x1a4	Trans	Byte	0x18d	0	
+missiles	0x1a4	Qty	Byte	0x18e	0	
+missiles	0x1a4	SpecialSetup	Dword	0x190	0	
+missiles	0x1a4	HitShift	Byte	0x196	0	
+missiles	0x1a4	NumDirections	Byte	0x1a0	0	
+missiles	0x1a4	AnimSpeed	Byte	0x1a1	0	
+missiles	0x1a4	LocalBlood	Byte	0x1a2	0	
+missiles	0x1a4	DamageRate	Dword	0x19c	0	
+states	0x3c	state	KeyNameWord	0x0	0	states:state
+states	0x3c	group	Word	0x1e	0	
+states	0x3c	nosend	Bit	0x10	0	
+states	0x3c	hide	Bit	0x10	2	
+states	0x3c	transform	Bit	0x10	3	
+states	0x3c	aura	Bit	0x10	1	
+states	0x3c	pgsv	Bit	0x10	4	
+states	0x3c	active	Bit	0x10	5	
+states	0x3c	remhit	Bit	0x10	6	
+states	0x3c	damblue	Bit	0x10	7	
+states	0x3c	damred	Bit	0x10	8	
+states	0x3c	attblue	Bit	0x10	9	
+states	0x3c	attred	Bit	0x10	10	
+states	0x3c	curse	Bit	0x10	11	
+states	0x3c	curable	Bit	0x10	12	
+states	0x3c	plrstaydeath	Bit	0x10	13	
+states	0x3c	monstaydeath	Bit	0x10	14	
+states	0x3c	bossstaydeath	Bit	0x10	15	
+states	0x3c	disguise	Bit	0x10	16	
+states	0x3c	bossinv	Bit	0x10	37	
+states	0x3c	meleeonly	Bit	0x10	38	
+states	0x3c	restrict	Bit	0x10	17	
+states	0x3c	blue	Bit	0x10	18	
+states	0x3c	armblue	Bit	0x10	19	
+states	0x3c	rfblue	Bit	0x10	20	
+states	0x3c	rcblue	Bit	0x10	21	
+states	0x3c	rlblue	Bit	0x10	22	
+states	0x3c	rpblue	Bit	0x10	23	
+states	0x3c	stambarblue	Bit	0x10	24	
+states	0x3c	armred	Bit	0x10	25	
+states	0x3c	rfred	Bit	0x10	26	
+states	0x3c	rcred	Bit	0x10	27	
+states	0x3c	rlred	Bit	0x10	28	
+states	0x3c	rpred	Bit	0x10	29	
+states	0x3c	exp	Bit	0x10	30	
+states	0x3c	shatter	Bit	0x10	31	
+states	0x3c	life	Bit	0x10	32	
+states	0x3c	udead	Bit	0x10	33	
+states	0x3c	green	Bit	0x10	34	
+states	0x3c	nooverlays	Bit	0x10	35	
+states	0x3c	notondead	Bit	0x10	39	
+states	0x3c	noclear	Bit	0x10	36	
+states	0x3c	overlay1	LinkWord	0x2	0	overlay:overlay
+states	0x3c	overlay2	LinkWord	0x4	0	overlay:overlay
+states	0x3c	overlay3	LinkWord	0x6	0	overlay:overlay
+states	0x3c	overlay4	LinkWord	0x8	0	overlay:overlay
+states	0x3c	pgsvoverlay	LinkWord	0xe	0	overlay:overlay
+states	0x3c	castoverlay	LinkWord	0xa	0	overlay:overlay
+states	0x3c	removerlay	LinkWord	0xc	0	overlay:overlay
+states	0x3c	stat	LinkWord	0x18	0	itemstatcost:stat
+states	0x3c	setfunc	Word	0x1a	0	
+states	0x3c	remfunc	Word	0x1c	0	
+states	0x3c	missile	LinkWord	0x3a	0	missiles:Missile
+states	0x3c	skill	LinkWord	0x38	0	skills:skill
+states	0x3c	colorpri	Byte	0x20	0	
+states	0x3c	colorshift	Byte	0x21	0	
+states	0x3c	light-r	Byte	0x22	0	
+states	0x3c	light-g	Byte	0x23	0	
+states	0x3c	light-b	Byte	0x24	0	
+states	0x3c	onsound	LinkWord	0x26	0	sounds:Sound
+states	0x3c	offsound	LinkWord	0x28	0	sounds:Sound
+states	0x3c	itemtype	LinkWord	0x2a	0	itemtypes:code
+states	0x3c	itemtrans	LinkByte	0x2c	0	colors:code
+states	0x3c	gfxtype	Byte	0x2d	0	
+states	0x3c	gfxclass	Word	0x2e	0	
+states	0x3c	cltevent	LinkWord	0x30	0	events:event
+states	0x3c	clteventfunc	Word	0x32	0	
+states	0x3c	cltactivefunc	Word	0x34	0	
+states	0x3c	srvactivefunc	Word	0x36	0	
+skills	0x23c	skill	KeyNameWord	0x0	0	skills:skill
+skills	0x23c	charclass	LinkByte	0xc	0	playerclass:code
+skills	0x23c	skilldesc	LinkWord	0x194	0	skilldesc:skilldesc
+skills	0x23c	srvstfunc	Word	0x2c	0	
+skills	0x23c	srvdofunc	Word	0x2e	0	
+skills	0x23c	srvprgfunc1	Word	0x30	0	
+skills	0x23c	srvprgfunc2	Word	0x32	0	
+skills	0x23c	srvprgfunc3	Word	0x34	0	
+skills	0x23c	prgcalc1	Formula	0x38	0	skillscode
+skills	0x23c	prgcalc2	Formula	0x3c	0	skillscode
+skills	0x23c	prgcalc3	Formula	0x40	0	skillscode
+skills	0x23c	prgdam	Byte	0x44	0	
+skills	0x23c	srvmissile	LinkWord	0x46	0	missiles:Missile
+skills	0x23c	srvmissilea	LinkWord	0x48	0	missiles:Missile
+skills	0x23c	srvmissileb	LinkWord	0x4a	0	missiles:Missile
+skills	0x23c	srvmissilec	LinkWord	0x4c	0	missiles:Missile
+skills	0x23c	srvoverlay	LinkWord	0x4e	0	overlay:overlay
+skills	0x23c	lob	Bit	0x4	1	
+skills	0x23c	decquant	Bit	0x4	0	
+skills	0x23c	immediate	Bit	0x4	15	
+skills	0x23c	aurafilter	Dword	0x50	0	
+skills	0x23c	aurastate	LinkWord	0x80	0	states:state
+skills	0x23c	auratargetstate	LinkWord	0x82	0	states:state
+skills	0x23c	auralencalc	Formula	0x60	0	skillscode
+skills	0x23c	aurarangecalc	Formula	0x64	0	skillscode
+skills	0x23c	aurastat1	LinkWord	0x54	0	itemstatcost:stat
+skills	0x23c	aurastatcalc1	Formula	0x68	0	skillscode
+skills	0x23c	aurastat2	LinkWord	0x56	0	itemstatcost:stat
+skills	0x23c	aurastatcalc2	Formula	0x6c	0	skillscode
+skills	0x23c	aurastat3	LinkWord	0x58	0	itemstatcost:stat
+skills	0x23c	aurastatcalc3	Formula	0x70	0	skillscode
+skills	0x23c	aurastat4	LinkWord	0x5a	0	itemstatcost:stat
+skills	0x23c	aurastatcalc4	Formula	0x74	0	skillscode
+skills	0x23c	aurastat5	LinkWord	0x5c	0	itemstatcost:stat
+skills	0x23c	aurastatcalc5	Formula	0x78	0	skillscode
+skills	0x23c	aurastat6	LinkWord	0x5e	0	itemstatcost:stat
+skills	0x23c	aurastatcalc6	Formula	0x7c	0	skillscode
+skills	0x23c	auraevent1	LinkWord	0x84	0	events:event
+skills	0x23c	auraeventfunc1	Word	0x8a	0	
+skills	0x23c	auraevent2	LinkWord	0x86	0	events:event
+skills	0x23c	auraeventfunc2	Word	0x8c	0	
+skills	0x23c	auraevent3	LinkWord	0x88	0	events:event
+skills	0x23c	auraeventfunc3	Word	0x8e	0	
+skills	0x23c	auratgtevent	LinkWord	0x90	0	events:event
+skills	0x23c	auratgteventfunc	Word	0x92	0	
+skills	0x23c	passivestate	LinkWord	0x94	0	states:state
+skills	0x23c	passiveitype	LinkWord	0x96	0	itemtypes:code
+skills	0x23c	passivestat1	LinkWord	0x98	0	itemstatcost:stat
+skills	0x23c	passivecalc1	Formula	0xa4	0	skillscode
+skills	0x23c	passivestat2	LinkWord	0x9a	0	itemstatcost:stat
+skills	0x23c	passivecalc2	Formula	0xa8	0	skillscode
+skills	0x23c	passivestat3	LinkWord	0x9c	0	itemstatcost:stat
+skills	0x23c	passivecalc3	Formula	0xac	0	skillscode
+skills	0x23c	passivestat4	LinkWord	0x9e	0	itemstatcost:stat
+skills	0x23c	passivecalc4	Formula	0xb0	0	skillscode
+skills	0x23c	passivestat5	LinkWord	0xa0	0	itemstatcost:stat
+skills	0x23c	passivecalc5	Formula	0xb4	0	skillscode
+skills	0x23c	passiveevent	LinkWord	0xb8	0	events:event
+skills	0x23c	passiveeventfunc	Word	0xba	0	
+skills	0x23c	summon	LinkWord	0xbc	0	monstats:Id
+skills	0x23c	pettype	LinkByte	0xbe	0	pettype:pet type
+skills	0x23c	summode	LinkByte	0xbf	0	monmode:code
+skills	0x23c	petmax	Formula	0xc0	0	skillscode
+skills	0x23c	sumskill1	LinkWord	0xc4	0	skills:skill
+skills	0x23c	sumsk1calc	Formula	0xd0	0	skillscode
+skills	0x23c	sumskill2	LinkWord	0xc6	0	skills:skill
+skills	0x23c	sumsk2calc	Formula	0xd4	0	skillscode
+skills	0x23c	sumskill3	LinkWord	0xc8	0	skills:skill
+skills	0x23c	sumsk3calc	Formula	0xd8	0	skillscode
+skills	0x23c	sumskill4	LinkWord	0xca	0	skills:skill
+skills	0x23c	sumsk4calc	Formula	0xdc	0	skillscode
+skills	0x23c	sumskill5	LinkWord	0xcc	0	skills:skill
+skills	0x23c	sumsk5calc	Formula	0xe0	0	skillscode
+skills	0x23c	sumumod	Word	0xe4	0	
+skills	0x23c	sumoverlay	LinkWord	0xe6	0	overlay:overlay
+skills	0x23c	cltmissile	LinkWord	0xe8	0	missiles:Missile
+skills	0x23c	cltmissilea	LinkWord	0xea	0	missiles:Missile
+skills	0x23c	cltmissileb	LinkWord	0xec	0	missiles:Missile
+skills	0x23c	cltmissilec	LinkWord	0xee	0	missiles:Missile
+skills	0x23c	cltmissiled	LinkWord	0xf0	0	missiles:Missile
+skills	0x23c	cltstfunc	Word	0xf2	0	
+skills	0x23c	cltdofunc	Word	0xf4	0	
+skills	0x23c	cltprgfunc1	Word	0xf6	0	
+skills	0x23c	cltprgfunc2	Word	0xf8	0	
+skills	0x23c	cltprgfunc3	Word	0xfa	0	
+skills	0x23c	stsuccessonly	Bit	0x4	12	
+skills	0x23c	stsound	LinkWord	0xfc	0	sounds:Sound
+skills	0x23c	stsoundclass	LinkWord	0xfe	0	sounds:Sound
+skills	0x23c	stsounddelay	Bit	0x4	13	
+skills	0x23c	weaponsnd	Bit	0x4	14	
+skills	0x23c	dosound	LinkWord	0x100	0	sounds:Sound
+skills	0x23c	dosound a	LinkWord	0x102	0	sounds:Sound
+skills	0x23c	dosound b	LinkWord	0x104	0	sounds:Sound
+skills	0x23c	tgtsound	LinkWord	0x10a	0	sounds:Sound
+skills	0x23c	tgtoverlay	LinkWord	0x108	0	overlay:overlay
+skills	0x23c	castoverlay	LinkWord	0x106	0	overlay:overlay
+skills	0x23c	cltoverlaya	LinkWord	0x110	0	overlay:overlay
+skills	0x23c	cltoverlayb	LinkWord	0x112	0	overlay:overlay
+skills	0x23c	prgsound	LinkWord	0x10e	0	sounds:Sound
+skills	0x23c	prgoverlay	LinkWord	0x10c	0	overlay:overlay
+skills	0x23c	cltcalc1	Formula	0x114	0	skillscode
+skills	0x23c	cltcalc2	Formula	0x118	0	skillscode
+skills	0x23c	cltcalc3	Formula	0x11c	0	skillscode
+skills	0x23c	warp	Bit	0x4	38	
+skills	0x23c	anim	LinkByte	0x10	0	plrmode:code
+skills	0x23c	seqtrans	LinkByte	0x12	0	plrmode:code
+skills	0x23c	monanim	LinkByte	0x11	0	monmode:code
+skills	0x23c	seqnum	Byte	0x13	0	
+skills	0x23c	seqinput	Byte	0x16	0	
+skills	0x23c	range	LinkByte	0x14	0	list:range
+skills	0x23c	weapsel	Byte	0x168	0	
+skills	0x23c	itypea1	LinkWord	0x18	0	itemtypes:code
+skills	0x23c	itypea2	LinkWord	0x1a	0	itemtypes:code
+skills	0x23c	itypea3	LinkWord	0x1c	0	itemtypes:code
+skills	0x23c	etypea1	LinkWord	0x24	0	itemtypes:code
+skills	0x23c	etypea2	LinkWord	0x26	0	itemtypes:code
+skills	0x23c	itypeb1	LinkWord	0x1e	0	itemtypes:code
+skills	0x23c	itypeb2	LinkWord	0x20	0	itemtypes:code
+skills	0x23c	itypeb3	LinkWord	0x22	0	itemtypes:code
+skills	0x23c	etypeb1	LinkWord	0x28	0	itemtypes:code
+skills	0x23c	etypeb2	LinkWord	0x2a	0	itemtypes:code
+skills	0x23c	maxlvl	Word	0x12c	0	
+skills	0x23c	progressive	Bit	0x4	2	
+skills	0x23c	finishing	Bit	0x4	3	
+skills	0x23c	prgstack	Bit	0x4	7	
+skills	0x23c	InTown	Bit	0x4	8	
+skills	0x23c	ResultFlags	Word	0x12e	0	
+skills	0x23c	HitFlags	Dword	0x130	0	
+skills	0x23c	HitClass	Dword	0x134	0	
+skills	0x23c	Kick	Bit	0x4	9	
+skills	0x23c	passive	Bit	0x4	4	
+skills	0x23c	aura	Bit	0x4	5	
+skills	0x23c	periodic	Bit	0x4	6	
+skills	0x23c	perdelay	Formula	0x128	0	skillscode
+skills	0x23c	general	Bit	0x4	35	
+skills	0x23c	scroll	Bit	0x4	36	
+skills	0x23c	ItemEffect	Word	0x16a	0	
+skills	0x23c	ItemCltEffect	Word	0x16c	0	
+skills	0x23c	ItemTgtDo	Bit	0x4	29	
+skills	0x23c	ItemCheckStart	Bit	0x4	33	
+skills	0x23c	ItemCltCheckStart	Bit	0x4	34	
+skills	0x23c	ItemTarget	Byte	0x120	0	
+skills	0x23c	ItemCastSound	LinkWord	0x122	0	sounds:Sound
+skills	0x23c	ItemCastOverlay	LinkWord	0x124	0	overlay:overlay
+skills	0x23c	InGame	Bit	0x4	10	
+skills	0x23c	lineofsight	Byte	0x18f	0	
+skills	0x23c	attackrank	Byte	0x18e	0	
+skills	0x23c	noammo	Bit	0x4	16	
+skills	0x23c	enhanceable	Bit	0x4	17	
+skills	0x23c	durability	Bit	0x4	18	
+skills	0x23c	UseAttackRate	Bit	0x4	19	
+skills	0x23c	SelectProc	Byte	0x15	0	
+skills	0x23c	TargetableOnly	Bit	0x4	20	
+skills	0x23c	SearchEnemyXY	Bit	0x4	21	
+skills	0x23c	SearchEnemyNear	Bit	0x4	22	
+skills	0x23c	SearchOpenXY	Bit	0x4	23	
+skills	0x23c	TargetCorpse	Bit	0x4	24	
+skills	0x23c	TargetPet	Bit	0x4	25	
+skills	0x23c	TargetAlly	Bit	0x4	26	
+skills	0x23c	TargetItem	Bit	0x4	27	
+skills	0x23c	AttackNoMana	Bit	0x4	28	
+skills	0x23c	leftskill	Bit	0x4	30	
+skills	0x23c	interrupt	Bit	0x4	31	
+skills	0x23c	TgtPlaceCheck	Bit	0x4	32	
+skills	0x23c	repeat	Bit	0x4	11	
+skills	0x23c	skpoints	Formula	0x170	0	skillscode
+skills	0x23c	reqlevel	Word	0x174	0	
+skills	0x23c	reqstr	Word	0x176	0	
+skills	0x23c	reqdex	Word	0x178	0	
+skills	0x23c	reqint	Word	0x17a	0	
+skills	0x23c	reqvit	Word	0x17c	0	
+skills	0x23c	reqskill1	LinkWord	0x17e	0	skills:skill
+skills	0x23c	reqskill2	LinkWord	0x180	0	skills:skill
+skills	0x23c	reqskill3	LinkWord	0x182	0	skills:skill
+skills	0x23c	delay	Formula	0x190	0	skillscode
+skills	0x23c	usemanaondo	Bit	0x4	37	
+skills	0x23c	startmana	Word	0x184	0	
+skills	0x23c	minmana	Word	0x186	0	
+skills	0x23c	manashift	Word	0x188	0	
+skills	0x23c	mana	Word	0x18a	0	
+skills	0x23c	lvlmana	Word	0x18c	0	
+skills	0x23c	Param1	Dword	0x148	0	
+skills	0x23c	Param2	Dword	0x14c	0	
+skills	0x23c	Param3	Dword	0x150	0	
+skills	0x23c	Param4	Dword	0x154	0	
+skills	0x23c	Param5	Dword	0x158	0	
+skills	0x23c	Param6	Dword	0x15c	0	
+skills	0x23c	Param7	Dword	0x160	0	
+skills	0x23c	Param8	Dword	0x164	0	
+skills	0x23c	calc1	Formula	0x138	0	skillscode
+skills	0x23c	calc2	Formula	0x13c	0	skillscode
+skills	0x23c	calc3	Formula	0x140	0	skillscode
+skills	0x23c	calc4	Formula	0x144	0	skillscode
+skills	0x23c	ToHit	Dword	0x198	0	
+skills	0x23c	LevToHit	Dword	0x19c	0	
+skills	0x23c	ToHitCalc	Formula	0x1a0	0	skillscode
+skills	0x23c	HitShift	Byte	0x1a4	0	
+skills	0x23c	SrcDam	Byte	0x1a5	0	
+skills	0x23c	MinDam	Dword	0x1a8	0	
+skills	0x23c	MinLevDam1	Dword	0x1b0	0	
+skills	0x23c	MinLevDam2	Dword	0x1b4	0	
+skills	0x23c	MinLevDam3	Dword	0x1b8	0	
+skills	0x23c	MinLevDam4	Dword	0x1bc	0	
+skills	0x23c	MinLevDam5	Dword	0x1c0	0	
+skills	0x23c	MaxDam	Dword	0x1ac	0	
+skills	0x23c	MaxLevDam1	Dword	0x1c4	0	
+skills	0x23c	MaxLevDam2	Dword	0x1c8	0	
+skills	0x23c	MaxLevDam3	Dword	0x1cc	0	
+skills	0x23c	MaxLevDam4	Dword	0x1d0	0	
+skills	0x23c	MaxLevDam5	Dword	0x1d4	0	
+skills	0x23c	DmgSymPerCalc	Formula	0x1d8	0	skillscode
+skills	0x23c	EType	LinkByte	0x1dc	0	elemtypes:code
+skills	0x23c	EMin	Dword	0x1e0	0	
+skills	0x23c	EMinLev1	Dword	0x1e8	0	
+skills	0x23c	EMinLev2	Dword	0x1ec	0	
+skills	0x23c	EMinLev3	Dword	0x1f0	0	
+skills	0x23c	EMinLev4	Dword	0x1f4	0	
+skills	0x23c	EMinLev5	Dword	0x1f8	0	
+skills	0x23c	EMax	Dword	0x1e4	0	
+skills	0x23c	EMaxLev1	Dword	0x1fc	0	
+skills	0x23c	EMaxLev2	Dword	0x200	0	
+skills	0x23c	EMaxLev3	Dword	0x204	0	
+skills	0x23c	EMaxLev4	Dword	0x208	0	
+skills	0x23c	EMaxLev5	Dword	0x20c	0	
+skills	0x23c	EDmgSymPerCalc	Formula	0x210	0	skillscode
+skills	0x23c	ELen	Dword	0x214	0	
+skills	0x23c	ELevLen1	Dword	0x218	0	
+skills	0x23c	ELevLen2	Dword	0x21c	0	
+skills	0x23c	ELevLen3	Dword	0x220	0	
+skills	0x23c	ELenSymPerCalc	Formula	0x224	0	skillscode
+skills	0x23c	restrict	Byte	0x228	0	
+skills	0x23c	state1	LinkWord	0x22a	0	states:state
+skills	0x23c	state2	LinkWord	0x22c	0	states:state
+skills	0x23c	state3	LinkWord	0x22e	0	states:state
+skills	0x23c	aitype	Byte	0x230	0	
+skills	0x23c	aibonus	Word	0x232	0	
+skills	0x23c	cost mult	Dword	0x234	0	
+skills	0x23c	cost add	Dword	0x238	0	
+skilldesc	0x120	skilldesc	KeyNameWord	0x0	0	skilldesc:skilldesc
+skilldesc	0x120	skillpage	Byte	0x2	0	
+skilldesc	0x120	skillrow	Byte	0x3	0	
+skilldesc	0x120	skillcolumn	Byte	0x4	0	
+skilldesc	0x120	ListRow	Byte	0x5	0	
+skilldesc	0x120	ListPool	Byte	0x6	0	
+skilldesc	0x120	iconcel	Byte	0x7	0	
+skilldesc	0x120	str name	StringId	0x8	0	
+skilldesc	0x120	str short	StringId	0xa	0	
+skilldesc	0x120	str long	StringId	0xc	0	
+skilldesc	0x120	str alt	StringId	0xe	0	
+skilldesc	0x120	str mana	StringId	0x10	0	
+skilldesc	0x120	descdam	Word	0x12	0	
+skilldesc	0x120	descatt	Word	0x14	0	
+skilldesc	0x120	ddam calc1	Formula	0x18	0	skilldesccode
+skilldesc	0x120	ddam calc2	Formula	0x1c	0	skilldesccode
+skilldesc	0x120	p1dmelem	LinkByte	0x20	0	elemtypes:code
+skilldesc	0x120	p1dmmin	Formula	0x24	0	skilldesccode
+skilldesc	0x120	p1dmmax	Formula	0x30	0	skilldesccode
+skilldesc	0x120	p2dmelem	LinkByte	0x21	0	elemtypes:code
+skilldesc	0x120	p2dmmin	Formula	0x28	0	skilldesccode
+skilldesc	0x120	p2dmmax	Formula	0x34	0	skilldesccode
+skilldesc	0x120	p3dmelem	LinkByte	0x22	0	elemtypes:code
+skilldesc	0x120	p3dmmin	Formula	0x2c	0	skilldesccode
+skilldesc	0x120	p3dmmax	Formula	0x38	0	skilldesccode
+skilldesc	0x120	descmissile1	LinkWord	0x3c	0	missiles:Missile
+skilldesc	0x120	descmissile2	LinkWord	0x3e	0	missiles:Missile
+skilldesc	0x120	descmissile3	LinkWord	0x40	0	missiles:Missile
+skilldesc	0x120	descline1	Byte	0x42	0	
+skilldesc	0x120	desctexta1	StringId	0x54	0	
+skilldesc	0x120	desctextb1	StringId	0x76	0	
+skilldesc	0x120	desccalca1	Formula	0x98	0	skilldesccode
+skilldesc	0x120	desccalcb1	Formula	0xdc	0	skilldesccode
+skilldesc	0x120	descline2	Byte	0x43	0	
+skilldesc	0x120	desctexta2	StringId	0x56	0	
+skilldesc	0x120	desctextb2	StringId	0x78	0	
+skilldesc	0x120	desccalca2	Formula	0x9c	0	skilldesccode
+skilldesc	0x120	desccalcb2	Formula	0xe0	0	skilldesccode
+skilldesc	0x120	descline3	Byte	0x44	0	
+skilldesc	0x120	desctexta3	StringId	0x58	0	
+skilldesc	0x120	desctextb3	StringId	0x7a	0	
+skilldesc	0x120	desccalca3	Formula	0xa0	0	skilldesccode
+skilldesc	0x120	desccalcb3	Formula	0xe4	0	skilldesccode
+skilldesc	0x120	descline4	Byte	0x45	0	
+skilldesc	0x120	desctexta4	StringId	0x5a	0	
+skilldesc	0x120	desctextb4	StringId	0x7c	0	
+skilldesc	0x120	desccalca4	Formula	0xa4	0	skilldesccode
+skilldesc	0x120	desccalcb4	Formula	0xe8	0	skilldesccode
+skilldesc	0x120	descline5	Byte	0x46	0	
+skilldesc	0x120	desctexta5	StringId	0x5c	0	
+skilldesc	0x120	desctextb5	StringId	0x7e	0	
+skilldesc	0x120	desccalca5	Formula	0xa8	0	skilldesccode
+skilldesc	0x120	desccalcb5	Formula	0xec	0	skilldesccode
+skilldesc	0x120	descline6	Byte	0x47	0	
+skilldesc	0x120	desctexta6	StringId	0x5e	0	
+skilldesc	0x120	desctextb6	StringId	0x80	0	
+skilldesc	0x120	desccalca6	Formula	0xac	0	skilldesccode
+skilldesc	0x120	desccalcb6	Formula	0xf0	0	skilldesccode
+skilldesc	0x120	dsc2line1	Byte	0x48	0	
+skilldesc	0x120	dsc2texta1	StringId	0x60	0	
+skilldesc	0x120	dsc2textb1	StringId	0x82	0	
+skilldesc	0x120	dsc2calca1	Formula	0xb0	0	skilldesccode
+skilldesc	0x120	dsc2calcb1	Formula	0xf4	0	skilldesccode
+skilldesc	0x120	dsc2line2	Byte	0x49	0	
+skilldesc	0x120	dsc2texta2	StringId	0x62	0	
+skilldesc	0x120	dsc2textb2	StringId	0x84	0	
+skilldesc	0x120	dsc2calca2	Formula	0xb4	0	skilldesccode
+skilldesc	0x120	dsc2calcb2	Formula	0xf8	0	skilldesccode
+skilldesc	0x120	dsc2line3	Byte	0x4a	0	
+skilldesc	0x120	dsc2texta3	StringId	0x64	0	
+skilldesc	0x120	dsc2textb3	StringId	0x86	0	
+skilldesc	0x120	dsc2calca3	Formula	0xb8	0	skilldesccode
+skilldesc	0x120	dsc2calcb3	Formula	0xfc	0	skilldesccode
+skilldesc	0x120	dsc2line4	Byte	0x4b	0	
+skilldesc	0x120	dsc2texta4	StringId	0x66	0	
+skilldesc	0x120	dsc2textb4	StringId	0x88	0	
+skilldesc	0x120	dsc2calca4	Formula	0xbc	0	skilldesccode
+skilldesc	0x120	dsc2calcb4	Formula	0x100	0	skilldesccode
+skilldesc	0x120	dsc3line1	Byte	0x4c	0	
+skilldesc	0x120	dsc3texta1	StringId	0x68	0	
+skilldesc	0x120	dsc3textb1	StringId	0x8a	0	
+skilldesc	0x120	dsc3calca1	Formula	0xc0	0	skilldesccode
+skilldesc	0x120	dsc3calcb1	Formula	0x104	0	skilldesccode
+skilldesc	0x120	dsc3line2	Byte	0x4d	0	
+skilldesc	0x120	dsc3texta2	StringId	0x6a	0	
+skilldesc	0x120	dsc3textb2	StringId	0x8c	0	
+skilldesc	0x120	dsc3calca2	Formula	0xc4	0	skilldesccode
+skilldesc	0x120	dsc3calcb2	Formula	0x108	0	skilldesccode
+skilldesc	0x120	dsc3line3	Byte	0x4e	0	
+skilldesc	0x120	dsc3texta3	StringId	0x6c	0	
+skilldesc	0x120	dsc3textb3	StringId	0x8e	0	
+skilldesc	0x120	dsc3calca3	Formula	0xc8	0	skilldesccode
+skilldesc	0x120	dsc3calcb3	Formula	0x10c	0	skilldesccode
+skilldesc	0x120	dsc3line4	Byte	0x4f	0	
+skilldesc	0x120	dsc3texta4	StringId	0x6e	0	
+skilldesc	0x120	dsc3textb4	StringId	0x90	0	
+skilldesc	0x120	dsc3calca4	Formula	0xcc	0	skilldesccode
+skilldesc	0x120	dsc3calcb4	Formula	0x110	0	skilldesccode
+skilldesc	0x120	dsc3line5	Byte	0x50	0	
+skilldesc	0x120	dsc3texta5	StringId	0x70	0	
+skilldesc	0x120	dsc3textb5	StringId	0x92	0	
+skilldesc	0x120	dsc3calca5	Formula	0xd0	0	skilldesccode
+skilldesc	0x120	dsc3calcb5	Formula	0x114	0	skilldesccode
+skilldesc	0x120	dsc3line6	Byte	0x51	0	
+skilldesc	0x120	dsc3texta6	StringId	0x72	0	
+skilldesc	0x120	dsc3textb6	StringId	0x94	0	
+skilldesc	0x120	dsc3calca6	Formula	0xd4	0	skilldesccode
+skilldesc	0x120	dsc3calcb6	Formula	0x118	0	skilldesccode
+skilldesc	0x120	dsc3line7	Byte	0x52	0	
+skilldesc	0x120	dsc3texta7	StringId	0x74	0	
+skilldesc	0x120	dsc3textb7	StringId	0x96	0	
+skilldesc	0x120	dsc3calca7	Formula	0xd8	0	skilldesccode
+skilldesc	0x120	dsc3calcb7	Formula	0x11c	0	skilldesccode
+charstats	0xc4	class	Text	0x20	15	
+charstats	0xc4	str	Byte	0x30	0	
+charstats	0xc4	dex	Byte	0x31	0	
+charstats	0xc4	vit	Byte	0x33	0	
+charstats	0xc4	int	Byte	0x32	0	
+charstats	0xc4	stamina	Byte	0x34	0	
+charstats	0xc4	hpadd	Byte	0x35	0	
+charstats	0xc4	PercentStr	Byte	0x36	0	
+charstats	0xc4	PercentDex	Byte	0x38	0	
+charstats	0xc4	PercentVit	Byte	0x39	0	
+charstats	0xc4	PercentInt	Byte	0x37	0	
+charstats	0xc4	ManaRegen	Byte	0x3a	0	
+charstats	0xc4	ToHitFactor	Dword	0x3c	0	
+charstats	0xc4	WalkVelocity	Byte	0x40	0	
+charstats	0xc4	RunVelocity	Byte	0x41	0	
+charstats	0xc4	RunDrain	Byte	0x42	0	
+charstats	0xc4	LifePerLevel	Byte	0x43	0	
+charstats	0xc4	StaminaPerLevel	Byte	0x44	0	
+charstats	0xc4	ManaPerLevel	Byte	0x45	0	
+charstats	0xc4	LifePerVitality	Byte	0x46	0	
+charstats	0xc4	StaminaPerVitality	Byte	0x47	0	
+charstats	0xc4	ManaPerMagic	Byte	0x48	0	
+charstats	0xc4	BlockFactor	Byte	0x49	0	
+charstats	0xc4	basewclass	Code	0x4c	0	
+charstats	0xc4	StrAllSkills	StringId	0x52	0	
+charstats	0xc4	StrSkillTab1	StringId	0x54	0	
+charstats	0xc4	StrSkillTab2	StringId	0x56	0	
+charstats	0xc4	StrSkillTab3	StringId	0x58	0	
+charstats	0xc4	StrClassOnly	StringId	0x5a	0	
+charstats	0xc4	StartSkill	LinkWord	0xac	0	skills:skill
+charstats	0xc4	Skill 1	LinkWord	0xae	0	skills:skill
+charstats	0xc4	Skill 2	LinkWord	0xb0	0	skills:skill
+charstats	0xc4	Skill 3	LinkWord	0xb2	0	skills:skill
+charstats	0xc4	Skill 4	LinkWord	0xb4	0	skills:skill
+charstats	0xc4	Skill 5	LinkWord	0xb6	0	skills:skill
+charstats	0xc4	Skill 6	LinkWord	0xb8	0	skills:skill
+charstats	0xc4	Skill 7	LinkWord	0xba	0	skills:skill
+charstats	0xc4	Skill 8	LinkWord	0xbc	0	skills:skill
+charstats	0xc4	Skill 9	LinkWord	0xbe	0	skills:skill
+charstats	0xc4	Skill 10	LinkWord	0xc0	0	skills:skill
+charstats	0xc4	StatPerLevel	Byte	0x50	0	
+charstats	0xc4	item1loc	LinkByte	0x60	0	bodylocs:code
+charstats	0xc4	item2loc	LinkByte	0x68	0	bodylocs:code
+charstats	0xc4	item3loc	LinkByte	0x70	0	bodylocs:code
+charstats	0xc4	item4loc	LinkByte	0x78	0	bodylocs:code
+charstats	0xc4	item5loc	LinkByte	0x80	0	bodylocs:code
+charstats	0xc4	item6loc	LinkByte	0x88	0	bodylocs:code
+charstats	0xc4	item7loc	LinkByte	0x90	0	bodylocs:code
+charstats	0xc4	item8loc	LinkByte	0x98	0	bodylocs:code
+charstats	0xc4	item9loc	LinkByte	0xa0	0	bodylocs:code
+charstats	0xc4	item10loc	LinkByte	0xa8	0	bodylocs:code
+charstats	0xc4	item1	Code	0x5c	0	
+charstats	0xc4	item1count	Byte	0x61	0	
+charstats	0xc4	item2	Code	0x64	0	
+charstats	0xc4	item2count	Byte	0x69	0	
+charstats	0xc4	item3	Code	0x6c	0	
+charstats	0xc4	item3count	Byte	0x71	0	
+charstats	0xc4	item4	Code	0x74	0	
+charstats	0xc4	item4count	Byte	0x79	0	
+charstats	0xc4	item5	Code	0x7c	0	
+charstats	0xc4	item5count	Byte	0x81	0	
+charstats	0xc4	item6	Code	0x84	0	
+charstats	0xc4	item6count	Byte	0x89	0	
+charstats	0xc4	item7	Code	0x8c	0	
+charstats	0xc4	item7count	Byte	0x91	0	
+charstats	0xc4	item8	Code	0x94	0	
+charstats	0xc4	item8count	Byte	0x99	0	
+charstats	0xc4	item9	Code	0x9c	0	
+charstats	0xc4	item9count	Byte	0xa1	0	
+charstats	0xc4	item10	Code	0xa4	0	
+charstats	0xc4	item10count	Byte	0xa9	0	
+arena	0x1c	Suicide	Dword	0x0	0	
+arena	0x1c	PlayerKill	Dword	0x4	0	
+arena	0x1c	PlayerKillPercent	Dword	0x8	0	
+arena	0x1c	MonsterKill	Dword	0xc	0	
+arena	0x1c	PlayerDeath	Dword	0x10	0	
+arena	0x1c	PlayerDeathPercent	Dword	0x14	0	
+arena	0x1c	MonsterDeath	Dword	0x18	0	
+chartemplate	0xf0	Name	Text	0x0	29	
+chartemplate	0xf0	class	LinkByte	0x1e	0	playerclass:code
+chartemplate	0xf0	act	Byte	0x20	0	
+chartemplate	0xf0	level	Byte	0x1f	0	
+chartemplate	0xf0	str	Byte	0x21	0	
+chartemplate	0xf0	dex	Byte	0x22	0	
+chartemplate	0xf0	vit	Byte	0x24	0	
+chartemplate	0xf0	int	Byte	0x23	0	
+chartemplate	0xf0	Hitpoints	Byte	0x26	0	
+chartemplate	0xf0	Mana	Byte	0x25	0	
+chartemplate	0xf0	ManaRegenBonus	Byte	0x27	0	
+chartemplate	0xf0	Velocity	Byte	0x28	0	
+chartemplate	0xf0	AttackRate	Byte	0x29	0	
+chartemplate	0xf0	OtherRate	Byte	0x2a	0	
+chartemplate	0xf0	RightSkill	Dword	0x2c	0	
+chartemplate	0xf0	Skill1	Dword	0x30	0	
+chartemplate	0xf0	SkillLevel1	Dword	0x54	0	
+chartemplate	0xf0	Skill2	Dword	0x34	0	
+chartemplate	0xf0	SkillLevel2	Dword	0x58	0	
+chartemplate	0xf0	Skill3	Dword	0x38	0	
+chartemplate	0xf0	SkillLevel3	Dword	0x5c	0	
+chartemplate	0xf0	Skill4	Dword	0x3c	0	
+chartemplate	0xf0	SkillLevel4	Dword	0x60	0	
+chartemplate	0xf0	Skill5	Dword	0x40	0	
+chartemplate	0xf0	SkillLevel5	Dword	0x64	0	
+chartemplate	0xf0	Skill6	Dword	0x44	0	
+chartemplate	0xf0	SkillLevel6	Dword	0x68	0	
+chartemplate	0xf0	Skill7	Dword	0x48	0	
+chartemplate	0xf0	SkillLevel7	Dword	0x6c	0	
+chartemplate	0xf0	Skill8	Dword	0x4c	0	
+chartemplate	0xf0	SkillLevel8	Dword	0x70	0	
+chartemplate	0xf0	Skill9	Dword	0x50	0	
+chartemplate	0xf0	SkillLevel9	Dword	0x74	0	
+chartemplate	0xf0	item1	Code	0x78	0	
+chartemplate	0xf0	item1loc	Byte	0x7c	0	
+chartemplate	0xf0	item1count	Byte	0x7d	0	
+chartemplate	0xf0	item2	Code	0x80	0	
+chartemplate	0xf0	item2loc	Byte	0x84	0	
+chartemplate	0xf0	item2count	Byte	0x85	0	
+chartemplate	0xf0	item3	Code	0x88	0	
+chartemplate	0xf0	item3loc	Byte	0x8c	0	
+chartemplate	0xf0	item3count	Byte	0x8d	0	
+chartemplate	0xf0	item4	Code	0x90	0	
+chartemplate	0xf0	item4loc	Byte	0x94	0	
+chartemplate	0xf0	item4count	Byte	0x95	0	
+chartemplate	0xf0	item5	Code	0x98	0	
+chartemplate	0xf0	item5loc	Byte	0x9c	0	
+chartemplate	0xf0	item5count	Byte	0x9d	0	
+chartemplate	0xf0	item6	Code	0xa0	0	
+chartemplate	0xf0	item6loc	Byte	0xa4	0	
+chartemplate	0xf0	item6count	Byte	0xa5	0	
+chartemplate	0xf0	item7	Code	0xa8	0	
+chartemplate	0xf0	item7loc	Byte	0xac	0	
+chartemplate	0xf0	item7count	Byte	0xad	0	
+chartemplate	0xf0	item8	Code	0xb0	0	
+chartemplate	0xf0	item8loc	Byte	0xb4	0	
+chartemplate	0xf0	item8count	Byte	0xb5	0	
+chartemplate	0xf0	item9	Code	0xb8	0	
+chartemplate	0xf0	item9loc	Byte	0xbc	0	
+chartemplate	0xf0	item9count	Byte	0xbd	0	
+chartemplate	0xf0	item10	Code	0xc0	0	
+chartemplate	0xf0	item10loc	Byte	0xc4	0	
+chartemplate	0xf0	item10count	Byte	0xc5	0	
+chartemplate	0xf0	item11	Code	0xc8	0	
+chartemplate	0xf0	item11loc	Byte	0xcc	0	
+chartemplate	0xf0	item11count	Byte	0xcd	0	
+chartemplate	0xf0	item12	Code	0xd0	0	
+chartemplate	0xf0	item12loc	Byte	0xd4	0	
+chartemplate	0xf0	item12count	Byte	0xd5	0	
+chartemplate	0xf0	item13	Code	0xd8	0	
+chartemplate	0xf0	item13loc	Byte	0xdc	0	
+chartemplate	0xf0	item13count	Byte	0xdd	0	
+chartemplate	0xf0	item14	Code	0xe0	0	
+chartemplate	0xf0	item14loc	Byte	0xe4	0	
+chartemplate	0xf0	item14count	Byte	0xe5	0	
+chartemplate	0xf0	item15	Code	0xe8	0	
+chartemplate	0xf0	item15loc	Byte	0xec	0	
+chartemplate	0xf0	item15count	Byte	0xed	0	
+weapons	0x1a8	code	KeyCode	0x80	0	items:code
+weapons	0x1a8	namestr	StringId	0xf4	0	
+weapons	0x1a8	version	Word	0xf6	0	
+weapons	0x1a8	compactsave	Byte	0x143	0	
+weapons	0x1a8	type	LinkWord	0x11e	0	itemtypes:code
+weapons	0x1a8	type2	LinkWord	0x120	0	itemtypes:code
+weapons	0x1a8	hit class	LinkByte	0x13c	0	hitclass:code
+weapons	0x1a8	gemapplytype	Byte	0x13e	0	
+weapons	0x1a8	levelreq	Byte	0x13f	0	
+weapons	0x1a8	magic lvl	Byte	0x140	0	
+weapons	0x1a8	auto prefix	Word	0xf8	0	
+weapons	0x1a8	gamble cost	Dword	0xd4	0	
+weapons	0x1a8	alternategfx	Code	0x90	0	
+weapons	0x1a8	spawnable	Byte	0x133	0	
+weapons	0x1a8	rarity	Byte	0xfc	0	
+weapons	0x1a8	level	Byte	0xfd	0	
+weapons	0x1a8	mindam	Byte	0xfe	0	
+weapons	0x1a8	maxdam	Byte	0xff	0	
+weapons	0x1a8	2handmindam	Byte	0x102	0	
+weapons	0x1a8	2handmaxdam	Byte	0x103	0	
+weapons	0x1a8	minmisdam	Byte	0x100	0	
+weapons	0x1a8	maxmisdam	Byte	0x101	0	
+weapons	0x1a8	minac	Dword	0xcc	0	
+weapons	0x1a8	maxac	Dword	0xd0	0	
+weapons	0x1a8	block	Byte	0x111	0	
+weapons	0x1a8	absorbs	Byte	0x10e	0	
+weapons	0x1a8	rangeadder	Byte	0x104	0	
+weapons	0x1a8	speed	Dword	0xd8	0	
+weapons	0x1a8	strbonus	Word	0x106	0	
+weapons	0x1a8	dexbonus	Word	0x108	0	
+weapons	0x1a8	reqstr	Word	0x10a	0	
+weapons	0x1a8	reqdex	Word	0x10c	0	
+weapons	0x1a8	invwidth	Byte	0x10f	0	
+weapons	0x1a8	invheight	Byte	0x110	0	
+weapons	0x1a8	stackable	Byte	0x132	0	
+weapons	0x1a8	minstack	Dword	0xe4	0	
+weapons	0x1a8	maxstack	Dword	0xe8	0	
+weapons	0x1a8	spawnstack	Dword	0xec	0	
+weapons	0x1a8	flippyfile	Text	0x0	31	
+weapons	0x1a8	invfile	Text	0x20	31	
+weapons	0x1a8	uniqueinvfile	Text	0x40	31	
+weapons	0x1a8	setinvfile	Text	0x60	31	
+weapons	0x1a8	durability	Byte	0x112	0	
+weapons	0x1a8	nodurability	Byte	0x113	0	
+weapons	0x1a8	missile	Byte	0x114	0	
+weapons	0x1a8	component	Byte	0x115	0	
+weapons	0x1a8	cost	Dword	0xe0	0	
+weapons	0x1a8	normcode	Code	0x84	0	
+weapons	0x1a8	ubercode	Code	0x88	0	
+weapons	0x1a8	ultracode	Code	0x8c	0	
+weapons	0x1a8	wclass	Code	0xc0	0	
+weapons	0x1a8	2handedwclass	Code	0xc4	0	
+weapons	0x1a8	1or2handed	Byte	0x13d	0	
+weapons	0x1a8	BetterGem	Code	0xbc	0	
+weapons	0x1a8	rArm	Byte	0x116	0	
+weapons	0x1a8	lArm	Byte	0x117	0	
+weapons	0x1a8	torso	Byte	0x118	0	
+weapons	0x1a8	legs	Byte	0x119	0	
+weapons	0x1a8	rspad	Byte	0x11a	0	
+weapons	0x1a8	lspad	Byte	0x11b	0	
+weapons	0x1a8	2handed	Byte	0x11c	0	
+weapons	0x1a8	useable	Byte	0x11d	0	
+weapons	0x1a8	subtype	Byte	0x122	0	
+weapons	0x1a8	dropsound	LinkWord	0x124	0	sounds:Sound
+weapons	0x1a8	dropsfxframe	Byte	0x128	0	
+weapons	0x1a8	usesound	LinkWord	0x126	0	sounds:Sound
+weapons	0x1a8	unique	Byte	0x129	0	
+weapons	0x1a8	quest	Byte	0x12a	0	
+weapons	0x1a8	questdiffcheck	Byte	0x12b	0	
+weapons	0x1a8	transparent	Byte	0x12c	0	
+weapons	0x1a8	transtbl	Byte	0x12d	0	
+weapons	0x1a8	lightradius	Byte	0x12f	0	
+weapons	0x1a8	belt	Byte	0x130	0	
+weapons	0x1a8	autobelt	Byte	0x131	0	
+weapons	0x1a8	missiletype	Word	0xfa	0	
+weapons	0x1a8	spellicon	Byte	0x134	0	
+weapons	0x1a8	durwarning	Byte	0x135	0	
+weapons	0x1a8	qntwarning	Byte	0x136	0	
+weapons	0x1a8	hasinv	Byte	0x137	0	
+weapons	0x1a8	gemsockets	Byte	0x138	0	
+weapons	0x1a8	gemoffset	Dword	0xf0	0	
+weapons	0x1a8	pSpell	Dword	0x94	0	
+weapons	0x1a8	state	LinkWord	0x98	0	states:state
+weapons	0x1a8	cstate1	LinkWord	0x9a	0	states:state
+weapons	0x1a8	cstate2	LinkWord	0x9c	0	states:state
+weapons	0x1a8	len	Formula	0xb0	0	itemscode
+weapons	0x1a8	stat1	LinkWord	0x9e	0	itemstatcost:stat
+weapons	0x1a8	calc1	Formula	0xa4	0	itemscode
+weapons	0x1a8	stat2	LinkWord	0xa0	0	itemstatcost:stat
+weapons	0x1a8	calc2	Formula	0xa8	0	itemscode
+weapons	0x1a8	stat3	LinkWord	0xa2	0	itemstatcost:stat
+weapons	0x1a8	calc3	Formula	0xac	0	itemscode
+weapons	0x1a8	spelldesc	Byte	0xb4	0	
+weapons	0x1a8	spelldescstr	StringId	0xb6	0	
+weapons	0x1a8	spelldesccalc	Formula	0xb8	0	itemscode
+weapons	0x1a8	SkipName	Byte	0x144	0	
+weapons	0x1a8	bitfield1	Dword	0xdc	0	
+weapons	0x1a8	CharsiMin	Byte	0x148	0	
+weapons	0x1a8	CharsiMax	Byte	0x159	0	
+weapons	0x1a8	CharsiMagicMin	Byte	0x16a	0	
+weapons	0x1a8	CharsiMagicMax	Byte	0x17b	0	
+weapons	0x1a8	CharsiMagicLvl	Byte	0x18c	0	
+weapons	0x1a8	GheedMin	Byte	0x147	0	
+weapons	0x1a8	GheedMax	Byte	0x158	0	
+weapons	0x1a8	GheedMagicMin	Byte	0x169	0	
+weapons	0x1a8	GheedMagicMax	Byte	0x17a	0	
+weapons	0x1a8	GheedMagicLvl	Byte	0x18b	0	
+weapons	0x1a8	AkaraMin	Byte	0x146	0	
+weapons	0x1a8	AkaraMax	Byte	0x157	0	
+weapons	0x1a8	AkaraMagicMin	Byte	0x168	0	
+weapons	0x1a8	AkaraMagicMax	Byte	0x179	0	
+weapons	0x1a8	AkaraMagicLvl	Byte	0x18a	0	
+weapons	0x1a8	FaraMin	Byte	0x149	0	
+weapons	0x1a8	FaraMax	Byte	0x15a	0	
+weapons	0x1a8	FaraMagicMin	Byte	0x16b	0	
+weapons	0x1a8	FaraMagicMax	Byte	0x17c	0	
+weapons	0x1a8	FaraMagicLvl	Byte	0x18d	0	
+weapons	0x1a8	LysanderMin	Byte	0x14a	0	
+weapons	0x1a8	LysanderMax	Byte	0x15b	0	
+weapons	0x1a8	LysanderMagicMin	Byte	0x16c	0	
+weapons	0x1a8	LysanderMagicMax	Byte	0x17d	0	
+weapons	0x1a8	LysanderMagicLvl	Byte	0x18e	0	
+weapons	0x1a8	DrognanMin	Byte	0x14b	0	
+weapons	0x1a8	DrognanMax	Byte	0x15c	0	
+weapons	0x1a8	DrognanMagicMin	Byte	0x16d	0	
+weapons	0x1a8	DrognanMagicMax	Byte	0x17e	0	
+weapons	0x1a8	DrognanMagicLvl	Byte	0x18f	0	
+weapons	0x1a8	HraltiMin	Byte	0x14c	0	
+weapons	0x1a8	HraltiMax	Byte	0x15d	0	
+weapons	0x1a8	HraltiMagicMin	Byte	0x16e	0	
+weapons	0x1a8	HraltiMagicMax	Byte	0x17f	0	
+weapons	0x1a8	HraltiMagicLvl	Byte	0x190	0	
+weapons	0x1a8	AlkorMin	Byte	0x14d	0	
+weapons	0x1a8	AlkorMax	Byte	0x15e	0	
+weapons	0x1a8	AlkorMagicMin	Byte	0x16f	0	
+weapons	0x1a8	AlkorMagicMax	Byte	0x180	0	
+weapons	0x1a8	AlkorMagicLvl	Byte	0x191	0	
+weapons	0x1a8	OrmusMin	Byte	0x14e	0	
+weapons	0x1a8	OrmusMax	Byte	0x15f	0	
+weapons	0x1a8	OrmusMagicMin	Byte	0x170	0	
+weapons	0x1a8	OrmusMagicMax	Byte	0x181	0	
+weapons	0x1a8	OrmusMagicLvl	Byte	0x192	0	
+weapons	0x1a8	ElzixMin	Byte	0x14f	0	
+weapons	0x1a8	ElzixMax	Byte	0x160	0	
+weapons	0x1a8	ElzixMagicMin	Byte	0x171	0	
+weapons	0x1a8	ElzixMagicMax	Byte	0x182	0	
+weapons	0x1a8	ElzixMagicLvl	Byte	0x193	0	
+weapons	0x1a8	AshearaMin	Byte	0x150	0	
+weapons	0x1a8	AshearaMax	Byte	0x161	0	
+weapons	0x1a8	AshearaMagicMin	Byte	0x172	0	
+weapons	0x1a8	AshearaMagicMax	Byte	0x183	0	
+weapons	0x1a8	AshearaMagicLvl	Byte	0x194	0	
+weapons	0x1a8	CainMin	Byte	0x151	0	
+weapons	0x1a8	CainMax	Byte	0x162	0	
+weapons	0x1a8	CainMagicMin	Byte	0x173	0	
+weapons	0x1a8	CainMagicMax	Byte	0x184	0	
+weapons	0x1a8	CainMagicLvl	Byte	0x195	0	
+weapons	0x1a8	HalbuMin	Byte	0x152	0	
+weapons	0x1a8	HalbuMax	Byte	0x163	0	
+weapons	0x1a8	HalbuMagicMin	Byte	0x174	0	
+weapons	0x1a8	HalbuMagicMax	Byte	0x185	0	
+weapons	0x1a8	HalbuMagicLvl	Byte	0x196	0	
+weapons	0x1a8	JamellaMin	Byte	0x153	0	
+weapons	0x1a8	JamellaMax	Byte	0x164	0	
+weapons	0x1a8	JamellaMagicMin	Byte	0x175	0	
+weapons	0x1a8	JamellaMagicMax	Byte	0x186	0	
+weapons	0x1a8	JamellaMagicLvl	Byte	0x197	0	
+weapons	0x1a8	MalahMin	Byte	0x154	0	
+weapons	0x1a8	MalahMax	Byte	0x165	0	
+weapons	0x1a8	MalahMagicMin	Byte	0x176	0	
+weapons	0x1a8	MalahMagicMax	Byte	0x187	0	
+weapons	0x1a8	MalahMagicLvl	Byte	0x198	0	
+weapons	0x1a8	LarzukMin	Byte	0x155	0	
+weapons	0x1a8	LarzukMax	Byte	0x166	0	
+weapons	0x1a8	LarzukMagicMin	Byte	0x177	0	
+weapons	0x1a8	LarzukMagicMax	Byte	0x188	0	
+weapons	0x1a8	LarzukMagicLvl	Byte	0x199	0	
+weapons	0x1a8	DrehyaMin	Byte	0x156	0	
+weapons	0x1a8	DrehyaMax	Byte	0x167	0	
+weapons	0x1a8	DrehyaMagicMin	Byte	0x178	0	
+weapons	0x1a8	DrehyaMagicMax	Byte	0x189	0	
+weapons	0x1a8	DrehyaMagicLvl	Byte	0x19a	0	
+weapons	0x1a8	Transmogrify	Byte	0x139	0	
+weapons	0x1a8	TMogType	Code	0xc8	0	
+weapons	0x1a8	TMogMin	Byte	0x13a	0	
+weapons	0x1a8	TMogMax	Byte	0x13b	0	
+weapons	0x1a8	Transform	Byte	0x141	0	
+weapons	0x1a8	InvTrans	Byte	0x142	0	
+weapons	0x1a8	PermStoreItem	Byte	0x1a4	0	
+weapons	0x1a8	multibuy	Byte	0x1a5	0	
+weapons	0x1a8	NightmareUpgrade	Code	0x19c	0	
+weapons	0x1a8	HellUpgrade	Code	0x1a0	0	
+weapons	0x1a8	Nameable	Byte	0x145	0	
+armor	0x1a8	code	KeyCode	0x80	0	items:code
+armor	0x1a8	namestr	StringId	0xf4	0	
+armor	0x1a8	version	Word	0xf6	0	
+armor	0x1a8	compactsave	Byte	0x143	0	
+armor	0x1a8	type	LinkWord	0x11e	0	itemtypes:code
+armor	0x1a8	type2	LinkWord	0x120	0	itemtypes:code
+armor	0x1a8	hit class	LinkByte	0x13c	0	hitclass:code
+armor	0x1a8	gemapplytype	Byte	0x13e	0	
+armor	0x1a8	levelreq	Byte	0x13f	0	
+armor	0x1a8	magic lvl	Byte	0x140	0	
+armor	0x1a8	auto prefix	Word	0xf8	0	
+armor	0x1a8	gamble cost	Dword	0xd4	0	
+armor	0x1a8	alternategfx	Code	0x90	0	
+armor	0x1a8	spawnable	Byte	0x133	0	
+armor	0x1a8	rarity	Byte	0xfc	0	
+armor	0x1a8	level	Byte	0xfd	0	
+armor	0x1a8	mindam	Byte	0xfe	0	
+armor	0x1a8	maxdam	Byte	0xff	0	
+armor	0x1a8	2handmindam	Byte	0x102	0	
+armor	0x1a8	2handmaxdam	Byte	0x103	0	
+armor	0x1a8	minmisdam	Byte	0x100	0	
+armor	0x1a8	maxmisdam	Byte	0x101	0	
+armor	0x1a8	minac	Dword	0xcc	0	
+armor	0x1a8	maxac	Dword	0xd0	0	
+armor	0x1a8	block	Byte	0x111	0	
+armor	0x1a8	absorbs	Byte	0x10e	0	
+armor	0x1a8	rangeadder	Byte	0x104	0	
+armor	0x1a8	speed	Dword	0xd8	0	
+armor	0x1a8	strbonus	Word	0x106	0	
+armor	0x1a8	dexbonus	Word	0x108	0	
+armor	0x1a8	reqstr	Word	0x10a	0	
+armor	0x1a8	reqdex	Word	0x10c	0	
+armor	0x1a8	invwidth	Byte	0x10f	0	
+armor	0x1a8	invheight	Byte	0x110	0	
+armor	0x1a8	stackable	Byte	0x132	0	
+armor	0x1a8	minstack	Dword	0xe4	0	
+armor	0x1a8	maxstack	Dword	0xe8	0	
+armor	0x1a8	spawnstack	Dword	0xec	0	
+armor	0x1a8	flippyfile	Text	0x0	31	
+armor	0x1a8	invfile	Text	0x20	31	
+armor	0x1a8	uniqueinvfile	Text	0x40	31	
+armor	0x1a8	setinvfile	Text	0x60	31	
+armor	0x1a8	durability	Byte	0x112	0	
+armor	0x1a8	nodurability	Byte	0x113	0	
+armor	0x1a8	missile	Byte	0x114	0	
+armor	0x1a8	component	Byte	0x115	0	
+armor	0x1a8	cost	Dword	0xe0	0	
+armor	0x1a8	normcode	Code	0x84	0	
+armor	0x1a8	ubercode	Code	0x88	0	
+armor	0x1a8	ultracode	Code	0x8c	0	
+armor	0x1a8	wclass	Code	0xc0	0	
+armor	0x1a8	2handedwclass	Code	0xc4	0	
+armor	0x1a8	1or2handed	Byte	0x13d	0	
+armor	0x1a8	BetterGem	Code	0xbc	0	
+armor	0x1a8	rArm	Byte	0x116	0	
+armor	0x1a8	lArm	Byte	0x117	0	
+armor	0x1a8	torso	Byte	0x118	0	
+armor	0x1a8	legs	Byte	0x119	0	
+armor	0x1a8	rspad	Byte	0x11a	0	
+armor	0x1a8	lspad	Byte	0x11b	0	
+armor	0x1a8	2handed	Byte	0x11c	0	
+armor	0x1a8	useable	Byte	0x11d	0	
+armor	0x1a8	subtype	Byte	0x122	0	
+armor	0x1a8	dropsound	LinkWord	0x124	0	sounds:Sound
+armor	0x1a8	dropsfxframe	Byte	0x128	0	
+armor	0x1a8	usesound	LinkWord	0x126	0	sounds:Sound
+armor	0x1a8	unique	Byte	0x129	0	
+armor	0x1a8	quest	Byte	0x12a	0	
+armor	0x1a8	questdiffcheck	Byte	0x12b	0	
+armor	0x1a8	transparent	Byte	0x12c	0	
+armor	0x1a8	transtbl	Byte	0x12d	0	
+armor	0x1a8	lightradius	Byte	0x12f	0	
+armor	0x1a8	belt	Byte	0x130	0	
+armor	0x1a8	autobelt	Byte	0x131	0	
+armor	0x1a8	missiletype	Word	0xfa	0	
+armor	0x1a8	spellicon	Byte	0x134	0	
+armor	0x1a8	durwarning	Byte	0x135	0	
+armor	0x1a8	qntwarning	Byte	0x136	0	
+armor	0x1a8	hasinv	Byte	0x137	0	
+armor	0x1a8	gemsockets	Byte	0x138	0	
+armor	0x1a8	gemoffset	Dword	0xf0	0	
+armor	0x1a8	pSpell	Dword	0x94	0	
+armor	0x1a8	state	LinkWord	0x98	0	states:state
+armor	0x1a8	cstate1	LinkWord	0x9a	0	states:state
+armor	0x1a8	cstate2	LinkWord	0x9c	0	states:state
+armor	0x1a8	len	Formula	0xb0	0	itemscode
+armor	0x1a8	stat1	LinkWord	0x9e	0	itemstatcost:stat
+armor	0x1a8	calc1	Formula	0xa4	0	itemscode
+armor	0x1a8	stat2	LinkWord	0xa0	0	itemstatcost:stat
+armor	0x1a8	calc2	Formula	0xa8	0	itemscode
+armor	0x1a8	stat3	LinkWord	0xa2	0	itemstatcost:stat
+armor	0x1a8	calc3	Formula	0xac	0	itemscode
+armor	0x1a8	spelldesc	Byte	0xb4	0	
+armor	0x1a8	spelldescstr	StringId	0xb6	0	
+armor	0x1a8	spelldesccalc	Formula	0xb8	0	itemscode
+armor	0x1a8	SkipName	Byte	0x144	0	
+armor	0x1a8	bitfield1	Dword	0xdc	0	
+armor	0x1a8	CharsiMin	Byte	0x148	0	
+armor	0x1a8	CharsiMax	Byte	0x159	0	
+armor	0x1a8	CharsiMagicMin	Byte	0x16a	0	
+armor	0x1a8	CharsiMagicMax	Byte	0x17b	0	
+armor	0x1a8	CharsiMagicLvl	Byte	0x18c	0	
+armor	0x1a8	GheedMin	Byte	0x147	0	
+armor	0x1a8	GheedMax	Byte	0x158	0	
+armor	0x1a8	GheedMagicMin	Byte	0x169	0	
+armor	0x1a8	GheedMagicMax	Byte	0x17a	0	
+armor	0x1a8	GheedMagicLvl	Byte	0x18b	0	
+armor	0x1a8	AkaraMin	Byte	0x146	0	
+armor	0x1a8	AkaraMax	Byte	0x157	0	
+armor	0x1a8	AkaraMagicMin	Byte	0x168	0	
+armor	0x1a8	AkaraMagicMax	Byte	0x179	0	
+armor	0x1a8	AkaraMagicLvl	Byte	0x18a	0	
+armor	0x1a8	FaraMin	Byte	0x149	0	
+armor	0x1a8	FaraMax	Byte	0x15a	0	
+armor	0x1a8	FaraMagicMin	Byte	0x16b	0	
+armor	0x1a8	FaraMagicMax	Byte	0x17c	0	
+armor	0x1a8	FaraMagicLvl	Byte	0x18d	0	
+armor	0x1a8	LysanderMin	Byte	0x14a	0	
+armor	0x1a8	LysanderMax	Byte	0x15b	0	
+armor	0x1a8	LysanderMagicMin	Byte	0x16c	0	
+armor	0x1a8	LysanderMagicMax	Byte	0x17d	0	
+armor	0x1a8	LysanderMagicLvl	Byte	0x18e	0	
+armor	0x1a8	DrognanMin	Byte	0x14b	0	
+armor	0x1a8	DrognanMax	Byte	0x15c	0	
+armor	0x1a8	DrognanMagicMin	Byte	0x16d	0	
+armor	0x1a8	DrognanMagicMax	Byte	0x17e	0	
+armor	0x1a8	DrognanMagicLvl	Byte	0x18f	0	
+armor	0x1a8	HraltiMin	Byte	0x14c	0	
+armor	0x1a8	HraltiMax	Byte	0x15d	0	
+armor	0x1a8	HraltiMagicMin	Byte	0x16e	0	
+armor	0x1a8	HraltiMagicMax	Byte	0x17f	0	
+armor	0x1a8	HraltiMagicLvl	Byte	0x190	0	
+armor	0x1a8	AlkorMin	Byte	0x14d	0	
+armor	0x1a8	AlkorMax	Byte	0x15e	0	
+armor	0x1a8	AlkorMagicMin	Byte	0x16f	0	
+armor	0x1a8	AlkorMagicMax	Byte	0x180	0	
+armor	0x1a8	AlkorMagicLvl	Byte	0x191	0	
+armor	0x1a8	OrmusMin	Byte	0x14e	0	
+armor	0x1a8	OrmusMax	Byte	0x15f	0	
+armor	0x1a8	OrmusMagicMin	Byte	0x170	0	
+armor	0x1a8	OrmusMagicMax	Byte	0x181	0	
+armor	0x1a8	OrmusMagicLvl	Byte	0x192	0	
+armor	0x1a8	ElzixMin	Byte	0x14f	0	
+armor	0x1a8	ElzixMax	Byte	0x160	0	
+armor	0x1a8	ElzixMagicMin	Byte	0x171	0	
+armor	0x1a8	ElzixMagicMax	Byte	0x182	0	
+armor	0x1a8	ElzixMagicLvl	Byte	0x193	0	
+armor	0x1a8	AshearaMin	Byte	0x150	0	
+armor	0x1a8	AshearaMax	Byte	0x161	0	
+armor	0x1a8	AshearaMagicMin	Byte	0x172	0	
+armor	0x1a8	AshearaMagicMax	Byte	0x183	0	
+armor	0x1a8	AshearaMagicLvl	Byte	0x194	0	
+armor	0x1a8	CainMin	Byte	0x151	0	
+armor	0x1a8	CainMax	Byte	0x162	0	
+armor	0x1a8	CainMagicMin	Byte	0x173	0	
+armor	0x1a8	CainMagicMax	Byte	0x184	0	
+armor	0x1a8	CainMagicLvl	Byte	0x195	0	
+armor	0x1a8	HalbuMin	Byte	0x152	0	
+armor	0x1a8	HalbuMax	Byte	0x163	0	
+armor	0x1a8	HalbuMagicMin	Byte	0x174	0	
+armor	0x1a8	HalbuMagicMax	Byte	0x185	0	
+armor	0x1a8	HalbuMagicLvl	Byte	0x196	0	
+armor	0x1a8	JamellaMin	Byte	0x153	0	
+armor	0x1a8	JamellaMax	Byte	0x164	0	
+armor	0x1a8	JamellaMagicMin	Byte	0x175	0	
+armor	0x1a8	JamellaMagicMax	Byte	0x186	0	
+armor	0x1a8	JamellaMagicLvl	Byte	0x197	0	
+armor	0x1a8	MalahMin	Byte	0x154	0	
+armor	0x1a8	MalahMax	Byte	0x165	0	
+armor	0x1a8	MalahMagicMin	Byte	0x176	0	
+armor	0x1a8	MalahMagicMax	Byte	0x187	0	
+armor	0x1a8	MalahMagicLvl	Byte	0x198	0	
+armor	0x1a8	LarzukMin	Byte	0x155	0	
+armor	0x1a8	LarzukMax	Byte	0x166	0	
+armor	0x1a8	LarzukMagicMin	Byte	0x177	0	
+armor	0x1a8	LarzukMagicMax	Byte	0x188	0	
+armor	0x1a8	LarzukMagicLvl	Byte	0x199	0	
+armor	0x1a8	DrehyaMin	Byte	0x156	0	
+armor	0x1a8	DrehyaMax	Byte	0x167	0	
+armor	0x1a8	DrehyaMagicMin	Byte	0x178	0	
+armor	0x1a8	DrehyaMagicMax	Byte	0x189	0	
+armor	0x1a8	DrehyaMagicLvl	Byte	0x19a	0	
+armor	0x1a8	Transmogrify	Byte	0x139	0	
+armor	0x1a8	TMogType	Code	0xc8	0	
+armor	0x1a8	TMogMin	Byte	0x13a	0	
+armor	0x1a8	TMogMax	Byte	0x13b	0	
+armor	0x1a8	Transform	Byte	0x141	0	
+armor	0x1a8	InvTrans	Byte	0x142	0	
+armor	0x1a8	PermStoreItem	Byte	0x1a4	0	
+armor	0x1a8	multibuy	Byte	0x1a5	0	
+armor	0x1a8	NightmareUpgrade	Code	0x19c	0	
+armor	0x1a8	HellUpgrade	Code	0x1a0	0	
+armor	0x1a8	Nameable	Byte	0x145	0	
+misc	0x1a8	code	KeyCode	0x80	0	items:code
+misc	0x1a8	namestr	StringId	0xf4	0	
+misc	0x1a8	version	Word	0xf6	0	
+misc	0x1a8	compactsave	Byte	0x143	0	
+misc	0x1a8	type	LinkWord	0x11e	0	itemtypes:code
+misc	0x1a8	type2	LinkWord	0x120	0	itemtypes:code
+misc	0x1a8	hit class	LinkByte	0x13c	0	hitclass:code
+misc	0x1a8	gemapplytype	Byte	0x13e	0	
+misc	0x1a8	levelreq	Byte	0x13f	0	
+misc	0x1a8	magic lvl	Byte	0x140	0	
+misc	0x1a8	auto prefix	Word	0xf8	0	
+misc	0x1a8	gamble cost	Dword	0xd4	0	
+misc	0x1a8	alternategfx	Code	0x90	0	
+misc	0x1a8	spawnable	Byte	0x133	0	
+misc	0x1a8	rarity	Byte	0xfc	0	
+misc	0x1a8	level	Byte	0xfd	0	
+misc	0x1a8	mindam	Byte	0xfe	0	
+misc	0x1a8	maxdam	Byte	0xff	0	
+misc	0x1a8	2handmindam	Byte	0x102	0	
+misc	0x1a8	2handmaxdam	Byte	0x103	0	
+misc	0x1a8	minmisdam	Byte	0x100	0	
+misc	0x1a8	maxmisdam	Byte	0x101	0	
+misc	0x1a8	minac	Dword	0xcc	0	
+misc	0x1a8	maxac	Dword	0xd0	0	
+misc	0x1a8	block	Byte	0x111	0	
+misc	0x1a8	absorbs	Byte	0x10e	0	
+misc	0x1a8	rangeadder	Byte	0x104	0	
+misc	0x1a8	speed	Dword	0xd8	0	
+misc	0x1a8	strbonus	Word	0x106	0	
+misc	0x1a8	dexbonus	Word	0x108	0	
+misc	0x1a8	reqstr	Word	0x10a	0	
+misc	0x1a8	reqdex	Word	0x10c	0	
+misc	0x1a8	invwidth	Byte	0x10f	0	
+misc	0x1a8	invheight	Byte	0x110	0	
+misc	0x1a8	stackable	Byte	0x132	0	
+misc	0x1a8	minstack	Dword	0xe4	0	
+misc	0x1a8	maxstack	Dword	0xe8	0	
+misc	0x1a8	spawnstack	Dword	0xec	0	
+misc	0x1a8	flippyfile	Text	0x0	31	
+misc	0x1a8	invfile	Text	0x20	31	
+misc	0x1a8	uniqueinvfile	Text	0x40	31	
+misc	0x1a8	setinvfile	Text	0x60	31	
+misc	0x1a8	durability	Byte	0x112	0	
+misc	0x1a8	nodurability	Byte	0x113	0	
+misc	0x1a8	missile	Byte	0x114	0	
+misc	0x1a8	component	Byte	0x115	0	
+misc	0x1a8	cost	Dword	0xe0	0	
+misc	0x1a8	normcode	Code	0x84	0	
+misc	0x1a8	ubercode	Code	0x88	0	
+misc	0x1a8	ultracode	Code	0x8c	0	
+misc	0x1a8	wclass	Code	0xc0	0	
+misc	0x1a8	2handedwclass	Code	0xc4	0	
+misc	0x1a8	1or2handed	Byte	0x13d	0	
+misc	0x1a8	BetterGem	Code	0xbc	0	
+misc	0x1a8	rArm	Byte	0x116	0	
+misc	0x1a8	lArm	Byte	0x117	0	
+misc	0x1a8	torso	Byte	0x118	0	
+misc	0x1a8	legs	Byte	0x119	0	
+misc	0x1a8	rspad	Byte	0x11a	0	
+misc	0x1a8	lspad	Byte	0x11b	0	
+misc	0x1a8	2handed	Byte	0x11c	0	
+misc	0x1a8	useable	Byte	0x11d	0	
+misc	0x1a8	subtype	Byte	0x122	0	
+misc	0x1a8	dropsound	LinkWord	0x124	0	sounds:Sound
+misc	0x1a8	dropsfxframe	Byte	0x128	0	
+misc	0x1a8	usesound	LinkWord	0x126	0	sounds:Sound
+misc	0x1a8	unique	Byte	0x129	0	
+misc	0x1a8	quest	Byte	0x12a	0	
+misc	0x1a8	questdiffcheck	Byte	0x12b	0	
+misc	0x1a8	transparent	Byte	0x12c	0	
+misc	0x1a8	transtbl	Byte	0x12d	0	
+misc	0x1a8	lightradius	Byte	0x12f	0	
+misc	0x1a8	belt	Byte	0x130	0	
+misc	0x1a8	autobelt	Byte	0x131	0	
+misc	0x1a8	missiletype	Word	0xfa	0	
+misc	0x1a8	spellicon	Byte	0x134	0	
+misc	0x1a8	durwarning	Byte	0x135	0	
+misc	0x1a8	qntwarning	Byte	0x136	0	
+misc	0x1a8	hasinv	Byte	0x137	0	
+misc	0x1a8	gemsockets	Byte	0x138	0	
+misc	0x1a8	gemoffset	Dword	0xf0	0	
+misc	0x1a8	pSpell	Dword	0x94	0	
+misc	0x1a8	state	LinkWord	0x98	0	states:state
+misc	0x1a8	cstate1	LinkWord	0x9a	0	states:state
+misc	0x1a8	cstate2	LinkWord	0x9c	0	states:state
+misc	0x1a8	len	Formula	0xb0	0	itemscode
+misc	0x1a8	stat1	LinkWord	0x9e	0	itemstatcost:stat
+misc	0x1a8	calc1	Formula	0xa4	0	itemscode
+misc	0x1a8	stat2	LinkWord	0xa0	0	itemstatcost:stat
+misc	0x1a8	calc2	Formula	0xa8	0	itemscode
+misc	0x1a8	stat3	LinkWord	0xa2	0	itemstatcost:stat
+misc	0x1a8	calc3	Formula	0xac	0	itemscode
+misc	0x1a8	spelldesc	Byte	0xb4	0	
+misc	0x1a8	spelldescstr	StringId	0xb6	0	
+misc	0x1a8	spelldesccalc	Formula	0xb8	0	itemscode
+misc	0x1a8	SkipName	Byte	0x144	0	
+misc	0x1a8	bitfield1	Dword	0xdc	0	
+misc	0x1a8	CharsiMin	Byte	0x148	0	
+misc	0x1a8	CharsiMax	Byte	0x159	0	
+misc	0x1a8	CharsiMagicMin	Byte	0x16a	0	
+misc	0x1a8	CharsiMagicMax	Byte	0x17b	0	
+misc	0x1a8	CharsiMagicLvl	Byte	0x18c	0	
+misc	0x1a8	GheedMin	Byte	0x147	0	
+misc	0x1a8	GheedMax	Byte	0x158	0	
+misc	0x1a8	GheedMagicMin	Byte	0x169	0	
+misc	0x1a8	GheedMagicMax	Byte	0x17a	0	
+misc	0x1a8	GheedMagicLvl	Byte	0x18b	0	
+misc	0x1a8	AkaraMin	Byte	0x146	0	
+misc	0x1a8	AkaraMax	Byte	0x157	0	
+misc	0x1a8	AkaraMagicMin	Byte	0x168	0	
+misc	0x1a8	AkaraMagicMax	Byte	0x179	0	
+misc	0x1a8	AkaraMagicLvl	Byte	0x18a	0	
+misc	0x1a8	FaraMin	Byte	0x149	0	
+misc	0x1a8	FaraMax	Byte	0x15a	0	
+misc	0x1a8	FaraMagicMin	Byte	0x16b	0	
+misc	0x1a8	FaraMagicMax	Byte	0x17c	0	
+misc	0x1a8	FaraMagicLvl	Byte	0x18d	0	
+misc	0x1a8	LysanderMin	Byte	0x14a	0	
+misc	0x1a8	LysanderMax	Byte	0x15b	0	
+misc	0x1a8	LysanderMagicMin	Byte	0x16c	0	
+misc	0x1a8	LysanderMagicMax	Byte	0x17d	0	
+misc	0x1a8	LysanderMagicLvl	Byte	0x18e	0	
+misc	0x1a8	DrognanMin	Byte	0x14b	0	
+misc	0x1a8	DrognanMax	Byte	0x15c	0	
+misc	0x1a8	DrognanMagicMin	Byte	0x16d	0	
+misc	0x1a8	DrognanMagicMax	Byte	0x17e	0	
+misc	0x1a8	DrognanMagicLvl	Byte	0x18f	0	
+misc	0x1a8	HraltiMin	Byte	0x14c	0	
+misc	0x1a8	HraltiMax	Byte	0x15d	0	
+misc	0x1a8	HraltiMagicMin	Byte	0x16e	0	
+misc	0x1a8	HraltiMagicMax	Byte	0x17f	0	
+misc	0x1a8	HraltiMagicLvl	Byte	0x190	0	
+misc	0x1a8	AlkorMin	Byte	0x14d	0	
+misc	0x1a8	AlkorMax	Byte	0x15e	0	
+misc	0x1a8	AlkorMagicMin	Byte	0x16f	0	
+misc	0x1a8	AlkorMagicMax	Byte	0x180	0	
+misc	0x1a8	AlkorMagicLvl	Byte	0x191	0	
+misc	0x1a8	OrmusMin	Byte	0x14e	0	
+misc	0x1a8	OrmusMax	Byte	0x15f	0	
+misc	0x1a8	OrmusMagicMin	Byte	0x170	0	
+misc	0x1a8	OrmusMagicMax	Byte	0x181	0	
+misc	0x1a8	OrmusMagicLvl	Byte	0x192	0	
+misc	0x1a8	ElzixMin	Byte	0x14f	0	
+misc	0x1a8	ElzixMax	Byte	0x160	0	
+misc	0x1a8	ElzixMagicMin	Byte	0x171	0	
+misc	0x1a8	ElzixMagicMax	Byte	0x182	0	
+misc	0x1a8	ElzixMagicLvl	Byte	0x193	0	
+misc	0x1a8	AshearaMin	Byte	0x150	0	
+misc	0x1a8	AshearaMax	Byte	0x161	0	
+misc	0x1a8	AshearaMagicMin	Byte	0x172	0	
+misc	0x1a8	AshearaMagicMax	Byte	0x183	0	
+misc	0x1a8	AshearaMagicLvl	Byte	0x194	0	
+misc	0x1a8	CainMin	Byte	0x151	0	
+misc	0x1a8	CainMax	Byte	0x162	0	
+misc	0x1a8	CainMagicMin	Byte	0x173	0	
+misc	0x1a8	CainMagicMax	Byte	0x184	0	
+misc	0x1a8	CainMagicLvl	Byte	0x195	0	
+misc	0x1a8	HalbuMin	Byte	0x152	0	
+misc	0x1a8	HalbuMax	Byte	0x163	0	
+misc	0x1a8	HalbuMagicMin	Byte	0x174	0	
+misc	0x1a8	HalbuMagicMax	Byte	0x185	0	
+misc	0x1a8	HalbuMagicLvl	Byte	0x196	0	
+misc	0x1a8	JamellaMin	Byte	0x153	0	
+misc	0x1a8	JamellaMax	Byte	0x164	0	
+misc	0x1a8	JamellaMagicMin	Byte	0x175	0	
+misc	0x1a8	JamellaMagicMax	Byte	0x186	0	
+misc	0x1a8	JamellaMagicLvl	Byte	0x197	0	
+misc	0x1a8	MalahMin	Byte	0x154	0	
+misc	0x1a8	MalahMax	Byte	0x165	0	
+misc	0x1a8	MalahMagicMin	Byte	0x176	0	
+misc	0x1a8	MalahMagicMax	Byte	0x187	0	
+misc	0x1a8	MalahMagicLvl	Byte	0x198	0	
+misc	0x1a8	LarzukMin	Byte	0x155	0	
+misc	0x1a8	LarzukMax	Byte	0x166	0	
+misc	0x1a8	LarzukMagicMin	Byte	0x177	0	
+misc	0x1a8	LarzukMagicMax	Byte	0x188	0	
+misc	0x1a8	LarzukMagicLvl	Byte	0x199	0	
+misc	0x1a8	DrehyaMin	Byte	0x156	0	
+misc	0x1a8	DrehyaMax	Byte	0x167	0	
+misc	0x1a8	DrehyaMagicMin	Byte	0x178	0	
+misc	0x1a8	DrehyaMagicMax	Byte	0x189	0	
+misc	0x1a8	DrehyaMagicLvl	Byte	0x19a	0	
+misc	0x1a8	Transmogrify	Byte	0x139	0	
+misc	0x1a8	TMogType	Code	0xc8	0	
+misc	0x1a8	TMogMin	Byte	0x13a	0	
+misc	0x1a8	TMogMax	Byte	0x13b	0	
+misc	0x1a8	Transform	Byte	0x141	0	
+misc	0x1a8	InvTrans	Byte	0x142	0	
+misc	0x1a8	PermStoreItem	Byte	0x1a4	0	
+misc	0x1a8	multibuy	Byte	0x1a5	0	
+misc	0x1a8	NightmareUpgrade	Code	0x19c	0	
+misc	0x1a8	HellUpgrade	Code	0x1a0	0	
+misc	0x1a8	Nameable	Byte	0x145	0	
+magicsuffix	0x90	name	Text	0x0	31	
+magicsuffix	0x90	spawnable	Byte	0x54	0	
+magicsuffix	0x90	level	Dword	0x58	0	
+magicsuffix	0x90	group	Dword	0x5c	0	
+magicsuffix	0x90	version	Word	0x22	0	
+magicsuffix	0x90	divide	Dword	0x84	0	
+magicsuffix	0x90	multiply	Dword	0x88	0	
+magicsuffix	0x90	add	Dword	0x8c	0	
+magicsuffix	0x90	rare	Byte	0x64	0	
+magicsuffix	0x90	maxlevel	Dword	0x60	0	
+magicsuffix	0x90	levelreq	Byte	0x65	0	
+magicsuffix	0x90	classspecific	LinkByte	0x66	0	playerclass:code
+magicsuffix	0x90	class	LinkByte	0x67	0	playerclass:code
+magicsuffix	0x90	classlevelreq	Byte	0x68	0	
+magicsuffix	0x90	itype1	LinkWord	0x6a	0	itemtypes:code
+magicsuffix	0x90	itype2	LinkWord	0x6c	0	itemtypes:code
+magicsuffix	0x90	itype3	LinkWord	0x6e	0	itemtypes:code
+magicsuffix	0x90	itype4	LinkWord	0x70	0	itemtypes:code
+magicsuffix	0x90	itype5	LinkWord	0x72	0	itemtypes:code
+magicsuffix	0x90	itype6	LinkWord	0x74	0	itemtypes:code
+magicsuffix	0x90	itype7	LinkWord	0x76	0	itemtypes:code
+magicsuffix	0x90	etype1	LinkWord	0x78	0	itemtypes:code
+magicsuffix	0x90	etype2	LinkWord	0x7a	0	itemtypes:code
+magicsuffix	0x90	etype3	LinkWord	0x7c	0	itemtypes:code
+magicsuffix	0x90	etype4	LinkWord	0x7e	0	itemtypes:code
+magicsuffix	0x90	etype5	LinkWord	0x80	0	itemtypes:code
+magicsuffix	0x90	transformcolor	LinkByte	0x56	0	colors:code
+magicsuffix	0x90	frequency	Byte	0x82	0	
+magicsuffix	0x90	mod1code	LinkDword	0x24	0	properties:code
+magicsuffix	0x90	mod1param	Parameter	0x28	0	
+magicsuffix	0x90	mod1min	Dword	0x2c	0	
+magicsuffix	0x90	mod1max	Dword	0x30	0	
+magicsuffix	0x90	mod2code	LinkDword	0x34	0	properties:code
+magicsuffix	0x90	mod2param	Parameter	0x38	0	
+magicsuffix	0x90	mod2min	Dword	0x3c	0	
+magicsuffix	0x90	mod2max	Dword	0x40	0	
+magicsuffix	0x90	mod3code	LinkDword	0x44	0	properties:code
+magicsuffix	0x90	mod3param	Parameter	0x48	0	
+magicsuffix	0x90	mod3min	Dword	0x4c	0	
+magicsuffix	0x90	mod3max	Dword	0x50	0	
+magicprefix	0x90	name	Text	0x0	31	
+magicprefix	0x90	spawnable	Byte	0x54	0	
+magicprefix	0x90	level	Dword	0x58	0	
+magicprefix	0x90	group	Dword	0x5c	0	
+magicprefix	0x90	version	Word	0x22	0	
+magicprefix	0x90	divide	Dword	0x84	0	
+magicprefix	0x90	multiply	Dword	0x88	0	
+magicprefix	0x90	add	Dword	0x8c	0	
+magicprefix	0x90	rare	Byte	0x64	0	
+magicprefix	0x90	maxlevel	Dword	0x60	0	
+magicprefix	0x90	levelreq	Byte	0x65	0	
+magicprefix	0x90	classspecific	LinkByte	0x66	0	playerclass:code
+magicprefix	0x90	class	LinkByte	0x67	0	playerclass:code
+magicprefix	0x90	classlevelreq	Byte	0x68	0	
+magicprefix	0x90	itype1	LinkWord	0x6a	0	itemtypes:code
+magicprefix	0x90	itype2	LinkWord	0x6c	0	itemtypes:code
+magicprefix	0x90	itype3	LinkWord	0x6e	0	itemtypes:code
+magicprefix	0x90	itype4	LinkWord	0x70	0	itemtypes:code
+magicprefix	0x90	itype5	LinkWord	0x72	0	itemtypes:code
+magicprefix	0x90	itype6	LinkWord	0x74	0	itemtypes:code
+magicprefix	0x90	itype7	LinkWord	0x76	0	itemtypes:code
+magicprefix	0x90	etype1	LinkWord	0x78	0	itemtypes:code
+magicprefix	0x90	etype2	LinkWord	0x7a	0	itemtypes:code
+magicprefix	0x90	etype3	LinkWord	0x7c	0	itemtypes:code
+magicprefix	0x90	etype4	LinkWord	0x7e	0	itemtypes:code
+magicprefix	0x90	etype5	LinkWord	0x80	0	itemtypes:code
+magicprefix	0x90	transformcolor	LinkByte	0x56	0	colors:code
+magicprefix	0x90	frequency	Byte	0x82	0	
+magicprefix	0x90	mod1code	LinkDword	0x24	0	properties:code
+magicprefix	0x90	mod1param	Parameter	0x28	0	
+magicprefix	0x90	mod1min	Dword	0x2c	0	
+magicprefix	0x90	mod1max	Dword	0x30	0	
+magicprefix	0x90	mod2code	LinkDword	0x34	0	properties:code
+magicprefix	0x90	mod2param	Parameter	0x38	0	
+magicprefix	0x90	mod2min	Dword	0x3c	0	
+magicprefix	0x90	mod2max	Dword	0x40	0	
+magicprefix	0x90	mod3code	LinkDword	0x44	0	properties:code
+magicprefix	0x90	mod3param	Parameter	0x48	0	
+magicprefix	0x90	mod3min	Dword	0x4c	0	
+magicprefix	0x90	mod3max	Dword	0x50	0	
+automagic	0x90	name	Text	0x0	31	
+automagic	0x90	spawnable	Byte	0x54	0	
+automagic	0x90	level	Dword	0x58	0	
+automagic	0x90	group	Dword	0x5c	0	
+automagic	0x90	version	Word	0x22	0	
+automagic	0x90	divide	Dword	0x84	0	
+automagic	0x90	multiply	Dword	0x88	0	
+automagic	0x90	add	Dword	0x8c	0	
+automagic	0x90	rare	Byte	0x64	0	
+automagic	0x90	maxlevel	Dword	0x60	0	
+automagic	0x90	levelreq	Byte	0x65	0	
+automagic	0x90	classspecific	LinkByte	0x66	0	playerclass:code
+automagic	0x90	class	LinkByte	0x67	0	playerclass:code
+automagic	0x90	classlevelreq	Byte	0x68	0	
+automagic	0x90	itype1	LinkWord	0x6a	0	itemtypes:code
+automagic	0x90	itype2	LinkWord	0x6c	0	itemtypes:code
+automagic	0x90	itype3	LinkWord	0x6e	0	itemtypes:code
+automagic	0x90	itype4	LinkWord	0x70	0	itemtypes:code
+automagic	0x90	itype5	LinkWord	0x72	0	itemtypes:code
+automagic	0x90	itype6	LinkWord	0x74	0	itemtypes:code
+automagic	0x90	itype7	LinkWord	0x76	0	itemtypes:code
+automagic	0x90	etype1	LinkWord	0x78	0	itemtypes:code
+automagic	0x90	etype2	LinkWord	0x7a	0	itemtypes:code
+automagic	0x90	etype3	LinkWord	0x7c	0	itemtypes:code
+automagic	0x90	etype4	LinkWord	0x7e	0	itemtypes:code
+automagic	0x90	etype5	LinkWord	0x80	0	itemtypes:code
+automagic	0x90	transformcolor	LinkByte	0x56	0	colors:code
+automagic	0x90	frequency	Byte	0x82	0	
+automagic	0x90	mod1code	LinkDword	0x24	0	properties:code
+automagic	0x90	mod1param	Parameter	0x28	0	
+automagic	0x90	mod1min	Dword	0x2c	0	
+automagic	0x90	mod1max	Dword	0x30	0	
+automagic	0x90	mod2code	LinkDword	0x34	0	properties:code
+automagic	0x90	mod2param	Parameter	0x38	0	
+automagic	0x90	mod2min	Dword	0x3c	0	
+automagic	0x90	mod2max	Dword	0x40	0	
+automagic	0x90	mod3code	LinkDword	0x44	0	properties:code
+automagic	0x90	mod3param	Parameter	0x48	0	
+automagic	0x90	mod3min	Dword	0x4c	0	
+automagic	0x90	mod3max	Dword	0x50	0	
+raresuffix	0x48	name	Text	0x26	31	
+raresuffix	0x48	version	Word	0xe	0	
+raresuffix	0x48	itype1	LinkWord	0x10	0	itemtypes:code
+raresuffix	0x48	itype2	LinkWord	0x12	0	itemtypes:code
+raresuffix	0x48	itype3	LinkWord	0x14	0	itemtypes:code
+raresuffix	0x48	itype4	LinkWord	0x16	0	itemtypes:code
+raresuffix	0x48	itype5	LinkWord	0x18	0	itemtypes:code
+raresuffix	0x48	itype6	LinkWord	0x1a	0	itemtypes:code
+raresuffix	0x48	itype7	LinkWord	0x1c	0	itemtypes:code
+raresuffix	0x48	etype1	LinkWord	0x1e	0	itemtypes:code
+raresuffix	0x48	etype2	LinkWord	0x20	0	itemtypes:code
+raresuffix	0x48	etype3	LinkWord	0x22	0	itemtypes:code
+raresuffix	0x48	etype4	LinkWord	0x24	0	itemtypes:code
+rareprefix	0x48	name	Text	0x26	31	
+rareprefix	0x48	version	Word	0xe	0	
+rareprefix	0x48	itype1	LinkWord	0x10	0	itemtypes:code
+rareprefix	0x48	itype2	LinkWord	0x12	0	itemtypes:code
+rareprefix	0x48	itype3	LinkWord	0x14	0	itemtypes:code
+rareprefix	0x48	itype4	LinkWord	0x16	0	itemtypes:code
+rareprefix	0x48	itype5	LinkWord	0x18	0	itemtypes:code
+rareprefix	0x48	itype6	LinkWord	0x1a	0	itemtypes:code
+rareprefix	0x48	itype7	LinkWord	0x1c	0	itemtypes:code
+rareprefix	0x48	etype1	LinkWord	0x1e	0	itemtypes:code
+rareprefix	0x48	etype2	LinkWord	0x20	0	itemtypes:code
+rareprefix	0x48	etype3	LinkWord	0x22	0	itemtypes:code
+rareprefix	0x48	etype4	LinkWord	0x24	0	itemtypes:code
+uniqueitems	0x14c	index	Text	0x2	31	
+uniqueitems	0x14c	version	Word	0x24	0	
+uniqueitems	0x14c	enabled	Bit	0x2c	0	
+uniqueitems	0x14c	ladder	Bit	0x2c	3	
+uniqueitems	0x14c	code	Code	0x28	0	
+uniqueitems	0x14c	rarity	Word	0x30	0	
+uniqueitems	0x14c	lvl	Word	0x34	0	
+uniqueitems	0x14c	lvl req	Word	0x36	0	
+uniqueitems	0x14c	nolimit	Bit	0x2c	1	
+uniqueitems	0x14c	carry1	Bit	0x2c	2	
+uniqueitems	0x14c	chrtransform	LinkByte	0x38	0	colors:code
+uniqueitems	0x14c	invtransform	LinkByte	0x39	0	colors:code
+uniqueitems	0x14c	flippyfile	Text	0x3a	31	
+uniqueitems	0x14c	invfile	Text	0x5a	31	
+uniqueitems	0x14c	cost mult	Dword	0x7c	0	
+uniqueitems	0x14c	cost add	Dword	0x80	0	
+uniqueitems	0x14c	dropsound	LinkWord	0x84	0	sounds:Sound
+uniqueitems	0x14c	dropsfxframe	Byte	0x88	0	
+uniqueitems	0x14c	usesound	LinkWord	0x86	0	sounds:Sound
+uniqueitems	0x14c	prop1	LinkDword	0x8c	0	properties:code
+uniqueitems	0x14c	par1	Parameter	0x90	0	
+uniqueitems	0x14c	min1	Dword	0x94	0	
+uniqueitems	0x14c	max1	Dword	0x98	0	
+uniqueitems	0x14c	prop2	LinkDword	0x9c	0	properties:code
+uniqueitems	0x14c	par2	Parameter	0xa0	0	
+uniqueitems	0x14c	min2	Dword	0xa4	0	
+uniqueitems	0x14c	max2	Dword	0xa8	0	
+uniqueitems	0x14c	prop3	LinkDword	0xac	0	properties:code
+uniqueitems	0x14c	par3	Parameter	0xb0	0	
+uniqueitems	0x14c	min3	Dword	0xb4	0	
+uniqueitems	0x14c	max3	Dword	0xb8	0	
+uniqueitems	0x14c	prop4	LinkDword	0xbc	0	properties:code
+uniqueitems	0x14c	par4	Parameter	0xc0	0	
+uniqueitems	0x14c	min4	Dword	0xc4	0	
+uniqueitems	0x14c	max4	Dword	0xc8	0	
+uniqueitems	0x14c	prop5	LinkDword	0xcc	0	properties:code
+uniqueitems	0x14c	par5	Parameter	0xd0	0	
+uniqueitems	0x14c	min5	Dword	0xd4	0	
+uniqueitems	0x14c	max5	Dword	0xd8	0	
+uniqueitems	0x14c	prop6	LinkDword	0xdc	0	properties:code
+uniqueitems	0x14c	par6	Parameter	0xe0	0	
+uniqueitems	0x14c	min6	Dword	0xe4	0	
+uniqueitems	0x14c	max6	Dword	0xe8	0	
+uniqueitems	0x14c	prop7	LinkDword	0xec	0	properties:code
+uniqueitems	0x14c	par7	Parameter	0xf0	0	
+uniqueitems	0x14c	min7	Dword	0xf4	0	
+uniqueitems	0x14c	max7	Dword	0xf8	0	
+uniqueitems	0x14c	prop8	LinkDword	0xfc	0	properties:code
+uniqueitems	0x14c	par8	Parameter	0x100	0	
+uniqueitems	0x14c	min8	Dword	0x104	0	
+uniqueitems	0x14c	max8	Dword	0x108	0	
+uniqueitems	0x14c	prop9	LinkDword	0x10c	0	properties:code
+uniqueitems	0x14c	par9	Parameter	0x110	0	
+uniqueitems	0x14c	min9	Dword	0x114	0	
+uniqueitems	0x14c	max9	Dword	0x118	0	
+uniqueitems	0x14c	prop10	LinkDword	0x11c	0	properties:code
+uniqueitems	0x14c	par10	Parameter	0x120	0	
+uniqueitems	0x14c	min10	Dword	0x124	0	
+uniqueitems	0x14c	max10	Dword	0x128	0	
+uniqueitems	0x14c	prop11	LinkDword	0x12c	0	properties:code
+uniqueitems	0x14c	par11	Parameter	0x130	0	
+uniqueitems	0x14c	min11	Dword	0x134	0	
+uniqueitems	0x14c	max11	Dword	0x138	0	
+uniqueitems	0x14c	prop12	LinkDword	0x13c	0	properties:code
+uniqueitems	0x14c	par12	Parameter	0x140	0	
+uniqueitems	0x14c	min12	Dword	0x144	0	
+uniqueitems	0x14c	max12	Dword	0x148	0	
+sets	0x128	index	KeyNameWord	0x0	0	sets:index
+sets	0x128	name	StringId	0x2	0	
+sets	0x128	version	Word	0x4	0	
+sets	0x128	pcode2a	LinkDword	0x10	0	properties:code
+sets	0x128	pparam2a	Parameter	0x14	0	
+sets	0x128	pmin2a	Dword	0x18	0	
+sets	0x128	pmax2a	Dword	0x1c	0	
+sets	0x128	pcode2b	LinkDword	0x20	0	properties:code
+sets	0x128	pparam2b	Parameter	0x24	0	
+sets	0x128	pmin2b	Dword	0x28	0	
+sets	0x128	pmax2b	Dword	0x2c	0	
+sets	0x128	pcode3a	LinkDword	0x30	0	properties:code
+sets	0x128	pparam3a	Parameter	0x34	0	
+sets	0x128	pmin3a	Dword	0x38	0	
+sets	0x128	pmax3a	Dword	0x3c	0	
+sets	0x128	pcode3b	LinkDword	0x40	0	properties:code
+sets	0x128	pparam3b	Parameter	0x44	0	
+sets	0x128	pmin3b	Dword	0x48	0	
+sets	0x128	pmax3b	Dword	0x4c	0	
+sets	0x128	pcode4a	LinkDword	0x50	0	properties:code
+sets	0x128	pparam4a	Parameter	0x54	0	
+sets	0x128	pmin4a	Dword	0x58	0	
+sets	0x128	pmax4a	Dword	0x5c	0	
+sets	0x128	pcode4b	LinkDword	0x60	0	properties:code
+sets	0x128	pparam4b	Parameter	0x64	0	
+sets	0x128	pmin4b	Dword	0x68	0	
+sets	0x128	pmax4b	Dword	0x6c	0	
+sets	0x128	pcode5a	LinkDword	0x70	0	properties:code
+sets	0x128	pparam5a	Parameter	0x74	0	
+sets	0x128	pmin5a	Dword	0x78	0	
+sets	0x128	pmax5a	Dword	0x7c	0	
+sets	0x128	pcode5b	LinkDword	0x80	0	properties:code
+sets	0x128	pparam5b	Parameter	0x84	0	
+sets	0x128	pmin5b	Dword	0x88	0	
+sets	0x128	pmax5b	Dword	0x8c	0	
+sets	0x128	fcode1	LinkDword	0x90	0	properties:code
+sets	0x128	fparam1	Parameter	0x94	0	
+sets	0x128	fmin1	Dword	0x98	0	
+sets	0x128	fmax1	Dword	0x9c	0	
+sets	0x128	fcode2	LinkDword	0xa0	0	properties:code
+sets	0x128	fparam2	Parameter	0xa4	0	
+sets	0x128	fmin2	Dword	0xa8	0	
+sets	0x128	fmax2	Dword	0xac	0	
+sets	0x128	fcode3	LinkDword	0xb0	0	properties:code
+sets	0x128	fparam3	Parameter	0xb4	0	
+sets	0x128	fmin3	Dword	0xb8	0	
+sets	0x128	fmax3	Dword	0xbc	0	
+sets	0x128	fcode4	LinkDword	0xc0	0	properties:code
+sets	0x128	fparam4	Parameter	0xc4	0	
+sets	0x128	fmin4	Dword	0xc8	0	
+sets	0x128	fmax4	Dword	0xcc	0	
+sets	0x128	fcode5	LinkDword	0xd0	0	properties:code
+sets	0x128	fparam5	Parameter	0xd4	0	
+sets	0x128	fmin5	Dword	0xd8	0	
+sets	0x128	fmax5	Dword	0xdc	0	
+sets	0x128	fcode6	LinkDword	0xe0	0	properties:code
+sets	0x128	fparam6	Parameter	0xe4	0	
+sets	0x128	fmin6	Dword	0xe8	0	
+sets	0x128	fmax6	Dword	0xec	0	
+sets	0x128	fcode7	LinkDword	0xf0	0	properties:code
+sets	0x128	fparam7	Parameter	0xf4	0	
+sets	0x128	fmin7	Dword	0xf8	0	
+sets	0x128	fmax7	Dword	0xfc	0	
+sets	0x128	fcode8	LinkDword	0x100	0	properties:code
+sets	0x128	fparam8	Parameter	0x104	0	
+sets	0x128	fmin8	Dword	0x108	0	
+sets	0x128	fmax8	Dword	0x10c	0	
+setitems	0x1b8	index	Text	0x2	31	
+setitems	0x1b8	item	Code	0x28	0	
+setitems	0x1b8	set	LinkWord	0x2c	0	sets:index
+setitems	0x1b8	lvl	Word	0x30	0	
+setitems	0x1b8	lvl req	Word	0x32	0	
+setitems	0x1b8	rarity	Dword	0x34	0	
+setitems	0x1b8	cost mult	Dword	0x38	0	
+setitems	0x1b8	cost add	Dword	0x3c	0	
+setitems	0x1b8	chrtransform	LinkByte	0x40	0	colors:code
+setitems	0x1b8	invtransform	LinkByte	0x41	0	colors:code
+setitems	0x1b8	flippyfile	Text	0x42	31	
+setitems	0x1b8	invfile	Text	0x62	31	
+setitems	0x1b8	dropsound	LinkWord	0x82	0	sounds:Sound
+setitems	0x1b8	dropsfxframe	Byte	0x86	0	
+setitems	0x1b8	usesound	LinkWord	0x84	0	sounds:Sound
+setitems	0x1b8	add func	Byte	0x87	0	
+setitems	0x1b8	prop1	LinkDword	0x88	0	properties:code
+setitems	0x1b8	par1	Parameter	0x8c	0	
+setitems	0x1b8	min1	Dword	0x90	0	
+setitems	0x1b8	max1	Dword	0x94	0	
+setitems	0x1b8	prop2	LinkDword	0x98	0	properties:code
+setitems	0x1b8	par2	Parameter	0x9c	0	
+setitems	0x1b8	min2	Dword	0xa0	0	
+setitems	0x1b8	max2	Dword	0xa4	0	
+setitems	0x1b8	prop3	LinkDword	0xa8	0	properties:code
+setitems	0x1b8	par3	Parameter	0xac	0	
+setitems	0x1b8	min3	Dword	0xb0	0	
+setitems	0x1b8	max3	Dword	0xb4	0	
+setitems	0x1b8	prop4	LinkDword	0xb8	0	properties:code
+setitems	0x1b8	par4	Parameter	0xbc	0	
+setitems	0x1b8	min4	Dword	0xc0	0	
+setitems	0x1b8	max4	Dword	0xc4	0	
+setitems	0x1b8	prop5	LinkDword	0xc8	0	properties:code
+setitems	0x1b8	par5	Parameter	0xcc	0	
+setitems	0x1b8	min5	Dword	0xd0	0	
+setitems	0x1b8	max5	Dword	0xd4	0	
+setitems	0x1b8	prop6	LinkDword	0xd8	0	properties:code
+setitems	0x1b8	par6	Parameter	0xdc	0	
+setitems	0x1b8	min6	Dword	0xe0	0	
+setitems	0x1b8	max6	Dword	0xe4	0	
+setitems	0x1b8	prop7	LinkDword	0xe8	0	properties:code
+setitems	0x1b8	par7	Parameter	0xec	0	
+setitems	0x1b8	min7	Dword	0xf0	0	
+setitems	0x1b8	max7	Dword	0xf4	0	
+setitems	0x1b8	prop8	LinkDword	0xf8	0	properties:code
+setitems	0x1b8	par8	Parameter	0xfc	0	
+setitems	0x1b8	min8	Dword	0x100	0	
+setitems	0x1b8	max8	Dword	0x104	0	
+setitems	0x1b8	prop9	LinkDword	0x108	0	properties:code
+setitems	0x1b8	par9	Parameter	0x10c	0	
+setitems	0x1b8	min9	Dword	0x110	0	
+setitems	0x1b8	max9	Dword	0x114	0	
+setitems	0x1b8	aprop1a	LinkDword	0x118	0	properties:code
+setitems	0x1b8	apar1a	Parameter	0x11c	0	
+setitems	0x1b8	amin1a	Dword	0x120	0	
+setitems	0x1b8	amax1a	Dword	0x124	0	
+setitems	0x1b8	aprop1b	LinkDword	0x128	0	properties:code
+setitems	0x1b8	apar1b	Parameter	0x12c	0	
+setitems	0x1b8	amin1b	Dword	0x130	0	
+setitems	0x1b8	amax1b	Dword	0x134	0	
+setitems	0x1b8	aprop2a	LinkDword	0x138	0	properties:code
+setitems	0x1b8	apar2a	Parameter	0x13c	0	
+setitems	0x1b8	amin2a	Dword	0x140	0	
+setitems	0x1b8	amax2a	Dword	0x144	0	
+setitems	0x1b8	aprop2b	LinkDword	0x148	0	properties:code
+setitems	0x1b8	apar2b	Parameter	0x14c	0	
+setitems	0x1b8	amin2b	Dword	0x150	0	
+setitems	0x1b8	amax2b	Dword	0x154	0	
+setitems	0x1b8	aprop3a	LinkDword	0x158	0	properties:code
+setitems	0x1b8	apar3a	Parameter	0x15c	0	
+setitems	0x1b8	amin3a	Dword	0x160	0	
+setitems	0x1b8	amax3a	Dword	0x164	0	
+setitems	0x1b8	aprop3b	LinkDword	0x168	0	properties:code
+setitems	0x1b8	apar3b	Parameter	0x16c	0	
+setitems	0x1b8	amin3b	Dword	0x170	0	
+setitems	0x1b8	amax3b	Dword	0x174	0	
+setitems	0x1b8	aprop4a	LinkDword	0x178	0	properties:code
+setitems	0x1b8	apar4a	Parameter	0x17c	0	
+setitems	0x1b8	amin4a	Dword	0x180	0	
+setitems	0x1b8	amax4a	Dword	0x184	0	
+setitems	0x1b8	aprop4b	LinkDword	0x188	0	properties:code
+setitems	0x1b8	apar4b	Parameter	0x18c	0	
+setitems	0x1b8	amin4b	Dword	0x190	0	
+setitems	0x1b8	amax4b	Dword	0x194	0	
+setitems	0x1b8	aprop5a	LinkDword	0x198	0	properties:code
+setitems	0x1b8	apar5a	Parameter	0x19c	0	
+setitems	0x1b8	amin5a	Dword	0x1a0	0	
+setitems	0x1b8	amax5a	Dword	0x1a4	0	
+setitems	0x1b8	aprop5b	LinkDword	0x1a8	0	properties:code
+setitems	0x1b8	apar5b	Parameter	0x1ac	0	
+setitems	0x1b8	amin5b	Dword	0x1b0	0	
+setitems	0x1b8	amax5b	Dword	0x1b4	0	
+gems	0xc0	name	Text	0x0	31	
+gems	0xc0	letter	Text	0x20	5	
+gems	0xc0	code	LinkDword	0x28	0	items:code
+gems	0xc0	transform	Byte	0x2f	0	
+gems	0xc0	nummods	Byte	0x2e	0	
+gems	0xc0	weaponmod1code	LinkDword	0x30	0	properties:code
+gems	0xc0	weaponmod1param	Parameter	0x34	0	
+gems	0xc0	weaponmod1min	Dword	0x38	0	
+gems	0xc0	weaponmod1max	Dword	0x3c	0	
+gems	0xc0	weaponmod2code	LinkDword	0x40	0	properties:code
+gems	0xc0	weaponmod2param	Parameter	0x44	0	
+gems	0xc0	weaponmod2min	Dword	0x48	0	
+gems	0xc0	weaponmod2max	Dword	0x4c	0	
+gems	0xc0	weaponmod3code	LinkDword	0x50	0	properties:code
+gems	0xc0	weaponmod3param	Parameter	0x54	0	
+gems	0xc0	weaponmod3min	Dword	0x58	0	
+gems	0xc0	weaponmod3max	Dword	0x5c	0	
+gems	0xc0	helmmod1code	LinkDword	0x60	0	properties:code
+gems	0xc0	helmmod1param	Parameter	0x64	0	
+gems	0xc0	helmmod1min	Dword	0x68	0	
+gems	0xc0	helmmod1max	Dword	0x6c	0	
+gems	0xc0	helmmod2code	LinkDword	0x70	0	properties:code
+gems	0xc0	helmmod2param	Parameter	0x74	0	
+gems	0xc0	helmmod2min	Dword	0x78	0	
+gems	0xc0	helmmod2max	Dword	0x7c	0	
+gems	0xc0	helmmod3code	LinkDword	0x80	0	properties:code
+gems	0xc0	helmmod3param	Parameter	0x84	0	
+gems	0xc0	helmmod3min	Dword	0x88	0	
+gems	0xc0	helmmod3max	Dword	0x8c	0	
+gems	0xc0	shieldmod1code	LinkDword	0x90	0	properties:code
+gems	0xc0	shieldmod1param	Parameter	0x94	0	
+gems	0xc0	shieldmod1min	Dword	0x98	0	
+gems	0xc0	shieldmod1max	Dword	0x9c	0	
+gems	0xc0	shieldmod2code	LinkDword	0xa0	0	properties:code
+gems	0xc0	shieldmod2param	Parameter	0xa4	0	
+gems	0xc0	shieldmod2min	Dword	0xa8	0	
+gems	0xc0	shieldmod2max	Dword	0xac	0	
+gems	0xc0	shieldmod3code	LinkDword	0xb0	0	properties:code
+gems	0xc0	shieldmod3param	Parameter	0xb4	0	
+gems	0xc0	shieldmod3min	Dword	0xb8	0	
+gems	0xc0	shieldmod3max	Dword	0xbc	0	
+books	0x20	name	StringId	0x0	0	
+books	0x20	scrollspellcode	Code	0x18	0	
+books	0x20	bookspellcode	Code	0x1c	0	
+books	0x20	pSpell	Dword	0x4	0	
+books	0x20	scrollskill	LinkDword	0x8	0	skills:skill
+books	0x20	bookskill	LinkDword	0xc	0	skills:skill
+books	0x20	spellicon	Byte	0x2	0	
+books	0x20	basecost	Dword	0x10	0	
+books	0x20	costpercharge	Dword	0x14	0	
+qualityitems	0x70	nummods	Byte	0xa	0	
+qualityitems	0x70	mod1code	LinkDword	0xc	0	properties:code
+qualityitems	0x70	mod2code	LinkDword	0x1c	0	properties:code
+qualityitems	0x70	mod1param	Dword	0x10	0	
+qualityitems	0x70	mod1min	Dword	0x14	0	
+qualityitems	0x70	mod1max	Dword	0x18	0	
+qualityitems	0x70	mod2param	Dword	0x20	0	
+qualityitems	0x70	mod2min	Dword	0x24	0	
+qualityitems	0x70	mod2max	Dword	0x28	0	
+qualityitems	0x70	effect1	Text	0x2c	31	
+qualityitems	0x70	effect2	Text	0x4c	31	
+qualityitems	0x70	armor	Byte	0x0	0	
+qualityitems	0x70	weapon	Byte	0x1	0	
+qualityitems	0x70	shield	Byte	0x2	0	
+qualityitems	0x70	scepter	Byte	0x3	0	
+qualityitems	0x70	wand	Byte	0x4	0	
+qualityitems	0x70	staff	Byte	0x5	0	
+qualityitems	0x70	bow	Byte	0x6	0	
+qualityitems	0x70	boots	Byte	0x7	0	
+qualityitems	0x70	gloves	Byte	0x8	0	
+qualityitems	0x70	belt	Byte	0x9	0	
+lowqualityitems	0x22	Name	Text	0x0	31	
+runes	0x120	name	Text	0x0	63	
+runes	0x120	rune name	Text	0x40	63	
+runes	0x120	complete	Byte	0x80	0	
+runes	0x120	server	Byte	0x81	0	
+runes	0x120	itype1	LinkWord	0x86	0	itemtypes:code
+runes	0x120	itype2	LinkWord	0x88	0	itemtypes:code
+runes	0x120	itype3	LinkWord	0x8a	0	itemtypes:code
+runes	0x120	itype4	LinkWord	0x8c	0	itemtypes:code
+runes	0x120	itype5	LinkWord	0x8e	0	itemtypes:code
+runes	0x120	itype6	LinkWord	0x90	0	itemtypes:code
+runes	0x120	etype1	LinkWord	0x92	0	itemtypes:code
+runes	0x120	etype2	LinkWord	0x94	0	itemtypes:code
+runes	0x120	etype3	LinkWord	0x96	0	itemtypes:code
+runes	0x120	rune1	LinkDword	0x98	0	items:code
+runes	0x120	rune2	LinkDword	0x9c	0	items:code
+runes	0x120	rune3	LinkDword	0xa0	0	items:code
+runes	0x120	rune4	LinkDword	0xa4	0	items:code
+runes	0x120	rune5	LinkDword	0xa8	0	items:code
+runes	0x120	rune6	LinkDword	0xac	0	items:code
+runes	0x120	t1code1	LinkDword	0xb0	0	properties:code
+runes	0x120	t1param1	Parameter	0xb4	0	
+runes	0x120	t1min1	Dword	0xb8	0	
+runes	0x120	t1max1	Dword	0xbc	0	
+runes	0x120	t1code2	LinkDword	0xc0	0	properties:code
+runes	0x120	t1param2	Parameter	0xc4	0	
+runes	0x120	t1min2	Dword	0xc8	0	
+runes	0x120	t1max2	Dword	0xcc	0	
+runes	0x120	t1code3	LinkDword	0xd0	0	properties:code
+runes	0x120	t1param3	Parameter	0xd4	0	
+runes	0x120	t1min3	Dword	0xd8	0	
+runes	0x120	t1max3	Dword	0xdc	0	
+runes	0x120	t1code4	LinkDword	0xe0	0	properties:code
+runes	0x120	t1param4	Parameter	0xe4	0	
+runes	0x120	t1min4	Dword	0xe8	0	
+runes	0x120	t1max4	Dword	0xec	0	
+runes	0x120	t1code5	LinkDword	0xf0	0	properties:code
+runes	0x120	t1param5	Parameter	0xf4	0	
+runes	0x120	t1min5	Dword	0xf8	0	
+runes	0x120	t1max5	Dword	0xfc	0	
+runes	0x120	t1code6	LinkDword	0x100	0	properties:code
+runes	0x120	t1param6	Parameter	0x104	0	
+runes	0x120	t1min6	Dword	0x108	0	
+runes	0x120	t1max6	Dword	0x10c	0	
+runes	0x120	t1code7	LinkDword	0x110	0	properties:code
+runes	0x120	t1param7	Parameter	0x114	0	
+runes	0x120	t1min7	Dword	0x118	0	
+runes	0x120	t1max7	Dword	0x11c	0	
+itemratio	0x44	Version	Word	0x40	0	
+itemratio	0x44	Uber	Byte	0x42	0	
+itemratio	0x44	Class Specific	Byte	0x43	0	
+itemratio	0x44	Unique	Dword	0x0	0	
+itemratio	0x44	UniqueDivisor	Dword	0x4	0	
+itemratio	0x44	UniqueMin	Dword	0x8	0	
+itemratio	0x44	Rare	Dword	0xc	0	
+itemratio	0x44	RareDivisor	Dword	0x10	0	
+itemratio	0x44	RareMin	Dword	0x14	0	
+itemratio	0x44	Set	Dword	0x18	0	
+itemratio	0x44	SetDivisor	Dword	0x1c	0	
+itemratio	0x44	SetMin	Dword	0x20	0	
+itemratio	0x44	Magic	Dword	0x24	0	
+itemratio	0x44	MagicDivisor	Dword	0x28	0	
+itemratio	0x44	MagicMin	Dword	0x2c	0	
+itemratio	0x44	HiQuality	Dword	0x30	0	
+itemratio	0x44	HiQualityDivisor	Dword	0x34	0	
+itemratio	0x44	Normal	Dword	0x38	0	
+itemratio	0x44	NormalDivisor	Dword	0x3c	0	
+gamble	0xc	code	Code	0x0	0	
+plrtype	0x34	name	Text	0x0	31	
+plrtype	0x34	token	Code	0x20	0	
+plrmode	0x34	name	Text	0x0	31	
+plrmode	0x34	token	Code	0x20	0	
+monmode	0x34	name	Text	0x0	31	
+monmode	0x34	token	Code	0x20	0	
+monmode	0x34	DT_Dir	Byte	0x24	0	
+monmode	0x34	NU_Dir	Byte	0x25	0	
+monmode	0x34	WL_Dir	Byte	0x26	0	
+monmode	0x34	GH_Dir	Byte	0x27	0	
+monmode	0x34	A1_Dir	Byte	0x28	0	
+monmode	0x34	A2_Dir	Byte	0x29	0	
+monmode	0x34	BL_Dir	Byte	0x2a	0	
+monmode	0x34	SC_Dir	Byte	0x2b	0	
+monmode	0x34	S1_Dir	Byte	0x2c	0	
+monmode	0x34	S2_Dir	Byte	0x2d	0	
+monmode	0x34	S3_Dir	Byte	0x2e	0	
+monmode	0x34	S4_Dir	Byte	0x2f	0	
+monmode	0x34	DD_Dir	Byte	0x30	0	
+monmode	0x34	KB_Dir	Byte	0x31	0	
+monmode	0x34	SQ_Dir	Byte	0x32	0	
+monmode	0x34	RN_Dir	Byte	0x33	0	
+objtype	0x34	name	Text	0x0	31	
+objtype	0x34	token	Code	0x20	0	
+objmode	0x34	name	Text	0x0	31	
+objmode	0x34	token	Code	0x20	0	
+composit	0x34	name	Text	0x0	31	
+composit	0x34	token	Code	0x20	0	
+armtype	0x34	name	Text	0x0	31	
+armtype	0x34	token	Code	0x20	0	
+experience	0x20	Amazon	Dword	0x0	0	
+experience	0x20	Sorceress	Dword	0x4	0	
+experience	0x20	Necromancer	Dword	0x8	0	
+experience	0x20	Paladin	Dword	0xc	0	
+experience	0x20	Barbarian	Dword	0x10	0	
+experience	0x20	Druid	Dword	0x14	0	
+experience	0x20	Assassin	Dword	0x18	0	
+experience	0x20	ExpRatio	Dword	0x1c	0	
+uniquetitle	0x2	Name	StringId	0x0	0	
+uniqueprefix	0x2	Name	StringId	0x0	0	
+uniquesuffix	0x2	Name	StringId	0x0	0	
+uniqueappellation	0x2	Name	StringId	0x0	0	
+monlvl	0x78	AC	Dword	0x0	0	
+monlvl	0x78	AC(N)	Dword	0x4	0	
+monlvl	0x78	AC(H)	Dword	0x8	0	
+monlvl	0x78	TH	Dword	0x18	0	
+monlvl	0x78	TH(N)	Dword	0x1c	0	
+monlvl	0x78	TH(H)	Dword	0x20	0	
+monlvl	0x78	HP	Dword	0x30	0	
+monlvl	0x78	HP(N)	Dword	0x34	0	
+monlvl	0x78	HP(H)	Dword	0x38	0	
+monlvl	0x78	DM	Dword	0x48	0	
+monlvl	0x78	DM(N)	Dword	0x4c	0	
+monlvl	0x78	DM(H)	Dword	0x50	0	
+monlvl	0x78	XP	Dword	0x60	0	
+monlvl	0x78	XP(N)	Dword	0x64	0	
+monlvl	0x78	XP(H)	Dword	0x68	0	
+monlvl	0x78	L-AC	Dword	0xc	0	
+monlvl	0x78	L-AC(N)	Dword	0x10	0	
+monlvl	0x78	L-AC(H)	Dword	0x14	0	
+monlvl	0x78	L-TH	Dword	0x24	0	
+monlvl	0x78	L-TH(N)	Dword	0x28	0	
+monlvl	0x78	L-TH(H)	Dword	0x2c	0	
+monlvl	0x78	L-HP	Dword	0x3c	0	
+monlvl	0x78	L-HP(N)	Dword	0x40	0	
+monlvl	0x78	L-HP(H)	Dword	0x44	0	
+monlvl	0x78	L-DM	Dword	0x54	0	
+monlvl	0x78	L-DM(N)	Dword	0x58	0	
+monlvl	0x78	L-DM(H)	Dword	0x5c	0	
+monlvl	0x78	L-XP	Dword	0x6c	0	
+monlvl	0x78	L-XP(N)	Dword	0x70	0	
+monlvl	0x78	L-XP(H)	Dword	0x74	0	
+treasureclassex	0x2e0	treasure class	Text	0x0	32	
+treasureclassex	0x2e0	group	Word	0x24	0	
+treasureclassex	0x2e0	level	Word	0x26	0	
+treasureclassex	0x2e0	picks	Dword	0x20	0	
+treasureclassex	0x2e0	unique	Word	0x2e	0	
+treasureclassex	0x2e0	set	Word	0x2c	0	
+treasureclassex	0x2e0	rare	Word	0x2a	0	
+treasureclassex	0x2e0	magic	Word	0x28	0	
+treasureclassex	0x2e0	nodrop	Dword	0x34	0	
+treasureclassex	0x2e0	item1	Text	0x38	64	
+treasureclassex	0x2e0	prob1	Dword	0x2b8	0	
+treasureclassex	0x2e0	item2	Text	0x78	64	
+treasureclassex	0x2e0	prob2	Dword	0x2bc	0	
+treasureclassex	0x2e0	item3	Text	0xb8	64	
+treasureclassex	0x2e0	prob3	Dword	0x2c0	0	
+treasureclassex	0x2e0	item4	Text	0xf8	64	
+treasureclassex	0x2e0	prob4	Dword	0x2c4	0	
+treasureclassex	0x2e0	item5	Text	0x138	64	
+treasureclassex	0x2e0	prob5	Dword	0x2c8	0	
+treasureclassex	0x2e0	item6	Text	0x178	64	
+treasureclassex	0x2e0	prob6	Dword	0x2cc	0	
+treasureclassex	0x2e0	item7	Text	0x1b8	64	
+treasureclassex	0x2e0	prob7	Dword	0x2d0	0	
+treasureclassex	0x2e0	item8	Text	0x1f8	64	
+treasureclassex	0x2e0	prob8	Dword	0x2d4	0	
+treasureclassex	0x2e0	item9	Text	0x238	64	
+treasureclassex	0x2e0	prob9	Dword	0x2d8	0	
+treasureclassex	0x2e0	item10	Text	0x278	64	
+treasureclassex	0x2e0	prob10	Dword	0x2dc	0	
+monstats2	0x134	Id	KeyNameWord	0x0	0	monstats2:Id
+monstats2	0x134	Height	Byte	0xb	0	
+monstats2	0x134	overlayHeight	Byte	0xc	0	
+monstats2	0x134	pixHeight	Byte	0xd	0	
+monstats2	0x134	SizeX	Byte	0x8	0	
+monstats2	0x134	SizeY	Byte	0x9	0	
+monstats2	0x134	spawnCol	Byte	0xa	0	
+monstats2	0x134	MeleeRng	Byte	0xe	0	
+monstats2	0x134	BaseW	Code	0x10	0	
+monstats2	0x134	HitClass	Byte	0x14	0	
+monstats2	0x134	HDv	MonsterComponents	0x0	0	
+monstats2	0x134	TRv	MonsterComponents	0x1	0	
+monstats2	0x134	LGv	MonsterComponents	0x2	0	
+monstats2	0x134	Rav	MonsterComponents	0x3	0	
+monstats2	0x134	Lav	MonsterComponents	0x4	0	
+monstats2	0x134	RHv	MonsterComponents	0x5	0	
+monstats2	0x134	LHv	MonsterComponents	0x6	0	
+monstats2	0x134	SHv	MonsterComponents	0x7	0	
+monstats2	0x134	S1v	MonsterComponents	0x8	0	
+monstats2	0x134	S2v	MonsterComponents	0x9	0	
+monstats2	0x134	S3v	MonsterComponents	0xa	0	
+monstats2	0x134	S4v	MonsterComponents	0xb	0	
+monstats2	0x134	S5v	MonsterComponents	0xc	0	
+monstats2	0x134	S6v	MonsterComponents	0xd	0	
+monstats2	0x134	S7v	MonsterComponents	0xe	0	
+monstats2	0x134	S8v	MonsterComponents	0xf	0	
+monstats2	0x134	HD	Bit	0xe8	0	
+monstats2	0x134	TR	Bit	0xe8	1	
+monstats2	0x134	LG	Bit	0xe8	2	
+monstats2	0x134	RA	Bit	0xe8	3	
+monstats2	0x134	LA	Bit	0xe8	4	
+monstats2	0x134	RH	Bit	0xe8	5	
+monstats2	0x134	LH	Bit	0xe8	6	
+monstats2	0x134	SH	Bit	0xe8	7	
+monstats2	0x134	S1	Bit	0xe8	8	
+monstats2	0x134	S2	Bit	0xe8	9	
+monstats2	0x134	S3	Bit	0xe8	10	
+monstats2	0x134	S4	Bit	0xe8	11	
+monstats2	0x134	S5	Bit	0xe8	12	
+monstats2	0x134	S6	Bit	0xe8	13	
+monstats2	0x134	S7	Bit	0xe8	14	
+monstats2	0x134	S8	Bit	0xe8	15	
+monstats2	0x134	TotalPieces	Byte	0xec	0	
+monstats2	0x134	mDT	Bit	0xf0	0	
+monstats2	0x134	mNU	Bit	0xf0	1	
+monstats2	0x134	mWL	Bit	0xf0	2	
+monstats2	0x134	mGH	Bit	0xf0	3	
+monstats2	0x134	mA1	Bit	0xf0	4	
+monstats2	0x134	mA2	Bit	0xf0	5	
+monstats2	0x134	mBL	Bit	0xf0	6	
+monstats2	0x134	mSC	Bit	0xf0	7	
+monstats2	0x134	mS1	Bit	0xf0	8	
+monstats2	0x134	mS2	Bit	0xf0	9	
+monstats2	0x134	mS3	Bit	0xf0	10	
+monstats2	0x134	mS4	Bit	0xf0	11	
+monstats2	0x134	mDD	Bit	0xf0	12	
+monstats2	0x134	mKB	Bit	0xf0	13	
+monstats2	0x134	mSQ	Bit	0xf0	14	
+monstats2	0x134	mRN	Bit	0xf0	15	
+monstats2	0x134	dDT	Byte	0xf4	0	
+monstats2	0x134	dNU	Byte	0xf5	0	
+monstats2	0x134	dWL	Byte	0xf6	0	
+monstats2	0x134	dGH	Byte	0xf7	0	
+monstats2	0x134	dA1	Byte	0xf8	0	
+monstats2	0x134	dA2	Byte	0xf9	0	
+monstats2	0x134	dBL	Byte	0xfa	0	
+monstats2	0x134	dSC	Byte	0xfb	0	
+monstats2	0x134	dS1	Byte	0xfc	0	
+monstats2	0x134	dS2	Byte	0xfd	0	
+monstats2	0x134	dS3	Byte	0xfe	0	
+monstats2	0x134	dS4	Byte	0xff	0	
+monstats2	0x134	dDD	Byte	0x100	0	
+monstats2	0x134	dKB	Byte	0x101	0	
+monstats2	0x134	dSQ	Byte	0x102	0	
+monstats2	0x134	dRN	Byte	0x103	0	
+monstats2	0x134	A1mv	Bit	0x104	4	
+monstats2	0x134	A2mv	Bit	0x104	5	
+monstats2	0x134	SCmv	Bit	0x104	7	
+monstats2	0x134	S1mv	Bit	0x104	8	
+monstats2	0x134	S2mv	Bit	0x104	9	
+monstats2	0x134	S3mv	Bit	0x104	10	
+monstats2	0x134	S4mv	Bit	0x104	11	
+monstats2	0x134	noGfxHitTest	Bit	0x4	0	
+monstats2	0x134	htTop	Word	0x10e	0	
+monstats2	0x134	htLeft	Word	0x110	0	
+monstats2	0x134	htWidth	Word	0x112	0	
+monstats2	0x134	htHeight	Word	0x114	0	
+monstats2	0x134	restore	Byte	0x130	0	
+monstats2	0x134	automapCel	Dword	0x118	0	
+monstats2	0x134	noMap	Bit	0x4	1	
+monstats2	0x134	noOvly	Bit	0x4	2	
+monstats2	0x134	isSel	Bit	0x4	3	
+monstats2	0x134	alSel	Bit	0x4	4	
+monstats2	0x134	noSel	Bit	0x4	5	
+monstats2	0x134	shiftSel	Bit	0x4	6	
+monstats2	0x134	corpseSel	Bit	0x4	7	
+monstats2	0x134	revive	Bit	0x4	8	
+monstats2	0x134	isAtt	Bit	0x4	9	
+monstats2	0x134	large	Bit	0x4	11	
+monstats2	0x134	small	Bit	0x4	10	
+monstats2	0x134	soft	Bit	0x4	12	
+monstats2	0x134	critter	Bit	0x4	13	
+monstats2	0x134	inert	Bit	0x4	17	
+monstats2	0x134	objCol	Bit	0x4	18	
+monstats2	0x134	deadCol	Bit	0x4	19	
+monstats2	0x134	unflatDead	Bit	0x4	20	
+monstats2	0x134	shadow	Bit	0x4	14	
+monstats2	0x134	noUniqueShift	Bit	0x4	15	
+monstats2	0x134	compositeDeath	Bit	0x4	16	
+monstats2	0x134	localBlood	Byte	0x11c	0	
+monstats2	0x134	bleed	Byte	0x11d	0	
+monstats2	0x134	light	Byte	0x11e	0	
+monstats2	0x134	light-r	Byte	0x11f	0	
+monstats2	0x134	light-g	Byte	0x120	0	
+monstats2	0x134	light-b	Byte	0x121	0	
+monstats2	0x134	Utrans	Byte	0x122	0	
+monstats2	0x134	Utrans(N)	Byte	0x123	0	
+monstats2	0x134	Utrans(H)	Byte	0x124	0	
+monstats2	0x134	Heart	Code	0x128	0	
+monstats2	0x134	BodyPart	Code	0x12c	0	
+monstats2	0x134	InfernoLen	Byte	0x108	0	
+monstats2	0x134	InfernoAnim	Byte	0x109	0	
+monstats2	0x134	InfernoRollback	Byte	0x10a	0	
+monstats2	0x134	ResurrectMode	LinkByte	0x10b	0	monmode:code
+monstats2	0x134	ResurrectSkill	LinkWord	0x10c	0	skills:skill
+monprop	0x138	Id	KeyNameDword	0x0	0	monprop:Id
+monprop	0x138	prop1	LinkDword	0x4	0	properties:code
+monprop	0x138	par1	Dword	0x8	0	
+monprop	0x138	chance1	Byte	0x124	0	
+monprop	0x138	min1	Dword	0xc	0	
+monprop	0x138	max1	Dword	0x10	0	
+monprop	0x138	prop2	LinkDword	0x14	0	properties:code
+monprop	0x138	chance2	Byte	0x125	0	
+monprop	0x138	par2	Dword	0x18	0	
+monprop	0x138	min2	Dword	0x1c	0	
+monprop	0x138	max2	Dword	0x20	0	
+monprop	0x138	prop3	LinkDword	0x24	0	properties:code
+monprop	0x138	chance3	Byte	0x126	0	
+monprop	0x138	par3	Dword	0x28	0	
+monprop	0x138	min3	Dword	0x2c	0	
+monprop	0x138	max3	Dword	0x30	0	
+monprop	0x138	prop4	LinkDword	0x34	0	properties:code
+monprop	0x138	chance4	Byte	0x127	0	
+monprop	0x138	par4	Dword	0x38	0	
+monprop	0x138	min4	Dword	0x3c	0	
+monprop	0x138	max4	Dword	0x40	0	
+monprop	0x138	prop5	LinkDword	0x44	0	properties:code
+monprop	0x138	chance5	Byte	0x128	0	
+monprop	0x138	par5	Dword	0x48	0	
+monprop	0x138	min5	Dword	0x4c	0	
+monprop	0x138	max5	Dword	0x50	0	
+monprop	0x138	prop6	LinkDword	0x54	0	properties:code
+monprop	0x138	chance6	Byte	0x129	0	
+monprop	0x138	par6	Dword	0x58	0	
+monprop	0x138	min6	Dword	0x5c	0	
+monprop	0x138	max6	Dword	0x60	0	
+monprop	0x138	prop1 (N)	LinkDword	0x64	0	properties:code
+monprop	0x138	chance1 (N)	Byte	0x12a	0	
+monprop	0x138	par1 (N)	Dword	0x68	0	
+monprop	0x138	min1 (N)	Dword	0x6c	0	
+monprop	0x138	max1 (N)	Dword	0x70	0	
+monprop	0x138	prop2 (N)	LinkDword	0x74	0	properties:code
+monprop	0x138	chance2 (N)	Byte	0x12b	0	
+monprop	0x138	par2 (N)	Dword	0x78	0	
+monprop	0x138	min2 (N)	Dword	0x7c	0	
+monprop	0x138	max2 (N)	Dword	0x80	0	
+monprop	0x138	prop3 (N)	LinkDword	0x84	0	properties:code
+monprop	0x138	chance3 (N)	Byte	0x12c	0	
+monprop	0x138	par3 (N)	Dword	0x88	0	
+monprop	0x138	min3 (N)	Dword	0x8c	0	
+monprop	0x138	max3 (N)	Dword	0x90	0	
+monprop	0x138	prop4 (N)	LinkDword	0x94	0	properties:code
+monprop	0x138	chance4 (N)	Byte	0x12d	0	
+monprop	0x138	par4 (N)	Dword	0x98	0	
+monprop	0x138	min4 (N)	Dword	0x9c	0	
+monprop	0x138	max4 (N)	Dword	0xa0	0	
+monprop	0x138	prop5 (N)	LinkDword	0xa4	0	properties:code
+monprop	0x138	chance5 (N)	Byte	0x12e	0	
+monprop	0x138	par5 (N)	Dword	0xa8	0	
+monprop	0x138	min5 (N)	Dword	0xac	0	
+monprop	0x138	max5 (N)	Dword	0xb0	0	
+monprop	0x138	prop6 (N)	LinkDword	0xb4	0	properties:code
+monprop	0x138	chance6 (N)	Byte	0x12f	0	
+monprop	0x138	par6 (N)	Dword	0xb8	0	
+monprop	0x138	min6 (N)	Dword	0xbc	0	
+monprop	0x138	max6 (N)	Dword	0xc0	0	
+monprop	0x138	prop1 (H)	LinkDword	0xc4	0	properties:code
+monprop	0x138	chance1 (H)	Byte	0x130	0	
+monprop	0x138	par1 (H)	Dword	0xc8	0	
+monprop	0x138	min1 (H)	Dword	0xcc	0	
+monprop	0x138	max1 (H)	Dword	0xd0	0	
+monprop	0x138	prop2 (H)	LinkDword	0xd4	0	properties:code
+monprop	0x138	chance2 (H)	Byte	0x131	0	
+monprop	0x138	par2 (H)	Dword	0xd8	0	
+monprop	0x138	min2 (H)	Dword	0xdc	0	
+monprop	0x138	max2 (H)	Dword	0xe0	0	
+monprop	0x138	prop3 (H)	LinkDword	0xe4	0	properties:code
+monprop	0x138	chance3 (H)	Byte	0x132	0	
+monprop	0x138	par3 (H)	Dword	0xe8	0	
+monprop	0x138	min3 (H)	Dword	0xec	0	
+monprop	0x138	max3 (H)	Dword	0xf0	0	
+monprop	0x138	prop4 (H)	LinkDword	0xf4	0	properties:code
+monprop	0x138	chance4 (H)	Byte	0x133	0	
+monprop	0x138	par4 (H)	Dword	0xf8	0	
+monprop	0x138	min4 (H)	Dword	0xfc	0	
+monprop	0x138	max4 (H)	Dword	0x100	0	
+monprop	0x138	prop5 (H)	LinkDword	0x104	0	properties:code
+monprop	0x138	chance5 (H)	Byte	0x134	0	
+monprop	0x138	par5 (H)	Dword	0x108	0	
+monprop	0x138	min5 (H)	Dword	0x10c	0	
+monprop	0x138	max5 (H)	Dword	0x110	0	
+monprop	0x138	prop6 (H)	LinkDword	0x114	0	properties:code
+monprop	0x138	chance6 (H)	Byte	0x135	0	
+monprop	0x138	par6 (H)	Dword	0x118	0	
+monprop	0x138	min6 (H)	Dword	0x11c	0	
+monprop	0x138	max6 (H)	Dword	0x120	0	
+monsounds	0x94	Id	KeyNameWord	0x0	0	monsounds:Id
+monsounds	0x94	Attack1	LinkDword	0x4	0	sounds:Sound
+monsounds	0x94	Att1Del	Dword	0x8	0	
+monsounds	0x94	Att1Prb	Dword	0xc	0	
+monsounds	0x94	Attack2	LinkDword	0x1c	0	sounds:Sound
+monsounds	0x94	Att2Del	Dword	0x20	0	
+monsounds	0x94	Att2Prb	Dword	0x24	0	
+monsounds	0x94	Weapon1	LinkDword	0x10	0	sounds:Sound
+monsounds	0x94	Wea1Del	Dword	0x14	0	
+monsounds	0x94	Wea1Vol	Dword	0x18	0	
+monsounds	0x94	Weapon2	LinkDword	0x28	0	sounds:Sound
+monsounds	0x94	Wea2Del	Dword	0x2c	0	
+monsounds	0x94	Wea2Vol	Dword	0x30	0	
+monsounds	0x94	HitSound	LinkDword	0x34	0	sounds:Sound
+monsounds	0x94	HitDelay	Dword	0x38	0	
+monsounds	0x94	DeathSound	LinkDword	0x3c	0	sounds:Sound
+monsounds	0x94	DeaDelay	Dword	0x40	0	
+monsounds	0x94	Skill1	LinkDword	0x44	0	sounds:Sound
+monsounds	0x94	Skill2	LinkDword	0x48	0	sounds:Sound
+monsounds	0x94	Skill3	LinkDword	0x4c	0	sounds:Sound
+monsounds	0x94	Skill4	LinkDword	0x50	0	sounds:Sound
+monsounds	0x94	Footstep	LinkDword	0x54	0	sounds:Sound
+monsounds	0x94	FootstepLayer	LinkDword	0x58	0	sounds:Sound
+monsounds	0x94	FsCnt	Dword	0x5c	0	
+monsounds	0x94	FsOff	Dword	0x60	0	
+monsounds	0x94	FsPrb	Dword	0x64	0	
+monsounds	0x94	Neutral	LinkDword	0x68	0	sounds:Sound
+monsounds	0x94	NeuTime	Dword	0x6c	0	
+monsounds	0x94	Init	LinkDword	0x70	0	sounds:Sound
+monsounds	0x94	Taunt	LinkDword	0x74	0	sounds:Sound
+monsounds	0x94	Flee	LinkDword	0x78	0	sounds:Sound
+monsounds	0x94	CvtMo1	LinkByte	0x7c	0	monmode:code
+monsounds	0x94	CvtMo2	LinkByte	0x84	0	monmode:code
+monsounds	0x94	CvtMo3	LinkByte	0x8c	0	monmode:code
+monsounds	0x94	CvtSk1	LinkDword	0x80	0	skills:skill
+monsounds	0x94	CvtSk2	LinkDword	0x88	0	skills:skill
+monsounds	0x94	CvtSk3	LinkDword	0x90	0	skills:skill
+monsounds	0x94	CvtTgt1	LinkByte	0x7d	0	monmode:code
+monsounds	0x94	CvtTgt2	LinkByte	0x85	0	monmode:code
+monsounds	0x94	CvtTgt3	LinkByte	0x8d	0	monmode:code
+monseq	0x6	sequence	KeyNameWord	0x0	0	monseq:sequence
+monseq	0x6	mode	LinkByte	0x2	0	monmode:code
+monseq	0x6	frame	Byte	0x3	0	
+monseq	0x6	dir	Byte	0x4	0	
+monseq	0x6	event	Byte	0x5	0	
+monstats	0x1a8	Id	KeyNameWord	0x0	0	monstats:Id
+monstats	0x1a8	BaseId	LinkWord	0x2	0	monstats:Id
+monstats	0x1a8	NextInClass	LinkWord	0x4	0	monstats:Id
+monstats	0x1a8	NameStr	StringId	0x6	0	
+monstats	0x1a8	DescStr	StringId	0x8	0	
+monstats	0x1a8	Code	Code	0x10	0	
+monstats	0x1a8	TransLvl	Byte	0x4d	0	
+monstats	0x1a8	MonSound	LinkWord	0x14	0	monsounds:Id
+monstats	0x1a8	UMonSound	LinkWord	0x16	0	monsounds:Id
+monstats	0x1a8	MonStatsEx	LinkWord	0x18	0	monstats2:Id
+monstats	0x1a8	MonType	LinkWord	0x1c	0	montype:type
+monstats	0x1a8	MonProp	LinkWord	0x1a	0	monprop:Id
+monstats	0x1a8	AI	LinkWord	0x1e	0	monai:AI
+monstats	0x1a8	spawn	LinkWord	0x20	0	monstats:Id
+monstats	0x1a8	spawnx	Byte	0x22	0	
+monstats	0x1a8	spawny	Byte	0x23	0	
+monstats	0x1a8	spawnmode	LinkByte	0x24	0	monmode:code
+monstats	0x1a8	minion1	LinkWord	0x26	0	monstats:Id
+monstats	0x1a8	minion2	LinkWord	0x28	0	monstats:Id
+monstats	0x1a8	PartyMin	Byte	0x2c	0	
+monstats	0x1a8	PartyMax	Byte	0x2d	0	
+monstats	0x1a8	Rarity	Byte	0x2e	0	
+monstats	0x1a8	MinGrp	Byte	0x2f	0	
+monstats	0x1a8	MaxGrp	Byte	0x30	0	
+monstats	0x1a8	sparsePopulate	Byte	0x31	0	
+monstats	0x1a8	Velocity	Word	0x32	0	
+monstats	0x1a8	Run	Word	0x34	0	
+monstats	0x1a8	Align	Byte	0x4c	0	
+monstats	0x1a8	enabled	Bit	0xc	25	
+monstats	0x1a8	rangedtype	Bit	0xc	28	
+monstats	0x1a8	placespawn	Bit	0xc	23	
+monstats	0x1a8	isSpawn	Bit	0xc	0	
+monstats	0x1a8	isMelee	Bit	0xc	1	
+monstats	0x1a8	noRatio	Bit	0xc	2	
+monstats	0x1a8	SetBoss	Bit	0xc	4	
+monstats	0x1a8	BossXfer	Bit	0xc	5	
+monstats	0x1a8	boss	Bit	0xc	6	
+monstats	0x1a8	primeevil	Bit	0xc	7	
+monstats	0x1a8	opendoors	Bit	0xc	3	
+monstats	0x1a8	npc	Bit	0xc	8	
+monstats	0x1a8	interact	Bit	0xc	9	
+monstats	0x1a8	inventory	Bit	0xc	24	
+monstats	0x1a8	inTown	Bit	0xc	10	
+monstats	0x1a8	lUndead	Bit	0xc	11	
+monstats	0x1a8	hUndead	Bit	0xc	12	
+monstats	0x1a8	demon	Bit	0xc	13	
+monstats	0x1a8	flying	Bit	0xc	14	
+monstats	0x1a8	killable	Bit	0xc	15	
+monstats	0x1a8	switchai	Bit	0xc	16	
+monstats	0x1a8	noaura	Bit	0xc	27	
+monstats	0x1a8	nomultishot	Bit	0xc	17	
+monstats	0x1a8	neverCount	Bit	0xc	18	
+monstats	0x1a8	petIgnore	Bit	0xc	19	
+monstats	0x1a8	deathDmg	Bit	0xc	20	
+monstats	0x1a8	genericSpawn	Bit	0xc	21	
+monstats	0x1a8	zoo	Bit	0xc	22	
+monstats	0x1a8	MissA1	LinkWord	0x3a	0	missiles:Missile
+monstats	0x1a8	MissA2	LinkWord	0x3c	0	missiles:Missile
+monstats	0x1a8	MissS1	LinkWord	0x3e	0	missiles:Missile
+monstats	0x1a8	MissS2	LinkWord	0x40	0	missiles:Missile
+monstats	0x1a8	MissS3	LinkWord	0x42	0	missiles:Missile
+monstats	0x1a8	MissS4	LinkWord	0x44	0	missiles:Missile
+monstats	0x1a8	MissC	LinkWord	0x46	0	missiles:Missile
+monstats	0x1a8	MissSQ	LinkWord	0x48	0	missiles:Missile
+monstats	0x1a8	TreasureClass1	LinkWord	0x86	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass2	LinkWord	0x88	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass3	LinkWord	0x8a	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass4	LinkWord	0x8c	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass1(N)	LinkWord	0x8e	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass2(N)	LinkWord	0x90	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass3(N)	LinkWord	0x92	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass4(N)	LinkWord	0x94	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass1(H)	LinkWord	0x96	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass2(H)	LinkWord	0x98	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass3(H)	LinkWord	0x9a	0	treasureclassex:Treasure Class
+monstats	0x1a8	TreasureClass4(H)	LinkWord	0x9c	0	treasureclassex:Treasure Class
+monstats	0x1a8	TCQuestId	Byte	0x9e	0	
+monstats	0x1a8	TCQuestCP	Byte	0x9f	0	
+monstats	0x1a8	threat	Byte	0x4e	0	
+monstats	0x1a8	aidel	Byte	0x4f	0	
+monstats	0x1a8	aidel(N)	Byte	0x50	0	
+monstats	0x1a8	aidel(H)	Byte	0x51	0	
+monstats	0x1a8	aidist	Byte	0x52	0	
+monstats	0x1a8	aidist(N)	Byte	0x53	0	
+monstats	0x1a8	aidist(H)	Byte	0x54	0	
+monstats	0x1a8	aip1	Word	0x56	0	
+monstats	0x1a8	aip1(N)	Word	0x58	0	
+monstats	0x1a8	aip1(H)	Word	0x5a	0	
+monstats	0x1a8	aip2	Word	0x5c	0	
+monstats	0x1a8	aip2(N)	Word	0x5e	0	
+monstats	0x1a8	aip2(H)	Word	0x60	0	
+monstats	0x1a8	aip3	Word	0x62	0	
+monstats	0x1a8	aip3(N)	Word	0x64	0	
+monstats	0x1a8	aip3(H)	Word	0x66	0	
+monstats	0x1a8	aip4	Word	0x68	0	
+monstats	0x1a8	aip4(N)	Word	0x6a	0	
+monstats	0x1a8	aip4(H)	Word	0x6c	0	
+monstats	0x1a8	aip5	Word	0x6e	0	
+monstats	0x1a8	aip5(N)	Word	0x70	0	
+monstats	0x1a8	aip5(H)	Word	0x72	0	
+monstats	0x1a8	aip6	Word	0x74	0	
+monstats	0x1a8	aip6(N)	Word	0x76	0	
+monstats	0x1a8	aip6(H)	Word	0x78	0	
+monstats	0x1a8	aip7	Word	0x7a	0	
+monstats	0x1a8	aip7(N)	Word	0x7c	0	
+monstats	0x1a8	aip7(H)	Word	0x7e	0	
+monstats	0x1a8	aip8	Word	0x80	0	
+monstats	0x1a8	aip8(N)	Word	0x82	0	
+monstats	0x1a8	aip8(H)	Word	0x84	0	
+monstats	0x1a8	Level	Word	0xaa	0	
+monstats	0x1a8	Level(N)	Word	0xac	0	
+monstats	0x1a8	Level(H)	Word	0xae	0	
+monstats	0x1a8	SkillDamage	LinkWord	0xa8	0	skills:skill
+monstats	0x1a8	NoShldBlock	Bit	0xc	26	
+monstats	0x1a8	Drain	Byte	0xa0	0	
+monstats	0x1a8	Drain(N)	Byte	0xa1	0	
+monstats	0x1a8	Drain(H)	Byte	0xa2	0	
+monstats	0x1a8	ToBlock	Byte	0xa3	0	
+monstats	0x1a8	ToBlock(N)	Byte	0xa4	0	
+monstats	0x1a8	ToBlock(H)	Byte	0xa5	0	
+monstats	0x1a8	Crit	Byte	0xa6	0	
+monstats	0x1a8	MinHP	Word	0xb0	0	
+monstats	0x1a8	MinHP(N)	Word	0xb2	0	
+monstats	0x1a8	MinHP(H)	Word	0xb4	0	
+monstats	0x1a8	MaxHP	Word	0xb6	0	
+monstats	0x1a8	MaxHP(N)	Word	0xb8	0	
+monstats	0x1a8	MaxHP(H)	Word	0xba	0	
+monstats	0x1a8	AC	Word	0xbc	0	
+monstats	0x1a8	AC(N)	Word	0xbe	0	
+monstats	0x1a8	AC(H)	Word	0xc0	0	
+monstats	0x1a8	Exp	Word	0xd4	0	
+monstats	0x1a8	Exp(N)	Word	0xd6	0	
+monstats	0x1a8	Exp(H)	Word	0xd8	0	
+monstats	0x1a8	A1TH	Word	0xc2	0	
+monstats	0x1a8	A1TH(N)	Word	0xc4	0	
+monstats	0x1a8	A1TH(H)	Word	0xc6	0	
+monstats	0x1a8	A1MinD	Word	0xda	0	
+monstats	0x1a8	A1MinD(N)	Word	0xdc	0	
+monstats	0x1a8	A1MinD(H)	Word	0xde	0	
+monstats	0x1a8	A1MaxD	Word	0xe0	0	
+monstats	0x1a8	A1MaxD(N)	Word	0xe2	0	
+monstats	0x1a8	A1MaxD(H)	Word	0xe4	0	
+monstats	0x1a8	A2TH	Word	0xc8	0	
+monstats	0x1a8	A2TH(N)	Word	0xca	0	
+monstats	0x1a8	A2TH(H)	Word	0xcc	0	
+monstats	0x1a8	A2MinD	Word	0xe6	0	
+monstats	0x1a8	A2MinD(N)	Word	0xe8	0	
+monstats	0x1a8	A2MinD(H)	Word	0xea	0	
+monstats	0x1a8	A2MaxD	Word	0xec	0	
+monstats	0x1a8	A2MaxD(N)	Word	0xee	0	
+monstats	0x1a8	A2MaxD(H)	Word	0xf0	0	
+monstats	0x1a8	S1TH	Word	0xce	0	
+monstats	0x1a8	S1TH(N)	Word	0xd0	0	
+monstats	0x1a8	S1TH(H)	Word	0xd2	0	
+monstats	0x1a8	S1MinD	Word	0xf2	0	
+monstats	0x1a8	S1MinD(N)	Word	0xf4	0	
+monstats	0x1a8	S1MinD(H)	Word	0xf6	0	
+monstats	0x1a8	S1MaxD	Word	0xf8	0	
+monstats	0x1a8	S1MaxD(N)	Word	0xfa	0	
+monstats	0x1a8	S1MaxD(H)	Word	0xfc	0	
+monstats	0x1a8	El1Mode	LinkByte	0xfe	0	monmode:code
+monstats	0x1a8	El1Type	LinkByte	0x101	0	elemtypes:code
+monstats	0x1a8	El1Pct	Byte	0x104	0	
+monstats	0x1a8	El1Pct(N)	Byte	0x105	0	
+monstats	0x1a8	El1Pct(H)	Byte	0x106	0	
+monstats	0x1a8	El1MinD	Word	0x10e	0	
+monstats	0x1a8	El1MinD(N)	Word	0x110	0	
+monstats	0x1a8	El1MinD(H)	Word	0x112	0	
+monstats	0x1a8	El1MaxD	Word	0x120	0	
+monstats	0x1a8	El1MaxD(N)	Word	0x122	0	
+monstats	0x1a8	El1MaxD(H)	Word	0x124	0	
+monstats	0x1a8	El1Dur	Word	0x132	0	
+monstats	0x1a8	El1Dur(N)	Word	0x134	0	
+monstats	0x1a8	El1Dur(H)	Word	0x136	0	
+monstats	0x1a8	El2Mode	LinkByte	0xff	0	monmode:code
+monstats	0x1a8	El2Type	LinkByte	0x102	0	elemtypes:code
+monstats	0x1a8	El2Pct	Byte	0x107	0	
+monstats	0x1a8	El2Pct(N)	Byte	0x108	0	
+monstats	0x1a8	El2Pct(H)	Byte	0x109	0	
+monstats	0x1a8	El2MinD	Word	0x114	0	
+monstats	0x1a8	El2MinD(N)	Word	0x116	0	
+monstats	0x1a8	El2MinD(H)	Word	0x118	0	
+monstats	0x1a8	El2MaxD	Word	0x126	0	
+monstats	0x1a8	El2MaxD(N)	Word	0x128	0	
+monstats	0x1a8	El2MaxD(H)	Word	0x12a	0	
+monstats	0x1a8	El2Dur	Word	0x138	0	
+monstats	0x1a8	El2Dur(N)	Word	0x13a	0	
+monstats	0x1a8	El2Dur(H)	Word	0x13c	0	
+monstats	0x1a8	El3Mode	LinkByte	0x100	0	monmode:code
+monstats	0x1a8	El3Type	LinkByte	0x103	0	elemtypes:code
+monstats	0x1a8	El3Pct	Byte	0x10a	0	
+monstats	0x1a8	El3Pct(N)	Byte	0x10b	0	
+monstats	0x1a8	El3Pct(H)	Byte	0x10c	0	
+monstats	0x1a8	El3MinD	Word	0x11a	0	
+monstats	0x1a8	El3MinD(N)	Word	0x11c	0	
+monstats	0x1a8	El3MinD(H)	Word	0x11e	0	
+monstats	0x1a8	El3MaxD	Word	0x12c	0	
+monstats	0x1a8	El3MaxD(N)	Word	0x12e	0	
+monstats	0x1a8	El3MaxD(H)	Word	0x130	0	
+monstats	0x1a8	El3Dur	Word	0x13e	0	
+monstats	0x1a8	El3Dur(N)	Word	0x140	0	
+monstats	0x1a8	El3Dur(H)	Word	0x142	0	
+monstats	0x1a8	ColdEffect	Byte	0x168	0	
+monstats	0x1a8	ColdEffect(N)	Byte	0x169	0	
+monstats	0x1a8	ColdEffect(H)	Byte	0x16a	0	
+monstats	0x1a8	ResDm	Word	0x144	0	
+monstats	0x1a8	ResDm(N)	Word	0x146	0	
+monstats	0x1a8	ResDm(H)	Word	0x148	0	
+monstats	0x1a8	ResMa	Word	0x14a	0	
+monstats	0x1a8	ResMa(N)	Word	0x14c	0	
+monstats	0x1a8	ResMa(H)	Word	0x14e	0	
+monstats	0x1a8	ResFi	Word	0x150	0	
+monstats	0x1a8	ResFi(N)	Word	0x152	0	
+monstats	0x1a8	ResFi(H)	Word	0x154	0	
+monstats	0x1a8	ResLi	Word	0x156	0	
+monstats	0x1a8	ResLi(N)	Word	0x158	0	
+monstats	0x1a8	ResLi(H)	Word	0x15a	0	
+monstats	0x1a8	ResCo	Word	0x15c	0	
+monstats	0x1a8	ResCo(N)	Word	0x15e	0	
+monstats	0x1a8	ResCo(H)	Word	0x160	0	
+monstats	0x1a8	ResPo	Word	0x162	0	
+monstats	0x1a8	ResPo(N)	Word	0x164	0	
+monstats	0x1a8	ResPo(H)	Word	0x166	0	
+monstats	0x1a8	SendSkills	Dword	0x16c	0	
+monstats	0x1a8	Skill1	LinkWord	0x170	0	skills:skill
+monstats	0x1a8	Sk1mode	MonsterSkillMode	0x0	0	
+monstats	0x1a8	Sk1lvl	Byte	0x198	0	
+monstats	0x1a8	Skill2	LinkWord	0x172	0	skills:skill
+monstats	0x1a8	Sk2mode	MonsterSkillMode	0x1	0	
+monstats	0x1a8	Sk2lvl	Byte	0x199	0	
+monstats	0x1a8	Skill3	LinkWord	0x174	0	skills:skill
+monstats	0x1a8	Sk3mode	MonsterSkillMode	0x2	0	
+monstats	0x1a8	Sk3lvl	Byte	0x19a	0	
+monstats	0x1a8	Skill4	LinkWord	0x176	0	skills:skill
+monstats	0x1a8	Sk4mode	MonsterSkillMode	0x3	0	
+monstats	0x1a8	Sk4lvl	Byte	0x19b	0	
+monstats	0x1a8	Skill5	LinkWord	0x178	0	skills:skill
+monstats	0x1a8	Sk5mode	MonsterSkillMode	0x4	0	
+monstats	0x1a8	Sk5lvl	Byte	0x19c	0	
+monstats	0x1a8	Skill6	LinkWord	0x17a	0	skills:skill
+monstats	0x1a8	Sk6mode	MonsterSkillMode	0x5	0	
+monstats	0x1a8	Sk6lvl	Byte	0x19d	0	
+monstats	0x1a8	Skill7	LinkWord	0x17c	0	skills:skill
+monstats	0x1a8	Sk7mode	MonsterSkillMode	0x6	0	
+monstats	0x1a8	Sk7lvl	Byte	0x19e	0	
+monstats	0x1a8	Skill8	LinkWord	0x17e	0	skills:skill
+monstats	0x1a8	Sk8mode	MonsterSkillMode	0x7	0	
+monstats	0x1a8	Sk8lvl	Byte	0x19f	0	
+monstats	0x1a8	DamageRegen	Dword	0x1a0	0	
+monstats	0x1a8	SplEndDeath	Byte	0x1a4	0	
+monstats	0x1a8	SplGetModeChart	Byte	0x1a5	0	
+monstats	0x1a8	SplEndGeneric	Byte	0x1a6	0	
+monstats	0x1a8	SplClientEnd	Byte	0x1a7	0	
+monumod	0x20	uniquemod	KeyNameWord	0x0	0	monumod:uniquemod
+monumod	0x20	version	Word	0x4	0	
+monumod	0x20	enabled	Byte	0x6	0	
+monumod	0x20	xfer	Byte	0x7	0	
+monumod	0x20	champion	Byte	0x8	0	
+monumod	0x20	fpick	Byte	0x9	0	
+monumod	0x20	exclude1	LinkWord	0xa	0	montype:type
+monumod	0x20	exclude2	LinkWord	0xc	0	montype:type
+monumod	0x20	cpick	Word	0xe	0	
+monumod	0x20	cpick (N)	Word	0x10	0	
+monumod	0x20	cpick (H)	Word	0x12	0	
+monumod	0x20	upick	Word	0x14	0	
+monumod	0x20	upick (N)	Word	0x16	0	
+monumod	0x20	upick (H)	Word	0x18	0	
+monumod	0x20	constants	Dword	0x1c	0	
+superuniques	0x34	Superunique	KeyNameWord	0x0	0	superuniques:Superunique
+superuniques	0x34	Name	StringId	0x2	0	
+superuniques	0x34	Class	LinkDword	0x4	0	monstats:Id
+superuniques	0x34	hcIdx	Dword	0x8	0	
+superuniques	0x34	MonSound	LinkDword	0x18	0	monsounds:Id
+superuniques	0x34	Mod1	Dword	0xc	0	
+superuniques	0x34	Mod2	Dword	0x10	0	
+superuniques	0x34	Mod3	Dword	0x14	0	
+superuniques	0x34	MinGrp	Dword	0x1c	0	
+superuniques	0x34	MaxGrp	Dword	0x20	0	
+superuniques	0x34	AutoPos	Byte	0x24	0	
+superuniques	0x34	EClass	Byte	0x25	0	
+superuniques	0x34	Stacks	Byte	0x26	0	
+superuniques	0x34	Replaceable	Byte	0x27	0	
+superuniques	0x34	Utrans	Byte	0x28	0	
+superuniques	0x34	Utrans(N)	Byte	0x29	0	
+superuniques	0x34	Utrans(H)	Byte	0x2a	0	
+superuniques	0x34	TC	LinkWord	0x2c	0	treasureclassex:Treasure Class
+superuniques	0x34	TC(N)	LinkWord	0x2e	0	treasureclassex:Treasure Class
+superuniques	0x34	TC(H)	LinkWord	0x30	0	treasureclassex:Treasure Class
+monpreset	0x4	Act	Byte	0x0	0	
+monpreset	0x4	Place	PresetPlace	0x0	0	
+hireling	0x118	version	Word	0x0	0	
+hireling	0x118	id	Dword	0x4	0	
+hireling	0x118	class	Dword	0x8	0	
+hireling	0x118	act	Dword	0xc	0	
+hireling	0x118	difficulty	Dword	0x10	0	
+hireling	0x118	seller	Dword	0x14	0	
+hireling	0x118	gold	Dword	0x18	0	
+hireling	0x118	level	Dword	0x1c	0	
+hireling	0x118	namefirst	Text	0xd3	32	
+hireling	0x118	namelast	Text	0xf3	32	
+hireling	0x118	exp/lvl	Dword	0x20	0	
+hireling	0x118	hp	Dword	0x24	0	
+hireling	0x118	hp/lvl	Dword	0x28	0	
+hireling	0x118	defense	Dword	0x2c	0	
+hireling	0x118	def/lvl	Dword	0x30	0	
+hireling	0x118	str	Dword	0x34	0	
+hireling	0x118	str/lvl	Dword	0x38	0	
+hireling	0x118	dex	Dword	0x3c	0	
+hireling	0x118	dex/lvl	Dword	0x40	0	
+hireling	0x118	ar	Dword	0x44	0	
+hireling	0x118	ar/lvl	Dword	0x48	0	
+hireling	0x118	share	Dword	0x4c	0	
+hireling	0x118	dmg-min	Dword	0x50	0	
+hireling	0x118	dmg-max	Dword	0x54	0	
+hireling	0x118	dmg/lvl	Dword	0x58	0	
+hireling	0x118	resist	Dword	0x5c	0	
+hireling	0x118	resist/lvl	Dword	0x60	0	
+hireling	0x118	hiredesc	LinkByte	0xd2	0	hiredesc:code
+hireling	0x118	defaultchance	Dword	0x64	0	
+hireling	0x118	skill1	LinkDword	0x78	0	skills:skill
+hireling	0x118	mode1	Byte	0xc0	0	
+hireling	0x118	chance1	Dword	0x90	0	
+hireling	0x118	chanceperlvl1	Dword	0xa8	0	
+hireling	0x118	level1	Byte	0xc6	0	
+hireling	0x118	lvlperlvl1	Byte	0xcc	0	
+hireling	0x118	skill2	LinkDword	0x7c	0	skills:skill
+hireling	0x118	mode2	Byte	0xc1	0	
+hireling	0x118	chance2	Dword	0x94	0	
+hireling	0x118	chanceperlvl2	Dword	0xac	0	
+hireling	0x118	level2	Byte	0xc7	0	
+hireling	0x118	lvlperlvl2	Byte	0xcd	0	
+hireling	0x118	skill3	LinkDword	0x80	0	skills:skill
+hireling	0x118	mode3	Byte	0xc2	0	
+hireling	0x118	chance3	Dword	0x98	0	
+hireling	0x118	chanceperlvl3	Dword	0xb0	0	
+hireling	0x118	level3	Byte	0xc8	0	
+hireling	0x118	lvlperlvl3	Byte	0xce	0	
+hireling	0x118	skill4	LinkDword	0x84	0	skills:skill
+hireling	0x118	mode4	Byte	0xc3	0	
+hireling	0x118	chance4	Dword	0x9c	0	
+hireling	0x118	chanceperlvl4	Dword	0xb4	0	
+hireling	0x118	level4	Byte	0xc9	0	
+hireling	0x118	lvlperlvl4	Byte	0xcf	0	
+hireling	0x118	skill5	LinkDword	0x88	0	skills:skill
+hireling	0x118	mode5	Byte	0xc4	0	
+hireling	0x118	chance5	Dword	0xa0	0	
+hireling	0x118	chanceperlvl5	Dword	0xb8	0	
+hireling	0x118	level5	Byte	0xca	0	
+hireling	0x118	lvlperlvl5	Byte	0xd0	0	
+hireling	0x118	skill6	LinkDword	0x8c	0	skills:skill
+hireling	0x118	mode6	Byte	0xc5	0	
+hireling	0x118	chance6	Dword	0xa4	0	
+hireling	0x118	chanceperlvl6	Dword	0xbc	0	
+hireling	0x118	level6	Byte	0xcb	0	
+hireling	0x118	lvlperlvl6	Byte	0xd1	0	
+hireling	0x118	head	Dword	0x68	0	
+hireling	0x118	torso	Dword	0x6c	0	
+hireling	0x118	weapon	Dword	0x70	0	
+hireling	0x118	shield	Dword	0x74	0	
+npc	0x4c	npc	LinkDword	0x0	0	monstats:Id
+npc	0x4c	sell mult	Dword	0x4	0	
+npc	0x4c	buy mult	Dword	0x8	0	
+npc	0x4c	rep mult	Dword	0xc	0	
+npc	0x4c	questflag A	Dword	0x10	0	
+npc	0x4c	questflag B	Dword	0x14	0	
+npc	0x4c	questflag C	Dword	0x18	0	
+npc	0x4c	questsellmult A	Dword	0x1c	0	
+npc	0x4c	questsellmult B	Dword	0x20	0	
+npc	0x4c	questsellmult C	Dword	0x24	0	
+npc	0x4c	questbuymult A	Dword	0x28	0	
+npc	0x4c	questbuymult B	Dword	0x2c	0	
+npc	0x4c	questbuymult C	Dword	0x30	0	
+npc	0x4c	questrepmult A	Dword	0x34	0	
+npc	0x4c	questrepmult B	Dword	0x38	0	
+npc	0x4c	questrepmult C	Dword	0x3c	0	
+npc	0x4c	max buy	Dword	0x40	0	
+npc	0x4c	max buy (N)	Dword	0x44	0	
+npc	0x4c	max buy (H)	Dword	0x48	0	
+monequip	0x1c	monster	LinkWord	0x0	0	monstats:Id
+monequip	0x1c	level	Word	0x2	0	
+monequip	0x1c	oninit	Byte	0x4	0	
+monequip	0x1c	item1	Code	0x8	0	
+monequip	0x1c	loc1	LinkByte	0x14	0	bodylocs:code
+monequip	0x1c	mod1	Byte	0x17	0	
+monequip	0x1c	item2	Code	0xc	0	
+monequip	0x1c	loc2	LinkByte	0x15	0	bodylocs:code
+monequip	0x1c	mod2	Byte	0x18	0	
+monequip	0x1c	item3	Code	0x10	0	
+monequip	0x1c	loc3	LinkByte	0x16	0	bodylocs:code
+monequip	0x1c	mod3	Byte	0x19	0	
+levels	0x220	Id	Byte	0x0	0	
+levels	0x220	Pal	Byte	0x2	0	
+levels	0x220	Act	Byte	0x3	0	
+levels	0x220	Teleport	Byte	0x4	0	
+levels	0x220	Rain	Byte	0x5	0	
+levels	0x220	Mud	Byte	0x6	0	
+levels	0x220	NoPer	Byte	0x7	0	
+levels	0x220	IsInside	Byte	0x8	0	
+levels	0x220	DrawEdges	Byte	0x9	0	
+levels	0x220	WarpDist	Dword	0xc	0	
+levels	0x220	MonLvl1	Word	0x10	0	
+levels	0x220	MonLvl2	Word	0x12	0	
+levels	0x220	MonLvl3	Word	0x14	0	
+levels	0x220	MonLvl1Ex	Word	0x16	0	
+levels	0x220	MonLvl2Ex	Word	0x18	0	
+levels	0x220	MonLvl3Ex	Word	0x1a	0	
+levels	0x220	MonDen	Dword	0x1c	0	
+levels	0x220	MonDen(N)	Dword	0x20	0	
+levels	0x220	MonDen(H)	Dword	0x24	0	
+levels	0x220	MonUMin	Byte	0x28	0	
+levels	0x220	MonUMax	Byte	0x2b	0	
+levels	0x220	MonUMin(N)	Byte	0x29	0	
+levels	0x220	MonUMax(N)	Byte	0x2c	0	
+levels	0x220	MonUMin(H)	Byte	0x2a	0	
+levels	0x220	MonUMax(H)	Byte	0x2d	0	
+levels	0x220	MonWndr	Byte	0x2e	0	
+levels	0x220	MonSpcWalk	Byte	0x2f	0	
+levels	0x220	ObjGrp0	Byte	0xe5	0	
+levels	0x220	ObjGrp1	Byte	0xe6	0	
+levels	0x220	ObjGrp2	Byte	0xe7	0	
+levels	0x220	ObjGrp3	Byte	0xe8	0	
+levels	0x220	ObjGrp4	Byte	0xe9	0	
+levels	0x220	ObjGrp5	Byte	0xea	0	
+levels	0x220	ObjGrp6	Byte	0xeb	0	
+levels	0x220	ObjGrp7	Byte	0xec	0	
+levels	0x220	ObjPrb0	Byte	0xed	0	
+levels	0x220	ObjPrb1	Byte	0xee	0	
+levels	0x220	ObjPrb2	Byte	0xef	0	
+levels	0x220	ObjPrb3	Byte	0xf0	0	
+levels	0x220	ObjPrb4	Byte	0xf1	0	
+levels	0x220	ObjPrb5	Byte	0xf2	0	
+levels	0x220	ObjPrb6	Byte	0xf3	0	
+levels	0x220	ObjPrb7	Byte	0xf4	0	
+levels	0x220	Quest	Byte	0x30	0	
+levels	0x220	NumMon	Byte	0x32	0	
+levels	0x220	mon1	LinkWord	0x36	0	monstats:Id
+levels	0x220	mon2	LinkWord	0x38	0	monstats:Id
+levels	0x220	mon3	LinkWord	0x3a	0	monstats:Id
+levels	0x220	mon4	LinkWord	0x3c	0	monstats:Id
+levels	0x220	mon5	LinkWord	0x3e	0	monstats:Id
+levels	0x220	mon6	LinkWord	0x40	0	monstats:Id
+levels	0x220	mon7	LinkWord	0x42	0	monstats:Id
+levels	0x220	mon8	LinkWord	0x44	0	monstats:Id
+levels	0x220	mon9	LinkWord	0x46	0	monstats:Id
+levels	0x220	mon10	LinkWord	0x48	0	monstats:Id
+levels	0x220	mon11	LinkWord	0x4a	0	monstats:Id
+levels	0x220	mon12	LinkWord	0x4c	0	monstats:Id
+levels	0x220	mon13	LinkWord	0x4e	0	monstats:Id
+levels	0x220	mon14	LinkWord	0x50	0	monstats:Id
+levels	0x220	mon15	LinkWord	0x52	0	monstats:Id
+levels	0x220	mon16	LinkWord	0x54	0	monstats:Id
+levels	0x220	mon17	LinkWord	0x56	0	monstats:Id
+levels	0x220	mon18	LinkWord	0x58	0	monstats:Id
+levels	0x220	mon19	LinkWord	0x5a	0	monstats:Id
+levels	0x220	mon20	LinkWord	0x5c	0	monstats:Id
+levels	0x220	mon21	LinkWord	0x5e	0	monstats:Id
+levels	0x220	mon22	LinkWord	0x60	0	monstats:Id
+levels	0x220	mon23	LinkWord	0x62	0	monstats:Id
+levels	0x220	mon24	LinkWord	0x64	0	monstats:Id
+levels	0x220	mon25	LinkWord	0x66	0	monstats:Id
+levels	0x220	rangedspawn	Byte	0x31	0	
+levels	0x220	nmon1	LinkWord	0x68	0	monstats:Id
+levels	0x220	nmon2	LinkWord	0x6a	0	monstats:Id
+levels	0x220	nmon3	LinkWord	0x6c	0	monstats:Id
+levels	0x220	nmon4	LinkWord	0x6e	0	monstats:Id
+levels	0x220	nmon5	LinkWord	0x70	0	monstats:Id
+levels	0x220	nmon6	LinkWord	0x72	0	monstats:Id
+levels	0x220	nmon7	LinkWord	0x74	0	monstats:Id
+levels	0x220	nmon8	LinkWord	0x76	0	monstats:Id
+levels	0x220	nmon9	LinkWord	0x78	0	monstats:Id
+levels	0x220	nmon10	LinkWord	0x7a	0	monstats:Id
+levels	0x220	nmon11	LinkWord	0x7c	0	monstats:Id
+levels	0x220	nmon12	LinkWord	0x7e	0	monstats:Id
+levels	0x220	nmon13	LinkWord	0x80	0	monstats:Id
+levels	0x220	nmon14	LinkWord	0x82	0	monstats:Id
+levels	0x220	nmon15	LinkWord	0x84	0	monstats:Id
+levels	0x220	nmon16	LinkWord	0x86	0	monstats:Id
+levels	0x220	nmon17	LinkWord	0x88	0	monstats:Id
+levels	0x220	nmon18	LinkWord	0x8a	0	monstats:Id
+levels	0x220	nmon19	LinkWord	0x8c	0	monstats:Id
+levels	0x220	nmon20	LinkWord	0x8e	0	monstats:Id
+levels	0x220	nmon21	LinkWord	0x90	0	monstats:Id
+levels	0x220	nmon22	LinkWord	0x92	0	monstats:Id
+levels	0x220	nmon23	LinkWord	0x94	0	monstats:Id
+levels	0x220	nmon24	LinkWord	0x96	0	monstats:Id
+levels	0x220	nmon25	LinkWord	0x98	0	monstats:Id
+levels	0x220	umon1	LinkWord	0x9a	0	monstats:Id
+levels	0x220	umon2	LinkWord	0x9c	0	monstats:Id
+levels	0x220	umon3	LinkWord	0x9e	0	monstats:Id
+levels	0x220	umon4	LinkWord	0xa0	0	monstats:Id
+levels	0x220	umon5	LinkWord	0xa2	0	monstats:Id
+levels	0x220	umon6	LinkWord	0xa4	0	monstats:Id
+levels	0x220	umon7	LinkWord	0xa6	0	monstats:Id
+levels	0x220	umon8	LinkWord	0xa8	0	monstats:Id
+levels	0x220	umon9	LinkWord	0xaa	0	monstats:Id
+levels	0x220	umon10	LinkWord	0xac	0	monstats:Id
+levels	0x220	umon11	LinkWord	0xae	0	monstats:Id
+levels	0x220	umon12	LinkWord	0xb0	0	monstats:Id
+levels	0x220	umon13	LinkWord	0xb2	0	monstats:Id
+levels	0x220	umon14	LinkWord	0xb4	0	monstats:Id
+levels	0x220	umon15	LinkWord	0xb6	0	monstats:Id
+levels	0x220	umon16	LinkWord	0xb8	0	monstats:Id
+levels	0x220	umon17	LinkWord	0xba	0	monstats:Id
+levels	0x220	umon18	LinkWord	0xbc	0	monstats:Id
+levels	0x220	umon19	LinkWord	0xbe	0	monstats:Id
+levels	0x220	umon20	LinkWord	0xc0	0	monstats:Id
+levels	0x220	umon21	LinkWord	0xc2	0	monstats:Id
+levels	0x220	umon22	LinkWord	0xc4	0	monstats:Id
+levels	0x220	umon23	LinkWord	0xc6	0	monstats:Id
+levels	0x220	umon24	LinkWord	0xc8	0	monstats:Id
+levels	0x220	umon25	LinkWord	0xca	0	monstats:Id
+levels	0x220	cmon1	LinkWord	0xcc	0	monstats:Id
+levels	0x220	cmon2	LinkWord	0xce	0	monstats:Id
+levels	0x220	cmon3	LinkWord	0xd0	0	monstats:Id
+levels	0x220	cmon4	LinkWord	0xd2	0	monstats:Id
+levels	0x220	cpct1	Word	0xd4	0	
+levels	0x220	cpct2	Word	0xd6	0	
+levels	0x220	cpct3	Word	0xd8	0	
+levels	0x220	cpct4	Word	0xda	0	
+levels	0x220	camt1	Word	0xdc	0	
+levels	0x220	camt2	Word	0xdc	0	
+levels	0x220	camt3	Word	0xdc	0	
+levels	0x220	camt4	Word	0xdc	0	
+levels	0x220	Themes	Dword	0x210	0	
+levels	0x220	FloorFilter	Dword	0x214	0	
+levels	0x220	BlankScreen	Dword	0x218	0	
+levels	0x220	SoundEnv	Byte	0x21c	0	
+levels	0x220	Waypoint	Byte	0xe4	0	
+levels	0x220	LevelName	Text	0xf5	39	
+levels	0x220	LevelWarp	Text	0x11d	39	
+levels	0x220	EntryFile	Text	0x145	39	
+leveldefs	0x9c	QuestFlag	Dword	0x0	0	
+leveldefs	0x9c	QuestFlagEx	Dword	0x4	0	
+leveldefs	0x9c	Layer	Dword	0x8	0	
+leveldefs	0x9c	SizeX	Dword	0xc	0	
+leveldefs	0x9c	SizeY	Dword	0x18	0	
+leveldefs	0x9c	SizeX(N)	Dword	0x10	0	
+leveldefs	0x9c	SizeY(N)	Dword	0x1c	0	
+leveldefs	0x9c	SizeX(H)	Dword	0x14	0	
+leveldefs	0x9c	SizeY(H)	Dword	0x20	0	
+leveldefs	0x9c	OffsetX	Dword	0x24	0	
+leveldefs	0x9c	OffsetY	Dword	0x28	0	
+leveldefs	0x9c	Depend	Dword	0x2c	0	
+leveldefs	0x9c	DrlgType	Dword	0x30	0	
+leveldefs	0x9c	LevelType	Dword	0x34	0	
+leveldefs	0x9c	SubType	Dword	0x38	0	
+leveldefs	0x9c	SubTheme	Dword	0x3c	0	
+leveldefs	0x9c	SubWaypoint	Dword	0x40	0	
+leveldefs	0x9c	SubShrine	Dword	0x44	0	
+leveldefs	0x9c	Vis0	Dword	0x48	0	
+leveldefs	0x9c	Vis1	Dword	0x4c	0	
+leveldefs	0x9c	Vis2	Dword	0x50	0	
+leveldefs	0x9c	Vis3	Dword	0x54	0	
+leveldefs	0x9c	Vis4	Dword	0x58	0	
+leveldefs	0x9c	Vis5	Dword	0x5c	0	
+leveldefs	0x9c	Vis6	Dword	0x60	0	
+leveldefs	0x9c	Vis7	Dword	0x64	0	
+leveldefs	0x9c	Warp0	Dword	0x68	0	
+leveldefs	0x9c	Warp1	Dword	0x6c	0	
+leveldefs	0x9c	Warp2	Dword	0x70	0	
+leveldefs	0x9c	Warp3	Dword	0x74	0	
+leveldefs	0x9c	Warp4	Dword	0x78	0	
+leveldefs	0x9c	Warp5	Dword	0x7c	0	
+leveldefs	0x9c	Warp6	Dword	0x80	0	
+leveldefs	0x9c	Warp7	Dword	0x84	0	
+leveldefs	0x9c	Intensity	Byte	0x88	0	
+leveldefs	0x9c	Red	Byte	0x89	0	
+leveldefs	0x9c	Green	Byte	0x8a	0	
+leveldefs	0x9c	Blue	Byte	0x8b	0	
+leveldefs	0x9c	Portal	Dword	0x8c	0	
+leveldefs	0x9c	Position	Dword	0x90	0	
+leveldefs	0x9c	SaveMonsters	Dword	0x94	0	
+leveldefs	0x9c	LOSDraw	Dword	0x98	0	
+lvltypes	0x788	File 1	Text	0x0	59	
+lvltypes	0x788	File 2	Text	0x3c	59	
+lvltypes	0x788	File 3	Text	0x78	59	
+lvltypes	0x788	File 4	Text	0xb4	59	
+lvltypes	0x788	File 5	Text	0xf0	59	
+lvltypes	0x788	File 6	Text	0x12c	59	
+lvltypes	0x788	File 7	Text	0x168	59	
+lvltypes	0x788	File 8	Text	0x1a4	59	
+lvltypes	0x788	File 9	Text	0x1e0	59	
+lvltypes	0x788	File 10	Text	0x21c	59	
+lvltypes	0x788	File 11	Text	0x258	59	
+lvltypes	0x788	File 12	Text	0x294	59	
+lvltypes	0x788	File 13	Text	0x2d0	59	
+lvltypes	0x788	File 14	Text	0x30c	59	
+lvltypes	0x788	File 15	Text	0x348	59	
+lvltypes	0x788	File 16	Text	0x384	59	
+lvltypes	0x788	File 17	Text	0x3c0	59	
+lvltypes	0x788	File 18	Text	0x3fc	59	
+lvltypes	0x788	File 19	Text	0x438	59	
+lvltypes	0x788	File 20	Text	0x474	59	
+lvltypes	0x788	File 21	Text	0x4b0	59	
+lvltypes	0x788	File 22	Text	0x4ec	59	
+lvltypes	0x788	File 23	Text	0x528	59	
+lvltypes	0x788	File 24	Text	0x564	59	
+lvltypes	0x788	File 25	Text	0x5a0	59	
+lvltypes	0x788	File 26	Text	0x5dc	59	
+lvltypes	0x788	File 27	Text	0x618	59	
+lvltypes	0x788	File 28	Text	0x654	59	
+lvltypes	0x788	File 29	Text	0x690	59	
+lvltypes	0x788	File 30	Text	0x6cc	59	
+lvltypes	0x788	File 31	Text	0x708	59	
+lvltypes	0x788	File 32	Text	0x744	59	
+lvltypes	0x788	Act	Byte	0x780	0	
+lvltypes	0x788	Expansion	Dword	0x784	0	
+lvlprest	0x1b0	Def	Dword	0x0	0	
+lvlprest	0x1b0	LevelId	Dword	0x4	0	
+lvlprest	0x1b0	Populate	Dword	0x8	0	
+lvlprest	0x1b0	Logicals	Dword	0xc	0	
+lvlprest	0x1b0	Outdoors	Dword	0x10	0	
+lvlprest	0x1b0	Animate	Dword	0x14	0	
+lvlprest	0x1b0	KillEdge	Dword	0x18	0	
+lvlprest	0x1b0	FillBlanks	Dword	0x1c	0	
+lvlprest	0x1b0	SizeX	Dword	0x28	0	
+lvlprest	0x1b0	SizeY	Dword	0x2c	0	
+lvlprest	0x1b0	AutoMap	Dword	0x30	0	
+lvlprest	0x1b0	Scan	Dword	0x34	0	
+lvlprest	0x1b0	Pops	Dword	0x38	0	
+lvlprest	0x1b0	PopPad	Dword	0x3c	0	
+lvlprest	0x1b0	Files	Dword	0x40	0	
+lvlprest	0x1b0	File1	Text	0x44	59	
+lvlprest	0x1b0	File2	Text	0x80	59	
+lvlprest	0x1b0	File3	Text	0xbc	59	
+lvlprest	0x1b0	File4	Text	0xf8	59	
+lvlprest	0x1b0	File5	Text	0x134	59	
+lvlprest	0x1b0	File6	Text	0x170	59	
+lvlprest	0x1b0	Dt1Mask	Dword	0x1ac	0	
+lvlprest	0x1b0	Expansion	Dword	0x20	0	
+lvlwarp	0x30	Id	Dword	0x0	0	
+lvlwarp	0x30	SelectX	Dword	0x4	0	
+lvlwarp	0x30	SelectY	Dword	0x8	0	
+lvlwarp	0x30	SelectDX	Dword	0xc	0	
+lvlwarp	0x30	SelectDY	Dword	0x10	0	
+lvlwarp	0x30	ExitWalkX	Dword	0x14	0	
+lvlwarp	0x30	ExitWalkY	Dword	0x18	0	
+lvlwarp	0x30	OffsetX	Dword	0x1c	0	
+lvlwarp	0x30	OffsetY	Dword	0x20	0	
+lvlwarp	0x30	LitVersion	Dword	0x24	0	
+lvlwarp	0x30	Tiles	Dword	0x28	0	
+lvlwarp	0x30	Direction	Text	0x2c	1	
+lvlmaze	0x1c	Level	Dword	0x0	0	
+lvlmaze	0x1c	Rooms	Dword	0x4	0	
+lvlmaze	0x1c	Rooms(N)	Dword	0x8	0	
+lvlmaze	0x1c	Rooms(H)	Dword	0xc	0	
+lvlmaze	0x1c	SizeX	Dword	0x10	0	
+lvlmaze	0x1c	SizeY	Dword	0x14	0	
+lvlmaze	0x1c	Merge	Dword	0x18	0	
+lvlsub	0x15c	Type	Dword	0x0	0	
+lvlsub	0x15c	File	Text	0x4	59	
+lvlsub	0x15c	CheckAll	Dword	0x40	0	
+lvlsub	0x15c	BordType	Dword	0x44	0	
+lvlsub	0x15c	GridSize	Dword	0x4c	0	
+lvlsub	0x15c	Dt1Mask	Dword	0x48	0	
+lvlsub	0x15c	Prob0	Dword	0x11c	0	
+lvlsub	0x15c	Trials0	Dword	0x130	0	
+lvlsub	0x15c	Max0	Dword	0x144	0	
+lvlsub	0x15c	Prob1	Dword	0x120	0	
+lvlsub	0x15c	Trials1	Dword	0x134	0	
+lvlsub	0x15c	Max1	Dword	0x148	0	
+lvlsub	0x15c	Prob2	Dword	0x124	0	
+lvlsub	0x15c	Trials2	Dword	0x138	0	
+lvlsub	0x15c	Max2	Dword	0x14c	0	
+lvlsub	0x15c	Prob3	Dword	0x128	0	
+lvlsub	0x15c	Trials3	Dword	0x13c	0	
+lvlsub	0x15c	Max3	Dword	0x150	0	
+lvlsub	0x15c	Prob4	Dword	0x12c	0	
+lvlsub	0x15c	Trials4	Dword	0x140	0	
+lvlsub	0x15c	Max4	Dword	0x154	0	
+lvlsub	0x15c	Expansion	Dword	0x158	0	
+automap	0x2c	LevelName	Text	0x0	15	
+automap	0x2c	TileName	Text	0x10	7	
+automap	0x2c	Style	Byte	0x18	0	
+automap	0x2c	StartSequence	Byte	0x19	0	
+automap	0x2c	EndSequence	Byte	0x1a	0	
+automap	0x2c	Cel1	Dword	0x1c	0	
+automap	0x2c	Cel2	Dword	0x20	0	
+automap	0x2c	Cel3	Dword	0x24	0	
+automap	0x2c	Cel4	Dword	0x28	0	
+objects	0x1c0	Name	Text	0x0	63	
+objects	0x1c0	Token	Text	0xc0	2	
+objects	0x1c0	SpawnMax	Byte	0xc3	0	
+objects	0x1c0	Selectable0	Byte	0xc4	0	
+objects	0x1c0	Selectable1	Byte	0xc5	0	
+objects	0x1c0	Selectable2	Byte	0xc6	0	
+objects	0x1c0	Selectable3	Byte	0xc7	0	
+objects	0x1c0	Selectable4	Byte	0xc8	0	
+objects	0x1c0	Selectable5	Byte	0xc9	0	
+objects	0x1c0	Selectable6	Byte	0xca	0	
+objects	0x1c0	Selectable7	Byte	0xcb	0	
+objects	0x1c0	TrapProb	Byte	0xcc	0	
+objects	0x1c0	SizeX	Dword	0xd0	0	
+objects	0x1c0	SizeY	Dword	0xd4	0	
+objects	0x1c0	FrameCnt0	Dword	0xd8	0	
+objects	0x1c0	FrameCnt1	Dword	0xdc	0	
+objects	0x1c0	FrameCnt2	Dword	0xe0	0	
+objects	0x1c0	FrameCnt3	Dword	0xe4	0	
+objects	0x1c0	FrameCnt4	Dword	0xe8	0	
+objects	0x1c0	FrameCnt5	Dword	0xec	0	
+objects	0x1c0	FrameCnt6	Dword	0xf0	0	
+objects	0x1c0	FrameCnt7	Dword	0xf4	0	
+objects	0x1c0	FrameDelta0	Word	0xf8	0	
+objects	0x1c0	FrameDelta1	Word	0xfa	0	
+objects	0x1c0	FrameDelta2	Word	0xfc	0	
+objects	0x1c0	FrameDelta3	Word	0xfe	0	
+objects	0x1c0	FrameDelta4	Word	0x100	0	
+objects	0x1c0	FrameDelta5	Word	0x102	0	
+objects	0x1c0	FrameDelta6	Word	0x104	0	
+objects	0x1c0	FrameDelta7	Word	0x106	0	
+objects	0x1c0	CycleAnim0	Byte	0x108	0	
+objects	0x1c0	CycleAnim1	Byte	0x109	0	
+objects	0x1c0	CycleAnim2	Byte	0x10a	0	
+objects	0x1c0	CycleAnim3	Byte	0x10b	0	
+objects	0x1c0	CycleAnim4	Byte	0x10c	0	
+objects	0x1c0	CycleAnim5	Byte	0x10d	0	
+objects	0x1c0	CycleAnim6	Byte	0x10e	0	
+objects	0x1c0	CycleAnim7	Byte	0x10f	0	
+objects	0x1c0	Lit0	Byte	0x110	0	
+objects	0x1c0	Lit1	Byte	0x111	0	
+objects	0x1c0	Lit2	Byte	0x112	0	
+objects	0x1c0	Lit3	Byte	0x113	0	
+objects	0x1c0	Lit4	Byte	0x114	0	
+objects	0x1c0	Lit5	Byte	0x115	0	
+objects	0x1c0	Lit6	Byte	0x116	0	
+objects	0x1c0	Lit7	Byte	0x117	0	
+objects	0x1c0	BlocksLight0	Byte	0x118	0	
+objects	0x1c0	BlocksLight1	Byte	0x119	0	
+objects	0x1c0	BlocksLight2	Byte	0x11a	0	
+objects	0x1c0	BlocksLight3	Byte	0x11b	0	
+objects	0x1c0	BlocksLight4	Byte	0x11c	0	
+objects	0x1c0	BlocksLight5	Byte	0x11d	0	
+objects	0x1c0	BlocksLight6	Byte	0x11e	0	
+objects	0x1c0	BlocksLight7	Byte	0x11f	0	
+objects	0x1c0	HasCollision0	Byte	0x120	0	
+objects	0x1c0	HasCollision1	Byte	0x121	0	
+objects	0x1c0	HasCollision2	Byte	0x122	0	
+objects	0x1c0	HasCollision3	Byte	0x123	0	
+objects	0x1c0	HasCollision4	Byte	0x124	0	
+objects	0x1c0	HasCollision5	Byte	0x125	0	
+objects	0x1c0	HasCollision6	Byte	0x126	0	
+objects	0x1c0	HasCollision7	Byte	0x127	0	
+objects	0x1c0	IsAttackable0	Byte	0x128	0	
+objects	0x1c0	Start0	Byte	0x129	0	
+objects	0x1c0	Start1	Byte	0x12a	0	
+objects	0x1c0	Start2	Byte	0x12b	0	
+objects	0x1c0	Start3	Byte	0x12c	0	
+objects	0x1c0	Start4	Byte	0x12d	0	
+objects	0x1c0	Start5	Byte	0x12e	0	
+objects	0x1c0	Start6	Byte	0x12f	0	
+objects	0x1c0	Start7	Byte	0x130	0	
+objects	0x1c0	OrderFlag0	Byte	0x131	0	
+objects	0x1c0	OrderFlag1	Byte	0x132	0	
+objects	0x1c0	OrderFlag2	Byte	0x133	0	
+objects	0x1c0	OrderFlag3	Byte	0x134	0	
+objects	0x1c0	OrderFlag4	Byte	0x135	0	
+objects	0x1c0	OrderFlag5	Byte	0x136	0	
+objects	0x1c0	OrderFlag6	Byte	0x137	0	
+objects	0x1c0	OrderFlag7	Byte	0x138	0	
+objects	0x1c0	EnvEffect	Byte	0x139	0	
+objects	0x1c0	IsDoor	Byte	0x13a	0	
+objects	0x1c0	BlocksVis	Byte	0x13b	0	
+objects	0x1c0	Orientation	Byte	0x13c	0	
+objects	0x1c0	Trans	Byte	0x13e	0	
+objects	0x1c0	PreOperate	Byte	0x13d	0	
+objects	0x1c0	Mode0	Byte	0x13f	0	
+objects	0x1c0	Mode1	Byte	0x140	0	
+objects	0x1c0	Mode2	Byte	0x141	0	
+objects	0x1c0	Mode3	Byte	0x142	0	
+objects	0x1c0	Mode4	Byte	0x143	0	
+objects	0x1c0	Mode5	Byte	0x144	0	
+objects	0x1c0	Mode6	Byte	0x145	0	
+objects	0x1c0	Mode7	Byte	0x146	0	
+objects	0x1c0	Xoffset	Dword	0x148	0	
+objects	0x1c0	Yoffset	Dword	0x14c	0	
+objects	0x1c0	Draw	Byte	0x150	0	
+objects	0x1c0	HD	Byte	0x151	0	
+objects	0x1c0	TR	Byte	0x152	0	
+objects	0x1c0	LG	Byte	0x153	0	
+objects	0x1c0	RA	Byte	0x154	0	
+objects	0x1c0	LA	Byte	0x155	0	
+objects	0x1c0	RH	Byte	0x156	0	
+objects	0x1c0	LH	Byte	0x157	0	
+objects	0x1c0	SH	Byte	0x158	0	
+objects	0x1c0	S1	Byte	0x159	0	
+objects	0x1c0	S2	Byte	0x15a	0	
+objects	0x1c0	S3	Byte	0x15b	0	
+objects	0x1c0	S4	Byte	0x15c	0	
+objects	0x1c0	S5	Byte	0x15d	0	
+objects	0x1c0	S6	Byte	0x15e	0	
+objects	0x1c0	S7	Byte	0x15f	0	
+objects	0x1c0	S8	Byte	0x160	0	
+objects	0x1c0	TotalPieces	Byte	0x161	0	
+objects	0x1c0	XSpace	Byte	0x162	0	
+objects	0x1c0	YSpace	Byte	0x163	0	
+objects	0x1c0	Red	Byte	0x164	0	
+objects	0x1c0	Green	Byte	0x165	0	
+objects	0x1c0	Blue	Byte	0x166	0	
+objects	0x1c0	SubClass	Byte	0x167	0	
+objects	0x1c0	NameOffset	Dword	0x168	0	
+objects	0x1c0	MonsterOK	Byte	0x16d	0	
+objects	0x1c0	OperateRange	Byte	0x16e	0	
+objects	0x1c0	ShrineFunction	Byte	0x16f	0	
+objects	0x1c0	Act	Byte	0x170	0	
+objects	0x1c0	Restore	Byte	0x173	0	
+objects	0x1c0	RestoreVirgins	Byte	0x174	0	
+objects	0x1c0	Parm0	Dword	0x178	0	
+objects	0x1c0	Parm1	Dword	0x17c	0	
+objects	0x1c0	Parm2	Dword	0x180	0	
+objects	0x1c0	Parm3	Dword	0x184	0	
+objects	0x1c0	Parm4	Dword	0x188	0	
+objects	0x1c0	Parm5	Dword	0x18c	0	
+objects	0x1c0	Parm6	Dword	0x190	0	
+objects	0x1c0	Parm7	Dword	0x194	0	
+objects	0x1c0	Lockable	Byte	0x171	0	
+objects	0x1c0	Gore	Byte	0x172	0	
+objects	0x1c0	Sync	Byte	0x175	0	
+objects	0x1c0	Beta	Byte	0x1b0	0	
+objects	0x1c0	nTgtFX	Byte	0x198	0	
+objects	0x1c0	nTgtFY	Byte	0x199	0	
+objects	0x1c0	nTgtBX	Byte	0x19a	0	
+objects	0x1c0	nTgtBY	Byte	0x19b	0	
+objects	0x1c0	Damage	Byte	0x19c	0	
+objects	0x1c0	CollisionSubst	Byte	0x19d	0	
+objects	0x1c0	Left	Dword	0x1a0	0	
+objects	0x1c0	Top	Dword	0x1a4	0	
+objects	0x1c0	Width	Dword	0x1a8	0	
+objects	0x1c0	Height	Dword	0x1ac	0	
+objects	0x1c0	OperateFn	Byte	0x1b3	0	
+objects	0x1c0	PopulateFn	Byte	0x1b2	0	
+objects	0x1c0	ClientFn	Byte	0x1b4	0	
+objects	0x1c0	InitFn	Byte	0x1b1	0	
+objects	0x1c0	Overlay	Byte	0x1b5	0	
+objects	0x1c0	BlockMissile	Byte	0x1b6	0	
+objects	0x1c0	DrawUnder	Byte	0x1b7	0	
+objects	0x1c0	OpenWarp	Byte	0x1b8	0	
+objects	0x1c0	AutoMap	Dword	0x1bc	0	
+objgroup	0x34	ID0	Dword	0x0	0	
+objgroup	0x34	DENSITY0	Byte	0x20	0	
+objgroup	0x34	PROB0	Byte	0x28	0	
+objgroup	0x34	ID1	Dword	0x4	0	
+objgroup	0x34	DENSITY1	Byte	0x21	0	
+objgroup	0x34	PROB1	Byte	0x29	0	
+objgroup	0x34	ID2	Dword	0x8	0	
+objgroup	0x34	DENSITY2	Byte	0x22	0	
+objgroup	0x34	PROB2	Byte	0x2a	0	
+objgroup	0x34	ID3	Dword	0xc	0	
+objgroup	0x34	DENSITY3	Byte	0x23	0	
+objgroup	0x34	PROB3	Byte	0x2b	0	
+objgroup	0x34	ID4	Dword	0x10	0	
+objgroup	0x34	DENSITY4	Byte	0x24	0	
+objgroup	0x34	PROB4	Byte	0x2c	0	
+objgroup	0x34	ID5	Dword	0x14	0	
+objgroup	0x34	DENSITY5	Byte	0x25	0	
+objgroup	0x34	PROB5	Byte	0x2d	0	
+objgroup	0x34	ID6	Dword	0x18	0	
+objgroup	0x34	DENSITY6	Byte	0x26	0	
+objgroup	0x34	PROB6	Byte	0x2e	0	
+objgroup	0x34	ID7	Dword	0x1c	0	
+objgroup	0x34	DENSITY7	Byte	0x27	0	
+objgroup	0x34	PROB7	Byte	0x2f	0	
+objgroup	0x34	SHRINES	Byte	0x30	0	
+objgroup	0x34	WELLS	Byte	0x31	0	
+shrines	0xb8	Code	Byte	0x0	0	
+shrines	0xb8	Arg0	Dword	0x4	0	
+shrines	0xb8	Arg1	Dword	0x8	0	
+shrines	0xb8	Duration in frames	Dword	0xc	0	
+shrines	0xb8	reset time in minutes	Byte	0x10	0	
+shrines	0xb8	rarity	Byte	0x11	0	
+shrines	0xb8	view name	Text	0x12	31	
+shrines	0xb8	niftyphrase	Text	0x32	127	
+shrines	0xb8	effectclass	Byte	0xb2	0	
+shrines	0xb8	LevelMin	Dword	0xb4	0	
+inventory	0xf0	invLeft	Dword	0x0	0	
+inventory	0xf0	invRight	Dword	0x4	0	
+inventory	0xf0	invTop	Dword	0x8	0	
+inventory	0xf0	invBottom	Dword	0xc	0	
+inventory	0xf0	gridX	Byte	0x10	0	
+inventory	0xf0	gridY	Byte	0x11	0	
+inventory	0xf0	gridLeft	Dword	0x14	0	
+inventory	0xf0	gridRight	Dword	0x18	0	
+inventory	0xf0	gridTop	Dword	0x1c	0	
+inventory	0xf0	gridBottom	Dword	0x20	0	
+inventory	0xf0	gridBoxWidth	Byte	0x24	0	
+inventory	0xf0	gridBoxHeight	Byte	0x25	0	
+inventory	0xf0	rArmLeft	Dword	0x28	0	
+inventory	0xf0	rArmRight	Dword	0x2c	0	
+inventory	0xf0	rArmTop	Dword	0x30	0	
+inventory	0xf0	rArmBottom	Dword	0x34	0	
+inventory	0xf0	rArmWidth	Byte	0x38	0	
+inventory	0xf0	rArmHeight	Byte	0x39	0	
+inventory	0xf0	torsoLeft	Dword	0x3c	0	
+inventory	0xf0	torsoRight	Dword	0x40	0	
+inventory	0xf0	torsoTop	Dword	0x44	0	
+inventory	0xf0	torsoBottom	Dword	0x48	0	
+inventory	0xf0	torsoWidth	Byte	0x4c	0	
+inventory	0xf0	torsoHeight	Byte	0x4d	0	
+inventory	0xf0	lArmLeft	Dword	0x50	0	
+inventory	0xf0	lArmRight	Dword	0x54	0	
+inventory	0xf0	lArmTop	Dword	0x58	0	
+inventory	0xf0	lArmBottom	Dword	0x5c	0	
+inventory	0xf0	lArmWidth	Byte	0x60	0	
+inventory	0xf0	lArmHeight	Byte	0x61	0	
+inventory	0xf0	headLeft	Dword	0x64	0	
+inventory	0xf0	headRight	Dword	0x68	0	
+inventory	0xf0	headTop	Dword	0x6c	0	
+inventory	0xf0	headBottom	Dword	0x70	0	
+inventory	0xf0	headWidth	Byte	0x74	0	
+inventory	0xf0	headHeight	Byte	0x75	0	
+inventory	0xf0	neckLeft	Dword	0x78	0	
+inventory	0xf0	neckRight	Dword	0x7c	0	
+inventory	0xf0	neckTop	Dword	0x80	0	
+inventory	0xf0	neckBottom	Dword	0x84	0	
+inventory	0xf0	neckWidth	Byte	0x88	0	
+inventory	0xf0	neckHeight	Byte	0x89	0	
+inventory	0xf0	rHandLeft	Dword	0x8c	0	
+inventory	0xf0	rHandRight	Dword	0x90	0	
+inventory	0xf0	rHandTop	Dword	0x94	0	
+inventory	0xf0	rHandBottom	Dword	0x98	0	
+inventory	0xf0	rHandWidth	Byte	0x9c	0	
+inventory	0xf0	rHandHeight	Byte	0x9d	0	
+inventory	0xf0	lHandLeft	Dword	0xa0	0	
+inventory	0xf0	lHandRight	Dword	0xa4	0	
+inventory	0xf0	lHandTop	Dword	0xa8	0	
+inventory	0xf0	lHandBottom	Dword	0xac	0	
+inventory	0xf0	lHandWidth	Byte	0xb0	0	
+inventory	0xf0	lHandHeight	Byte	0xb1	0	
+inventory	0xf0	beltLeft	Dword	0xb4	0	
+inventory	0xf0	beltRight	Dword	0xb8	0	
+inventory	0xf0	beltTop	Dword	0xbc	0	
+inventory	0xf0	beltBottom	Dword	0xc0	0	
+inventory	0xf0	beltWidth	Byte	0xc4	0	
+inventory	0xf0	beltHeight	Byte	0xc5	0	
+inventory	0xf0	feetLeft	Dword	0xc8	0	
+inventory	0xf0	feetRight	Dword	0xcc	0	
+inventory	0xf0	feetTop	Dword	0xd0	0	
+inventory	0xf0	feetBottom	Dword	0xd4	0	
+inventory	0xf0	feetWidth	Byte	0xd8	0	
+inventory	0xf0	feetHeight	Byte	0xd9	0	
+inventory	0xf0	glovesLeft	Dword	0xdc	0	
+inventory	0xf0	glovesRight	Dword	0xe0	0	
+inventory	0xf0	glovesTop	Dword	0xe4	0	
+inventory	0xf0	glovesBottom	Dword	0xe8	0	
+inventory	0xf0	glovesWidth	Byte	0xec	0	
+inventory	0xf0	glovesHeight	Byte	0xed	0	
+belts	0x108	numboxes	Byte	0x4	0	
+belts	0x108	box1left	Dword	0x8	0	
+belts	0x108	box1right	Dword	0xc	0	
+belts	0x108	box1top	Dword	0x10	0	
+belts	0x108	box1bottom	Dword	0x14	0	
+belts	0x108	box2left	Dword	0x18	0	
+belts	0x108	box2right	Dword	0x1c	0	
+belts	0x108	box2top	Dword	0x20	0	
+belts	0x108	box2bottom	Dword	0x24	0	
+belts	0x108	box3left	Dword	0x28	0	
+belts	0x108	box3right	Dword	0x2c	0	
+belts	0x108	box3top	Dword	0x30	0	
+belts	0x108	box3bottom	Dword	0x34	0	
+belts	0x108	box4left	Dword	0x38	0	
+belts	0x108	box4right	Dword	0x3c	0	
+belts	0x108	box4top	Dword	0x40	0	
+belts	0x108	box4bottom	Dword	0x44	0	
+belts	0x108	box5left	Dword	0x48	0	
+belts	0x108	box5right	Dword	0x4c	0	
+belts	0x108	box5top	Dword	0x50	0	
+belts	0x108	box5bottom	Dword	0x54	0	
+belts	0x108	box6left	Dword	0x58	0	
+belts	0x108	box6right	Dword	0x5c	0	
+belts	0x108	box6top	Dword	0x60	0	
+belts	0x108	box6bottom	Dword	0x64	0	
+belts	0x108	box7left	Dword	0x68	0	
+belts	0x108	box7right	Dword	0x6c	0	
+belts	0x108	box7top	Dword	0x70	0	
+belts	0x108	box7bottom	Dword	0x74	0	
+belts	0x108	box8left	Dword	0x78	0	
+belts	0x108	box8right	Dword	0x7c	0	
+belts	0x108	box8top	Dword	0x80	0	
+belts	0x108	box8bottom	Dword	0x84	0	
+belts	0x108	box9left	Dword	0x88	0	
+belts	0x108	box9right	Dword	0x8c	0	
+belts	0x108	box9top	Dword	0x90	0	
+belts	0x108	box9bottom	Dword	0x94	0	
+belts	0x108	box10left	Dword	0x98	0	
+belts	0x108	box10right	Dword	0x9c	0	
+belts	0x108	box10top	Dword	0xa0	0	
+belts	0x108	box10bottom	Dword	0xa4	0	
+belts	0x108	box11left	Dword	0xa8	0	
+belts	0x108	box11right	Dword	0xac	0	
+belts	0x108	box11top	Dword	0xb0	0	
+belts	0x108	box11bottom	Dword	0xb4	0	
+belts	0x108	box12left	Dword	0xb8	0	
+belts	0x108	box12right	Dword	0xbc	0	
+belts	0x108	box12top	Dword	0xc0	0	
+belts	0x108	box12bottom	Dword	0xc4	0	
+belts	0x108	box13left	Dword	0xc8	0	
+belts	0x108	box13right	Dword	0xcc	0	
+belts	0x108	box13top	Dword	0xd0	0	
+belts	0x108	box13bottom	Dword	0xd4	0	
+belts	0x108	box14left	Dword	0xd8	0	
+belts	0x108	box14right	Dword	0xdc	0	
+belts	0x108	box14top	Dword	0xe0	0	
+belts	0x108	box14bottom	Dword	0xe4	0	
+belts	0x108	box15left	Dword	0xe8	0	
+belts	0x108	box15right	Dword	0xec	0	
+belts	0x108	box15top	Dword	0xf0	0	
+belts	0x108	box15bottom	Dword	0xf4	0	
+belts	0x108	box16left	Dword	0xf8	0	
+belts	0x108	box16right	Dword	0xfc	0	
+belts	0x108	box16top	Dword	0x100	0	
+belts	0x108	box16bottom	Dword	0x104	0	
+monitempercent	0x4	HeartPercent	Byte	0x0	0	
+monitempercent	0x4	BodyPartPercent	Byte	0x1	0	
+monitempercent	0x4	TreasureClassPercent	Byte	0x2	0	
+monitempercent	0x4	ComponentPercent	Byte	0x3	0	
+cubemain	0x148	enabled	Byte	0x0	0	
+cubemain	0x148	ladder	Byte	0x1	0	
+cubemain	0x148	min diff	Byte	0x2	0	
+cubemain	0x148	op	Byte	0x4	0	
+cubemain	0x148	param	Dword	0x8	0	
+cubemain	0x148	value	Dword	0xc	0	
+cubemain	0x148	class	LinkByte	0x3	0	playerclass:code
+cubemain	0x148	numinputs	Byte	0x10	0	
+cubemain	0x148	version	Word	0x12	0	
+cubemain	0x148	input 1	CubeInput	0x0	0	
+cubemain	0x148	input 2	CubeInput	0x1	0	
+cubemain	0x148	input 3	CubeInput	0x2	0	
+cubemain	0x148	input 4	CubeInput	0x3	0	
+cubemain	0x148	input 5	CubeInput	0x4	0	
+cubemain	0x148	input 6	CubeInput	0x5	0	
+cubemain	0x148	input 7	CubeInput	0x6	0	
+cubemain	0x148	output	CubeOutput	0x0	0	
+cubemain	0x148	lvl	Byte	0x55	0	
+cubemain	0x148	plvl	Byte	0x56	0	
+cubemain	0x148	ilvl	Byte	0x57	0	
+cubemain	0x148	mod 1	LinkDword	0x64	0	properties:code
+cubemain	0x148	mod 1 chance	Byte	0x6e	0	
+cubemain	0x148	mod 1 param	Word	0x68	0	
+cubemain	0x148	mod 1 min	Word	0x6a	0	
+cubemain	0x148	mod 1 max	Word	0x6c	0	
+cubemain	0x148	mod 2	LinkDword	0x70	0	properties:code
+cubemain	0x148	mod 2 chance	Byte	0x7a	0	
+cubemain	0x148	mod 2 param	Word	0x74	0	
+cubemain	0x148	mod 2 min	Word	0x76	0	
+cubemain	0x148	mod 2 max	Word	0x78	0	
+cubemain	0x148	mod 3	LinkDword	0x7c	0	properties:code
+cubemain	0x148	mod 3 chance	Byte	0x86	0	
+cubemain	0x148	mod 3 param	Word	0x80	0	
+cubemain	0x148	mod 3 min	Word	0x82	0	
+cubemain	0x148	mod 3 max	Word	0x84	0	
+cubemain	0x148	mod 4	LinkDword	0x88	0	properties:code
+cubemain	0x148	mod 4 chance	Byte	0x92	0	
+cubemain	0x148	mod 4 param	Word	0x8c	0	
+cubemain	0x148	mod 4 min	Word	0x8e	0	
+cubemain	0x148	mod 4 max	Word	0x90	0	
+cubemain	0x148	mod 5	LinkDword	0x94	0	properties:code
+cubemain	0x148	mod 5 chance	Byte	0x9e	0	
+cubemain	0x148	mod 5 param	Word	0x98	0	
+cubemain	0x148	mod 5 min	Word	0x9a	0	
+cubemain	0x148	mod 5 max	Word	0x9c	0	
+cubemain	0x148	output b	CubeOutput	0x1	0	
+cubemain	0x148	b lvl	Byte	0xa9	0	
+cubemain	0x148	b plvl	Byte	0xaa	0	
+cubemain	0x148	b ilvl	Byte	0xab	0	
+cubemain	0x148	b mod 1	LinkDword	0xb8	0	properties:code
+cubemain	0x148	b mod 1 chance	Byte	0xc2	0	
+cubemain	0x148	b mod 1 param	Word	0xbc	0	
+cubemain	0x148	b mod 1 min	Word	0xbe	0	
+cubemain	0x148	b mod 1 max	Word	0xc0	0	
+cubemain	0x148	b mod 2	LinkDword	0xc4	0	properties:code
+cubemain	0x148	b mod 2 chance	Byte	0xce	0	
+cubemain	0x148	b mod 2 param	Word	0xc8	0	
+cubemain	0x148	b mod 2 min	Word	0xca	0	
+cubemain	0x148	b mod 2 max	Word	0xcc	0	
+cubemain	0x148	b mod 3	LinkDword	0xd0	0	properties:code
+cubemain	0x148	b mod 3 chance	Byte	0xda	0	
+cubemain	0x148	b mod 3 param	Word	0xd4	0	
+cubemain	0x148	b mod 3 min	Word	0xd6	0	
+cubemain	0x148	b mod 3 max	Word	0xd8	0	
+cubemain	0x148	b mod 4	LinkDword	0xdc	0	properties:code
+cubemain	0x148	b mod 4 chance	Byte	0xe6	0	
+cubemain	0x148	b mod 4 param	Word	0xe0	0	
+cubemain	0x148	b mod 4 min	Word	0xe2	0	
+cubemain	0x148	b mod 4 max	Word	0xe4	0	
+cubemain	0x148	b mod 5	LinkDword	0xe8	0	properties:code
+cubemain	0x148	b mod 5 chance	Byte	0xf2	0	
+cubemain	0x148	b mod 5 param	Word	0xec	0	
+cubemain	0x148	b mod 5 min	Word	0xee	0	
+cubemain	0x148	b mod 5 max	Word	0xf0	0	
+cubemain	0x148	output c	CubeOutput	0x2	0	
+cubemain	0x148	c lvl	Byte	0xfd	0	
+cubemain	0x148	c plvl	Byte	0xfe	0	
+cubemain	0x148	c ilvl	Byte	0xff	0	
+cubemain	0x148	c mod 1	LinkDword	0x10c	0	properties:code
+cubemain	0x148	c mod 1 chance	Byte	0x116	0	
+cubemain	0x148	c mod 1 param	Word	0x110	0	
+cubemain	0x148	c mod 1 min	Word	0x112	0	
+cubemain	0x148	c mod 1 max	Word	0x114	0	
+cubemain	0x148	c mod 2	LinkDword	0x118	0	properties:code
+cubemain	0x148	c mod 2 chance	Byte	0x122	0	
+cubemain	0x148	c mod 2 param	Word	0x11c	0	
+cubemain	0x148	c mod 2 min	Word	0x11e	0	
+cubemain	0x148	c mod 2 max	Word	0x120	0	
+cubemain	0x148	c mod 3	LinkDword	0x124	0	properties:code
+cubemain	0x148	c mod 3 chance	Byte	0x12e	0	
+cubemain	0x148	c mod 3 param	Word	0x128	0	
+cubemain	0x148	c mod 3 min	Word	0x12a	0	
+cubemain	0x148	c mod 3 max	Word	0x12c	0	
+cubemain	0x148	c mod 4	LinkDword	0x130	0	properties:code
+cubemain	0x148	c mod 4 chance	Byte	0x13a	0	
+cubemain	0x148	c mod 4 param	Word	0x134	0	
+cubemain	0x148	c mod 4 min	Word	0x136	0	
+cubemain	0x148	c mod 4 max	Word	0x138	0	
+cubemain	0x148	c mod 5	LinkDword	0x13c	0	properties:code
+cubemain	0x148	c mod 5 chance	Byte	0x146	0	
+cubemain	0x148	c mod 5 param	Word	0x140	0	
+cubemain	0x148	c mod 5 min	Word	0x142	0	
+cubemain	0x148	c mod 5 max	Word	0x144	0	
+difficultylevels	0x58	ResistPenalty	Dword	0x0	0	
+difficultylevels	0x58	DeathExpPenalty	Dword	0x4	0	
+difficultylevels	0x58	UberCodeOddsNormal	Dword	0x8	0	
+difficultylevels	0x58	UberCodeOddsGood	Dword	0xc	0	
+difficultylevels	0x58	UltraCodeOddsNormal	Dword	0x20	0	
+difficultylevels	0x58	UltraCodeOddsGood	Dword	0x24	0	
+difficultylevels	0x58	LifeStealDivisor	Dword	0x28	0	
+difficultylevels	0x58	ManaStealDivisor	Dword	0x2c	0	
+difficultylevels	0x58	MonsterSkillBonus	Dword	0x10	0	
+difficultylevels	0x58	MonsterFreezeDivisor	Dword	0x14	0	
+difficultylevels	0x58	MonsterColdDivisor	Dword	0x18	0	
+difficultylevels	0x58	AiCurseDivisor	Dword	0x1c	0	
+difficultylevels	0x58	UniqueDamageBonus	Dword	0x30	0	
+difficultylevels	0x58	ChampionDamageBonus	Dword	0x34	0	
+difficultylevels	0x58	HireableBossDamagePercent	Dword	0x38	0	
+difficultylevels	0x58	MonsterCEDamagePercent	Dword	0x3c	0	
+difficultylevels	0x58	StaticFieldMin	Dword	0x40	0	
+difficultylevels	0x58	GambleRare	Dword	0x44	0	
+difficultylevels	0x58	GambleSet	Dword	0x48	0	
+difficultylevels	0x58	GambleUnique	Dword	0x4c	0	
+difficultylevels	0x58	GambleUber	Dword	0x50	0	
+difficultylevels	0x58	GambleUltra	Dword	0x54	0	
+bodylocs	0x4	code	KeyCode	0x0	0	bodylocs:code
+colors	0x4	code	KeyCode	0x0	0	colors:code
+cubemod	0x4	code	KeyCode	0x0	0	cubemod:code
+cubetype	0x4	code	KeyCode	0x0	0	cubetype:code
+elemtypes	0x4	code	KeyCode	0x0	0	elemtypes:code
+hiredesc	0x4	code	KeyCode	0x0	0	hiredesc:code
+hitclass	0x4	code	KeyCode	0x0	0	hitclass:code
+misscalc	0x4	code	KeyCode	0x0	0	misscalc:code
+playerclass	0x4	code	KeyCode	0x0	0	playerclass:code
+skillcalc	0x4	code	KeyCode	0x0	0	skillcalc:code
+storepage	0x4	code	KeyCode	0x0	0	storepage:code
