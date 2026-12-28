@@ -2,11 +2,17 @@
 
 Diablo II keeps its game data (skills, monsters, items, drops, ...) in tables. You can edit them as `.txt`
 files, but the game compiles them to `.bin` and many mods only ship those. This tool turns the `.bin`
-files back into `.txt`, so you can read a mod's data, change it or port it to something else.
+files back into `.txt`, so that old mods can be repaired and kept playable.
 
 It is made for **Lord of Destruction 1.14d**, the last version of the original game, and converts 83 tables,
 including skill formulas and Horadric Cube recipes. Diablo II: Resurrected uses different
 records and isn't supported.
+
+## Please respect mod authors
+
+This tool is meant for repairing and preserving old mods that are no longer maintained and whose `.txt` files are lost.
+It is not meant for taking other people's hard work. If a mod is still maintained, or its author can be reached, ask
+first and respect the answer. If you publish a repaired mod, credit the original author.
 
 ## What you need
 
