@@ -2,17 +2,21 @@
 
 Diablo II keeps its game data (skills, monsters, items, drops, ...) in tables. You can edit them as `.txt`
 files, and the game compiles them to `.bin`. This tool turns the `.bin` files back into `.txt`, for example
-to study the original game's tables or to recover the lost `.txt` files of your own mod.
+to study the original game's tables, to recover the lost `.txt` files of your own mod, or to keep an old mod
+playable for yourself.
 
 It is made for **Lord of Destruction 1.14d**, the last version of the original game, and converts 83 tables,
 including skill formulas and Horadric Cube recipes. Diablo II: Resurrected uses different
 records and isn't supported.
 
-## Only with permission
+## Private use, and sharing only with permission
 
-Use this tool on the original game's files, on your own mods, or on mods whose author has explicitly allowed it.
-Many authors ship only `.bin` files to protect their work. An author who can't be reached has not given permission,
-and that includes abandoned mods.
+This tool is for the original game's files, for your own mods, and for private use: repairing a mod you like,
+even an abandoned one, so that you can keep playing it yourself.
+
+Don't publish or pass on someone else's mod, its converted tables or a changed version of it unless the author has
+explicitly allowed it. Many authors ship only `.bin` files to protect their work. An author who can't be reached has
+not given permission, and that includes abandoned mods.
 
 ## What you need
 
@@ -35,7 +39,7 @@ cd Diablo2BinToTxtConverter
 dotnet publish src/Diablo2BinToTxtConverter -o artifacts
 ```
 
-Convert all tables of a mod (your own, or one you have permission for):
+Convert all tables of a mod:
 
 ```
 artifacts/Diablo2BinToTxtConverter convert mod/data/global/excel --txt original/data/global/excel --out converted --name-prefix my_
